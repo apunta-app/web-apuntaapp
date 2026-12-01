@@ -1,0 +1,353 @@
+/* ============================================
+   APUNTA GASTOS - Hoja de estilos propia
+   1/12/2026. Va DESPUES de styles.css y solo la
+   cargan las paginas de /gastos/: la web de
+   Apunta App no cambia.
+   El azul es el oficial de la app: #1F5FB0
+   (RGB 31, 95, 176). Ningun otro azul de marca.
+   Fondos claros de la app: #E7F1FB y #F3F7FC.
+   Texto azul marino de la app: #1D3557.
+   ============================================ */
+
+.gastos a {
+    color: #1F5FB0;
+}
+
+.gastos a:hover {
+    color: #174a8a;
+}
+
+.gastos h1,
+.gastos h2,
+.gastos h3 {
+    color: #1D3557;
+}
+
+/* CABECERA: azul, con el logo blanco de Apunta Gastos */
+.gastos .header {
+    background-color: #1F5FB0;
+    border-bottom: 0;
+    box-shadow: 0 2px 8px rgba(31, 95, 176, 0.25);
+}
+
+.gastos .header .contenedor {
+    align-items: center;
+}
+
+.gastos .logo {
+    align-self: center;
+}
+
+.gastos .logo-imagen {
+    width: 220px;
+}
+
+.gastos .navegacion a {
+    color: #ffffff;
+    opacity: 0.92;
+}
+
+.gastos .navegacion a:hover {
+    color: #ffffff;
+    opacity: 1;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* HERO */
+.gastos .hero {
+    background: linear-gradient(135deg, #E7F1FB 0%, #ffffff 100%);
+}
+
+.gastos .hero-contenido h1 {
+    color: #1F5FB0;
+}
+
+.gastos .hero-precio {
+    display: block;
+    margin-top: 24px;
+    margin-bottom: 0;
+}
+
+.gastos .captura-movil {
+    box-shadow: 0 20px 60px rgba(31, 95, 176, 0.22);
+}
+
+/* SECCIONES */
+.gastos .seccion-clara {
+    background-color: #F3F7FC;
+}
+
+/* BOTONES */
+.gastos .boton-principal {
+    background-color: #1F5FB0;
+}
+
+.gastos .boton-principal:hover {
+    background-color: #174a8a;
+    box-shadow: 0 8px 16px rgba(31, 95, 176, 0.3);
+}
+
+/* QUE HACE: tarjetas como las de "Como funciona" (.paso), alineadas a la izquierda */
+.funciones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.funcion {
+    padding: 28px 24px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-top: 4px solid #1F5FB0;
+}
+
+.funcion h3 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.funcion p,
+.funcion li {
+    color: #505050;
+    font-size: 1rem;
+}
+
+.funcion p:last-child {
+    margin-bottom: 0;
+}
+
+.funcion ul {
+    padding-left: 20px;
+}
+
+.funcion li {
+    margin-bottom: 6px;
+}
+
+/* CAPTURAS */
+.gastos .captura-item img {
+    box-shadow: 0 8px 24px rgba(31, 95, 176, 0.16);
+}
+
+.gastos .captura-item img:focus-visible {
+    outline-color: #1F5FB0;
+}
+
+/* PRECIO: las dos versiones, lado a lado */
+.versiones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    max-width: 960px;
+    margin: 16px auto 0;
+}
+
+.version {
+    display: flex;
+    flex-direction: column;
+    padding: 36px 32px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border: 2px solid transparent;
+}
+
+.version-premium {
+    border-color: #1F5FB0;
+}
+
+.version-nombre {
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #606060;
+    margin-bottom: 8px;
+}
+
+.version-precio {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1F5FB0;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.version-precio-nota {
+    color: #606060;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.version ul {
+    list-style: none;
+    margin-bottom: 0;
+}
+
+.version li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 10px;
+    color: #404040;
+    font-size: 1rem;
+}
+
+.version li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #1F5FB0;
+    font-weight: 700;
+}
+
+.versiones-nota {
+    max-width: 960px;
+    margin: 24px auto 0;
+    text-align: center;
+    color: #606060;
+    font-size: 0.95rem;
+}
+
+/* DESCARGAR: los distintivos oficiales, en gris y sin enlace hasta publicar */
+.descarga-proximamente {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.gastos .hero .descarga-proximamente {
+    justify-content: flex-start;
+}
+
+.proximamente {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.proximamente img {
+    filter: grayscale(1);
+    opacity: 0.45;
+}
+
+.proximamente-texto {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #606060;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* PIE: azul, con el logo blanco de Apunta Gastos */
+.gastos .pie {
+    background-color: #1F5FB0;
+    color: #E7F1FB;
+}
+
+.gastos .pie-logo-imagen {
+    width: 200px;
+}
+
+.gastos .pie-empresa,
+.gastos .pie-copyright {
+    color: #d3e2f5;
+}
+
+.gastos .pie-bloque a {
+    color: #E7F1FB;
+}
+
+.gastos .pie-bloque a:hover {
+    color: #ffffff;
+}
+
+.gastos .pie-copyright {
+    border-top-color: #4a7fc4;
+}
+
+/* La banda que enlaza con Apunta App */
+.gastos .otra-plataforma {
+    background-color: #F3F7FC;
+}
+
+/* PAGINA LEGAL: el estilo de las otras paginas legales, mas las tablas */
+.gastos .volver-inicio {
+    color: #1F5FB0;
+}
+
+.tabla-legal {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 24px;
+    font-size: 1rem;
+    color: #404040;
+}
+
+.tabla-legal th,
+.tabla-legal td {
+    text-align: left;
+    vertical-align: top;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e5e5;
+    line-height: 1.5;
+}
+
+.tabla-legal th {
+    background-color: #E7F1FB;
+    color: #1D3557;
+    font-weight: 600;
+}
+
+.tabla-envoltorio {
+    overflow-x: auto;
+}
+
+/* RESPONSIVE - TABLETAS */
+@media (max-width: 1024px) {
+    .funciones {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gastos .hero .descarga-proximamente {
+        justify-content: center;
+    }
+}
+
+/* RESPONSIVE - MOVILES */
+@media (max-width: 640px) {
+    .gastos .logo-imagen {
+        width: 180px;
+    }
+
+    .funciones,
+    .versiones {
+        grid-template-columns: 1fr;
+    }
+
+    .version {
+        padding: 28px 24px;
+    }
+
+    .descarga-proximamente {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .tabla-legal {
+        font-size: 0.92rem;
+    }
+
+    .tabla-legal th,
+    .tabla-legal td {
+        padding: 8px 8px;
+    }
+}

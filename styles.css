@@ -944,3 +944,52 @@ body.con-visor {
         white-space: nowrap;
     }
 }
+
+
+/* ============================================
+   PORTADA - LOS TRES CAMINOS
+   1/12/2026 (decidido por Javier). Entra Apunta
+   Gastos, la tercera cajita, a la derecha. Misma
+   tarjeta (.camino) que las otras dos; solo el
+   titulo y el boton llevan el azul de Apunta
+   Gastos (#1F5FB0). Clases nuevas: las reglas de
+   arriba no cambian y las demas paginas tampoco.
+   ============================================ */
+
+.caminos-tres {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Con tres columnas cada tarjeta es mas estrecha: un poco menos de relleno
+   a los lados para que los botones quepan en una linea. */
+.caminos-tres .camino {
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.caminos-tres .boton-principal {
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.camino-gastos h2 {
+    color: #1F5FB0;
+}
+
+.camino-gastos .boton-principal {
+    background-color: #1F5FB0;
+}
+
+.camino-gastos .boton-principal:hover {
+    background-color: #174a8a;
+    box-shadow: 0 8px 16px rgba(31, 95, 176, 0.2);
+}
+
+/* 🔴 Igual que con `.pie-cuatro`: esta regla va al final, asi que hay que
+   repetir aqui la de la tableta y el movil (una columna), o se quedaria a
+   tres columnas tambien en pantallas estrechas. */
+@media (max-width: 1024px) {
+    .caminos-tres {
+        grid-template-columns: 1fr;
+    }
+}
