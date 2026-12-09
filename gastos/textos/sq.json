@@ -20,7 +20,7 @@
   "alt_app_store": "Shkarko Apunta Gastos nga App Store",
   "alt_qr_app_store": "Kodi QR për të shkarkuar Apunta Gastos nga App Store",
   "qr_pie_iphone": "Skano për ta shkarkuar në iPhone",
-  "hero_precio": "Falas · Premium opsional",
+  "hero_precio": "Falas · Premium: {m} në muaj ose {a} në vit",
   "alt_hero": "Ekrani Kreu i Apunta Gastos: sa të mbetet këtë muaj, sa ke shpenzuar dhe ku të shkojnë paratë",
   "que_hace_titulo": "Çfarë bën",
   "que_hace_intro": "Gjithçka që të duhet për të mbajtur llogaritë e shtëpisë, pa ndërlikime.",
@@ -79,8 +79,8 @@
     "Shpenzime të përbashkëta.",
     "Kopje rezervë me fjalëkalim."
   ],
-  "premium_precio": "Abonim mujor",
-  "premium_nota": "ose vjetor, me çmimin e dyqanit tënd",
+  "premium_precio": "{m} në muaj",
+  "premium_nota": "ose {a} në vit",
   "premium_lista": [
     "Gjithçka nga versioni bazë.",
     "Pa reklama.",

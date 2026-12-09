@@ -20,7 +20,7 @@
   "alt_app_store": "Az Apunta Gastos letöltése az App Store-ból",
   "alt_qr_app_store": "QR-kód az Apunta Gastos letöltéséhez az App Store-ból",
   "qr_pie_iphone": "Szkenneld be, és töltsd le iPhone-ra",
-  "hero_precio": "Ingyenes · Premium, ha szeretnéd",
+  "hero_precio": "Ingyenes · Premium: havi {m} vagy évi {a}",
   "alt_hero": "Az Apunta Gastos kezdőlapja: mennyi maradt erre a hónapra, mennyit költöttél és mire megy el a pénz",
   "que_hace_titulo": "Mit tud",
   "que_hace_intro": "Minden, ami a háztartás kiadásainak vezetéséhez kell, bonyodalmak nélkül.",
@@ -79,8 +79,8 @@
     "Közös kiadások.",
     "Jelszavas biztonsági mentés."
   ],
-  "premium_precio": "Havi előfizetés",
-  "premium_nota": "vagy éves, az alkalmazásboltod árán",
+  "premium_precio": "havi {m}",
+  "premium_nota": "vagy évi {a}",
   "premium_lista": [
     "Minden, ami az alapverzióban.",
     "Nincs hirdetés.",

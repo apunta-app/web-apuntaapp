@@ -20,7 +20,7 @@
   "alt_app_store": "Télécharger Apunta Gastos dans l’App Store",
   "alt_qr_app_store": "Code QR pour télécharger Apunta Gastos dans l’App Store",
   "qr_pie_iphone": "Scanne pour télécharger sur iPhone",
-  "hero_precio": "Gratuit · Premium : 1,99&nbsp;€ par mois ou 19,99&nbsp;€ par an",
+  "hero_precio": "Gratuit · Premium : {m} par mois ou {a} par an",
   "alt_hero": "Écran Accueil d’Apunta Gastos : ce qu’il te reste ce mois-ci, ce que tu as dépensé et où part ton argent",
   "que_hace_titulo": "Ce qu’elle fait",
   "que_hace_intro": "Tout ce qu’il te faut pour tenir les comptes de la maison, sans te compliquer la vie.",
@@ -79,8 +79,8 @@
     "Dépenses partagées.",
     "Sauvegarde protégée par mot de passe."
   ],
-  "premium_precio": "1,99&nbsp;€ par mois",
-  "premium_nota": "ou 19,99&nbsp;€ par an",
+  "premium_precio": "{m} par mois",
+  "premium_nota": "ou {a} par an",
   "premium_lista": [
     "Tout ce qu’offre la version de base.",
     "Sans publicité.",

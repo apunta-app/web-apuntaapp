@@ -20,7 +20,7 @@
   "alt_app_store": "Atsisiųsti Apunta Gastos iš App Store",
   "alt_qr_app_store": "QR kodas, skirtas atsisiųsti Apunta Gastos iš App Store",
   "qr_pie_iphone": "Nuskenuok ir atsisiųsk į iPhone",
-  "hero_precio": "Nemokama · Premium: 1,99&nbsp;€ per mėnesį arba 19,99&nbsp;€ per metus",
+  "hero_precio": "Nemokama · Premium: {m} per mėnesį arba {a} per metus",
   "alt_hero": "Apunta Gastos pradžios ekranas: kiek liko šį mėnesį, kiek išleista ir kur dingsta pinigai",
   "que_hace_titulo": "Ką ji daro",
   "que_hace_intro": "Viskas, ko reikia namų išlaidų apskaitai, be jokio vargo.",
@@ -79,8 +79,8 @@
     "Bendros išlaidos.",
     "Atsarginė kopija su slaptažodžiu."
   ],
-  "premium_precio": "1,99&nbsp;€ per mėnesį",
-  "premium_nota": "arba 19,99&nbsp;€ per metus",
+  "premium_precio": "{m} per mėnesį",
+  "premium_nota": "arba {a} per metus",
   "premium_lista": [
     "Viskas, kas yra pagrindinėje versijoje.",
     "Be reklamų.",

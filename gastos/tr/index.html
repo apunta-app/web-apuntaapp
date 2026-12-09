@@ -94,7 +94,7 @@
                         <span class="qr-pie">iPhone’a indirmek için tara</span>
                     </div>
                 </div>
-                <p class="hero-precio">Ücretsiz · İsteğe bağlı Premium</p>
+                <p class="hero-precio">Ücretsiz · Premium: aylık <span data-precio="m">€1,99</span> veya yıllık <span data-precio="a">€19,99</span></p>
             </div>
             <div class="hero-imagen">
                 <img src="capturas/1-inicio.png" alt="Apunta Gastos ana sayfası: bu ay ne kadar kaldığı, ne kadar harcandığı ve paranın nereye gittiği" class="captura-movil">
@@ -216,8 +216,8 @@
                 </div>
                 <div class="version version-premium">
                     <p class="version-nombre">Premium</p>
-                    <p class="version-precio">Aylık abonelik</p>
-                    <p class="version-precio-nota">ya da yıllık, mağazandaki fiyatla</p>
+                    <p class="version-precio">aylık <span data-precio="m">€1,99</span></p>
+                    <p class="version-precio-nota">veya yıllık <span data-precio="a">€19,99</span></p>
                     <ul>
                         <li>Temel sürümdeki her şey.</li>
                         <li>Reklam yok.</li>
@@ -290,36 +290,36 @@
                 </div>
             </div>
             <div class="pie-idiomas">
-                <p class="pie-titulo">Dil</p>
-                <ul>
-                    <li><a href="../ca/" data-idioma="ca" lang="ca" hreflang="ca">Català</a></li>
-                    <li><a href="../cs/" data-idioma="cs" lang="cs" hreflang="cs">Čeština</a></li>
-                    <li><a href="../da/" data-idioma="da" lang="da" hreflang="da">Dansk</a></li>
-                    <li><a href="../de/" data-idioma="de" lang="de" hreflang="de">Deutsch</a></li>
-                    <li><a href="../et/" data-idioma="et" lang="et" hreflang="et">Eesti</a></li>
-                    <li><a href="../en/" data-idioma="en" lang="en" hreflang="en">English</a></li>
-                    <li><a href="../" data-idioma="es" lang="es" hreflang="es">Español</a></li>
-                    <li><a href="../eu/" data-idioma="eu" lang="eu" hreflang="eu">Euskara</a></li>
-                    <li><a href="../fr/" data-idioma="fr" lang="fr" hreflang="fr">Français</a></li>
-                    <li><a href="../hr/" data-idioma="hr" lang="hr" hreflang="hr">Hrvatski</a></li>
-                    <li><a href="../is/" data-idioma="is" lang="is" hreflang="is">Íslenska</a></li>
-                    <li><a href="../it/" data-idioma="it" lang="it" hreflang="it">Italiano</a></li>
-                    <li><a href="../lv/" data-idioma="lv" lang="lv" hreflang="lv">Latviešu</a></li>
-                    <li><a href="../lt/" data-idioma="lt" lang="lt" hreflang="lt">Lietuvių</a></li>
-                    <li><a href="../hu/" data-idioma="hu" lang="hu" hreflang="hu">Magyar</a></li>
-                    <li><a href="../nl/" data-idioma="nl" lang="nl" hreflang="nl">Nederlands</a></li>
-                    <li><a href="../no/" data-idioma="no" lang="nb" hreflang="nb">Norsk</a></li>
-                    <li><a href="../pl/" data-idioma="pl" lang="pl" hreflang="pl">Polski</a></li>
-                    <li><a href="../pt-br/" data-idioma="pt_BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li>
-                    <li><a href="../pt/" data-idioma="pt" lang="pt-PT" hreflang="pt-PT">Português (Portugal)</a></li>
-                    <li><a href="../ro/" data-idioma="ro" lang="ro" hreflang="ro">Română</a></li>
-                    <li><a href="../sq/" data-idioma="sq" lang="sq" hreflang="sq">Shqip</a></li>
-                    <li><a href="../sk/" data-idioma="sk" lang="sk" hreflang="sk">Slovenčina</a></li>
-                    <li><a href="../sl/" data-idioma="sl" lang="sl" hreflang="sl">Slovenščina</a></li>
-                    <li><a href="../fi/" data-idioma="fi" lang="fi" hreflang="fi">Suomi</a></li>
-                    <li><a href="../sv/" data-idioma="sv" lang="sv" hreflang="sv">Svenska</a></li>
-                    <li><strong lang="tr">Türkçe</strong></li>
-                </ul>
+                <label class="pie-titulo" for="elegir-idioma">Dil</label>
+                <select id="elegir-idioma" class="pie-selector" data-idiomas>
+                    <option value="../ca/" data-idioma="ca" lang="ca">Català</option>
+                    <option value="../cs/" data-idioma="cs" lang="cs">Čeština</option>
+                    <option value="../da/" data-idioma="da" lang="da">Dansk</option>
+                    <option value="../de/" data-idioma="de" lang="de">Deutsch</option>
+                    <option value="../et/" data-idioma="et" lang="et">Eesti</option>
+                    <option value="../en/" data-idioma="en" lang="en">English</option>
+                    <option value="../" data-idioma="es" lang="es">Español</option>
+                    <option value="../eu/" data-idioma="eu" lang="eu">Euskara</option>
+                    <option value="../fr/" data-idioma="fr" lang="fr">Français</option>
+                    <option value="../hr/" data-idioma="hr" lang="hr">Hrvatski</option>
+                    <option value="../is/" data-idioma="is" lang="is">Íslenska</option>
+                    <option value="../it/" data-idioma="it" lang="it">Italiano</option>
+                    <option value="../lv/" data-idioma="lv" lang="lv">Latviešu</option>
+                    <option value="../lt/" data-idioma="lt" lang="lt">Lietuvių</option>
+                    <option value="../hu/" data-idioma="hu" lang="hu">Magyar</option>
+                    <option value="../nl/" data-idioma="nl" lang="nl">Nederlands</option>
+                    <option value="../no/" data-idioma="no" lang="nb">Norsk</option>
+                    <option value="../pl/" data-idioma="pl" lang="pl">Polski</option>
+                    <option value="../pt-br/" data-idioma="pt_BR" lang="pt-BR">Português (Brasil)</option>
+                    <option value="../pt/" data-idioma="pt" lang="pt-PT">Português (Portugal)</option>
+                    <option value="../ro/" data-idioma="ro" lang="ro">Română</option>
+                    <option value="../sq/" data-idioma="sq" lang="sq">Shqip</option>
+                    <option value="../sk/" data-idioma="sk" lang="sk">Slovenčina</option>
+                    <option value="../sl/" data-idioma="sl" lang="sl">Slovenščina</option>
+                    <option value="../fi/" data-idioma="fi" lang="fi">Suomi</option>
+                    <option value="../sv/" data-idioma="sv" lang="sv">Svenska</option>
+                    <option value="./" data-idioma="tr" lang="tr" selected>Türkçe</option>
+                </select>
             </div>
             <div class="pie-copyright">
                 <p>© 2026 Evolution Studios S.L. · Tüm hakları saklıdır.</p>
@@ -329,14 +329,8 @@
 
     <!-- Ampliar una captura al pulsarla: el mismo visor del resto de la web. -->
     <script src="../../visor.js" defer></script>
-    <!-- El idioma que se elige en el pie se recuerda para la próxima vez. -->
-    <script>
-        document.querySelectorAll('[data-idioma]').forEach(function (a) {
-            a.addEventListener('click', function () {
-                try { localStorage.setItem('idiomaGastos', a.getAttribute('data-idioma')); } catch (e) {}
-            });
-        });
-    </script>
+    <script src="../precio.js" defer></script>
+    <script src="../idiomas.js" defer></script>
 
 </body>
 </html>

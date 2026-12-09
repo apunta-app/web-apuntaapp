@@ -20,7 +20,7 @@
   "alt_app_store": "Stiahnuť Apunta Gastos v App Store",
   "alt_qr_app_store": "QR kód na stiahnutie Apunta Gastos v App Store",
   "qr_pie_iphone": "Naskenuj a stiahni do iPhonu",
-  "hero_precio": "Zadarmo · Premium: 1,99&nbsp;€ mesačne alebo 19,99&nbsp;€ ročne",
+  "hero_precio": "Zadarmo · Premium: {m} mesačne alebo {a} ročne",
   "alt_hero": "Úvodná obrazovka Apunta Gastos: koľko ti tento mesiac zostáva, koľko je minuté a na čo míňaš",
   "que_hace_titulo": "Čo robí",
   "que_hace_intro": "Všetko, čo potrebuješ na vedenie výdavkov domácnosti, bez komplikácií.",
@@ -79,8 +79,8 @@
     "Spoločné výdavky.",
     "Záloha s heslom."
   ],
-  "premium_precio": "1,99&nbsp;€ mesačne",
-  "premium_nota": "alebo 19,99&nbsp;€ ročne",
+  "premium_precio": "{m} mesačne",
+  "premium_nota": "alebo {a} ročne",
   "premium_lista": [
     "Všetko zo základnej verzie.",
     "Bez reklám.",

@@ -20,7 +20,7 @@
   "alt_app_store": "Hent Apunta Gastos i App Store",
   "alt_qr_app_store": "QR-kode til at hente Apunta Gastos i App Store",
   "qr_pie_iphone": "Scan for at hente til iPhone",
-  "hero_precio": "Gratis · Premium, hvis du vil",
+  "hero_precio": "Gratis · Premium: {m} om måneden eller {a} om året",
   "alt_hero": "Startskærmen i Apunta Gastos: hvad du har tilbage af måneden, hvad du har brugt, og hvad pengene går til",
   "que_hace_titulo": "Hvad den kan",
   "que_hace_intro": "Alt, hvad du skal bruge for at holde styr på husets økonomi, uden besvær.",
@@ -79,8 +79,8 @@
     "Delte udgifter.",
     "Sikkerhedskopi med adgangskode."
   ],
-  "premium_precio": "Månedligt abonnement",
-  "premium_nota": "eller årligt, til prisen i din butik",
+  "premium_precio": "{m} om måneden",
+  "premium_nota": "eller {a} om året",
   "premium_lista": [
     "Alt fra basisversionen.",
     "Ingen reklamer.",

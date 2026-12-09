@@ -20,7 +20,7 @@
   "alt_app_store": "Lejupielādēt Apunta Gastos no App Store",
   "alt_qr_app_store": "QR kods Apunta Gastos lejupielādei no App Store",
   "qr_pie_iphone": "Noskenē un lejupielādē iPhone tālrunī",
-  "hero_precio": "Bezmaksas · Premium: 1,99&nbsp;€ mēnesī vai 19,99&nbsp;€ gadā",
+  "hero_precio": "Bezmaksas · Premium: {m} mēnesī vai {a} gadā",
   "alt_hero": "Apunta Gastos sākuma ekrāns: cik atlicis šim mēnesim, cik iztērēts un kur paliek nauda",
   "que_hace_titulo": "Ko tā dara",
   "que_hace_intro": "Viss, kas vajadzīgs mājas izdevumu uzskaitei, bez sarežģījumiem.",
@@ -79,8 +79,8 @@
     "Kopīgie izdevumi.",
     "Rezerves kopija ar paroli."
   ],
-  "premium_precio": "1,99&nbsp;€ mēnesī",
-  "premium_nota": "vai 19,99&nbsp;€ gadā",
+  "premium_precio": "{m} mēnesī",
+  "premium_nota": "vai {a} gadā",
   "premium_lista": [
     "Viss, kas ir pamatversijā.",
     "Bez reklāmām.",

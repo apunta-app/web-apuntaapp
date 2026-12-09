@@ -20,7 +20,7 @@
   "alt_app_store": "Laadi Apunta Gastos alla App Store'ist",
   "alt_qr_app_store": "QR-kood, et laadida Apunta Gastos alla App Store'ist",
   "qr_pie_iphone": "Skanni ja laadi alla iPhone'i",
-  "hero_precio": "Tasuta · Premium: 1,99&nbsp;€ kuus või 19,99&nbsp;€ aastas",
+  "hero_precio": "Tasuta · Premium: {m} kuus või {a} aastas",
   "alt_hero": "Apunta Gastos avaleht: kui palju sul sel kuul alles on, kui palju oled kulutanud ja kuhu raha läheb",
   "que_hace_titulo": "Mida see teeb",
   "que_hace_intro": "Kõik, mida vajad kodu raha arvestamiseks, ilma keerukuseta.",
@@ -79,8 +79,8 @@
     "Ühised kulud.",
     "Parooliga varukoopia."
   ],
-  "premium_precio": "1,99&nbsp;€ kuus",
-  "premium_nota": "või 19,99&nbsp;€ aastas",
+  "premium_precio": "{m} kuus",
+  "premium_nota": "või {a} aastas",
   "premium_lista": [
     "Kõik, mis on põhiversioonis.",
     "Ilma reklaamideta.",

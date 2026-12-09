@@ -20,7 +20,7 @@
   "alt_app_store": "Prenesi Apunta Gastos iz App Stora",
   "alt_qr_app_store": "Koda QR za prenos aplikacije Apunta Gastos iz App Stora",
   "qr_pie_iphone": "Skeniraj in prenesi za iPhone",
-  "hero_precio": "Brezplačno · Premium: 1,99&nbsp;€ na mesec ali 19,99&nbsp;€ na leto",
+  "hero_precio": "Brezplačno · Premium: {m} na mesec ali {a} na leto",
   "alt_hero": "Zaslon Domov v aplikaciji Apunta Gastos: koliko ti ostane ta mesec, koliko je porabljeno in za kaj gre denar",
   "que_hace_titulo": "Kaj zna",
   "que_hace_intro": "Vse, kar potrebuješ za vodenje domačih stroškov, brez zapletov.",
@@ -79,8 +79,8 @@
     "Skupni stroški.",
     "Varnostna kopija z geslom."
   ],
-  "premium_precio": "1,99&nbsp;€ na mesec",
-  "premium_nota": "ali 19,99&nbsp;€ na leto",
+  "premium_precio": "{m} na mesec",
+  "premium_nota": "ali {a} na leto",
   "premium_lista": [
     "Vse iz osnovne različice.",
     "Brez oglasov.",

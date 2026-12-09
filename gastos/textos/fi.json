@@ -20,7 +20,7 @@
   "alt_app_store": "Lataa Apunta Gastos App Storesta",
   "alt_qr_app_store": "QR-koodi, jolla Apunta Gastos ladataan App Storesta",
   "qr_pie_iphone": "Skannaa ja lataa iPhonelle",
-  "hero_precio": "Ilmainen · Premium: 1,99&nbsp;€ kuukaudessa tai 19,99&nbsp;€ vuodessa",
+  "hero_precio": "Ilmainen · Premium: {m} kuukaudessa tai {a} vuodessa",
   "alt_hero": "Apunta Gastosin etusivu: paljonko kuukaudesta on jäljellä, paljonko on käytetty ja mihin rahat menevät",
   "que_hace_titulo": "Mitä se tekee",
   "que_hace_intro": "Kaikki, mitä tarvitset kodin raha-asioiden hoitamiseen, ilman vaivaa.",
@@ -79,8 +79,8 @@
     "Jaetut menot.",
     "Salasanalla suojattu varmuuskopio."
   ],
-  "premium_precio": "1,99&nbsp;€ kuukaudessa",
-  "premium_nota": "tai 19,99&nbsp;€ vuodessa",
+  "premium_precio": "{m} kuukaudessa",
+  "premium_nota": "tai {a} vuodessa",
   "premium_lista": [
     "Kaikki perusversion ominaisuudet.",
     "Ei mainoksia.",

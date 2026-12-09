@@ -20,7 +20,7 @@
   "alt_app_store": "Descarcă Apunta Gastos din App Store",
   "alt_qr_app_store": "Cod QR pentru a descărca Apunta Gastos din App Store",
   "qr_pie_iphone": "Scanează ca să descarci pe iPhone",
-  "hero_precio": "Gratuită · Premium opțional",
+  "hero_precio": "Gratuită · Premium: {m} pe lună sau {a} pe an",
   "alt_hero": "Ecranul Acasă din Apunta Gastos: cât ți-a mai rămas în luna asta, cât ai cheltuit și pe ce se duc banii",
   "que_hace_titulo": "Ce face",
   "que_hace_intro": "Tot ce îți trebuie ca să ții socoteala cheltuielilor casei, fără complicații.",
@@ -79,8 +79,8 @@
     "Cheltuieli comune.",
     "Copie de rezervă cu parolă."
   ],
-  "premium_precio": "Abonament lunar",
-  "premium_nota": "sau anual, la prețul din magazinul tău de aplicații",
+  "premium_precio": "{m} pe lună",
+  "premium_nota": "sau {a} pe an",
   "premium_lista": [
     "Tot ce are versiunea de bază.",
     "Fără reclame.",

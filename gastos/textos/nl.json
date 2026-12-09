@@ -20,7 +20,7 @@
   "alt_app_store": "Apunta Gastos downloaden in de App Store",
   "alt_qr_app_store": "QR-code om Apunta Gastos te downloaden in de App Store",
   "qr_pie_iphone": "Scan om te downloaden op iPhone",
-  "hero_precio": "Gratis · Premium: €&nbsp;1,99 per maand of €&nbsp;19,99 per jaar",
+  "hero_precio": "Gratis · Premium: {m} per maand of {a} per jaar",
   "alt_hero": "Startscherm van Apunta Gastos: wat je deze maand nog hebt, wat je hebt uitgegeven en waar je geld naartoe gaat",
   "que_hace_titulo": "Wat de app doet",
   "que_hace_intro": "Alles wat je nodig hebt om het huishoudboekje bij te houden, zonder gedoe.",
@@ -79,8 +79,8 @@
     "Gedeelde uitgaven.",
     "Back-up met wachtwoord."
   ],
-  "premium_precio": "€&nbsp;1,99 per maand",
-  "premium_nota": "of €&nbsp;19,99 per jaar",
+  "premium_precio": "{m} per maand",
+  "premium_nota": "of {a} per jaar",
   "premium_lista": [
     "Alles van de basisversie.",
     "Geen advertenties.",

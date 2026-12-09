@@ -20,7 +20,7 @@
   "alt_app_store": "Baixar o Apunta Gastos na App Store",
   "alt_qr_app_store": "QR code para baixar o Apunta Gastos na App Store",
   "qr_pie_iphone": "Escaneie para baixar no iPhone",
-  "hero_precio": "Grátis · Premium opcional",
+  "hero_precio": "Grátis · Premium: {m} por mês ou {a} por ano",
   "alt_hero": "Tela Início do Apunta Gastos: quanto sobra no mês, quanto você já gastou e onde você gasta",
   "que_hace_titulo": "O que faz",
   "que_hace_intro": "Tudo o que você precisa para cuidar das contas da casa, sem complicação.",
@@ -79,8 +79,8 @@
     "Gastos compartilhados.",
     "Backup com senha."
   ],
-  "premium_precio": "Assinatura mensal",
-  "premium_nota": "ou anual, pelo preço da sua loja",
+  "premium_precio": "{m} por mês",
+  "premium_nota": "ou {a} por ano",
   "premium_lista": [
     "Tudo o que a básica tem.",
     "Sem anúncios.",

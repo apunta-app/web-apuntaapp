@@ -20,7 +20,7 @@
   "alt_app_store": "Sækja Apunta Gastos í App Store",
   "alt_qr_app_store": "QR-kóði til að sækja Apunta Gastos í App Store",
   "qr_pie_iphone": "Skannaðu til að sækja fyrir iPhone",
-  "hero_precio": "Ókeypis · Premium valfrjálst",
+  "hero_precio": "Ókeypis · Premium: {m} á mánuði eða {a} á ári",
   "alt_hero": "Heimaskjár Apunta Gastos: hvað þú átt eftir af mánuðinum, hvað þú hefur eytt og í hvað peningarnir fara",
   "que_hace_titulo": "Hvað það gerir",
   "que_hace_intro": "Allt sem þú þarft til að halda utan um heimilisfjármálin, án vandræða.",
@@ -79,8 +79,8 @@
     "Sameiginleg útgjöld.",
     "Öryggisafrit með lykilorði."
   ],
-  "premium_precio": "Mánaðaráskrift",
-  "premium_nota": "eða ársáskrift, á verði verslunarinnar þinnar",
+  "premium_precio": "{m} á mánuði",
+  "premium_nota": "eða {a} á ári",
   "premium_lista": [
     "Allt sem er í grunnútgáfunni.",
     "Engar auglýsingar.",

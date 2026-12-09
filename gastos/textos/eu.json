@@ -20,7 +20,7 @@
   "alt_app_store": "Deskargatu Apunta Gastos App Store-n",
   "alt_qr_app_store": "Apunta Gastos App Store-n deskargatzeko QR kodea",
   "qr_pie_iphone": "Eskaneatu iPhone-n deskargatzeko",
-  "hero_precio": "Doakoa · Premium: 1,99&nbsp;€ hilean edo 19,99&nbsp;€ urtean",
+  "hero_precio": "Doakoa · Premium: {m} hilean edo {a} urtean",
   "alt_hero": "Apunta Gastos-en Hasiera pantaila: hilean geratzen zaizuna, gastatutakoa eta zertan joaten zaizun",
   "que_hace_titulo": "Zer egiten du",
   "que_hace_intro": "Etxeko kontuak eramateko behar duzun guztia, korapilorik gabe.",
@@ -79,8 +79,8 @@
     "Gastu partekatuak.",
     "Pasahitzdun segurtasun-kopia."
   ],
-  "premium_precio": "1,99&nbsp;€ hilean",
-  "premium_nota": "edo 19,99&nbsp;€ urtean",
+  "premium_precio": "{m} hilean",
+  "premium_nota": "edo {a} urtean",
   "premium_lista": [
     "Oinarrizkoak duen guztia.",
     "Iragarkirik gabe.",

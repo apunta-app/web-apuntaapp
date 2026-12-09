@@ -20,7 +20,7 @@
   "alt_app_store": "Apunta Gastos im App Store herunterladen",
   "alt_qr_app_store": "QR-Code zum Herunterladen von Apunta Gastos im App Store",
   "qr_pie_iphone": "Scannen und für iPhone herunterladen",
-  "hero_precio": "Kostenlos · Premium: 1,99&nbsp;€ im Monat oder 19,99&nbsp;€ im Jahr",
+  "hero_precio": "Kostenlos · Premium: {m} im Monat oder {a} im Jahr",
   "alt_hero": "Startbildschirm von Apunta Gastos: was dir diesen Monat bleibt, was du ausgegeben hast und wofür",
   "que_hace_titulo": "Was sie kann",
   "que_hace_intro": "Alles, was du für die Haushaltskasse brauchst, ganz ohne Aufwand.",
@@ -79,8 +79,8 @@
     "Geteilte Ausgaben.",
     "Sicherung mit Passwort."
   ],
-  "premium_precio": "1,99&nbsp;€ im Monat",
-  "premium_nota": "oder 19,99&nbsp;€ im Jahr",
+  "premium_precio": "{m} im Monat",
+  "premium_nota": "oder {a} im Jahr",
   "premium_lista": [
     "Alles aus der Basisversion.",
     "Keine Werbung.",

@@ -20,7 +20,7 @@
   "alt_app_store": "Ladda ner Apunta Gastos i App Store",
   "alt_qr_app_store": "QR-kod för att ladda ner Apunta Gastos i App Store",
   "qr_pie_iphone": "Skanna för att ladda ner till iPhone",
-  "hero_precio": "Gratis · Premium som tillval",
+  "hero_precio": "Gratis · Premium: {m} i månaden eller {a} om året",
   "alt_hero": "Startskärmen i Apunta Gastos: vad du har kvar den här månaden, vad du har spenderat och vart pengarna går",
   "que_hace_titulo": "Vad den gör",
   "que_hace_intro": "Allt du behöver för att hålla koll på hushållets ekonomi, utan krångel.",
@@ -79,8 +79,8 @@
     "Delade utgifter.",
     "Säkerhetskopia med lösenord."
   ],
-  "premium_precio": "Månadsprenumeration",
-  "premium_nota": "eller årsprenumeration, till priset i din butik",
+  "premium_precio": "{m} i månaden",
+  "premium_nota": "eller {a} om året",
   "premium_lista": [
     "Allt i basversionen.",
     "Ingen reklam.",

@@ -358,27 +358,38 @@
     margin-bottom: 32px;
 }
 
-.gastos .pie-idiomas ul {
-    list-style: none;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 20px;
-    padding: 0;
-    margin: 0;
+/* El idioma, en un desplegable (Javier, 9/12/2026). */
+.gastos .pie-idiomas .pie-titulo {
+    display: block;
+    margin-bottom: 8px;
 }
 
-.gastos .pie-idiomas a {
-    color: #E7F1FB;
+.gastos .pie-selector {
+    font: inherit;
     font-size: 0.95rem;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(231, 241, 251, 0.45);
+    border-radius: 8px;
+    padding: 8px 36px 8px 12px;
+    min-width: 220px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23E7F1FB' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
 }
 
-.gastos .pie-idiomas a:hover {
-    color: #ffffff;
+.gastos .pie-selector:hover,
+.gastos .pie-selector:focus {
+    border-color: #ffffff;
+    outline: none;
 }
 
-.gastos .pie-idiomas strong {
-    color: #ffffff;
-    font-size: 0.95rem;
+.gastos .pie-selector option {
+    color: #1D3557;
+    background-color: #ffffff;
 }
 
 /* Textos legales traducidos: aviso de que son un borrador y de que vale la

@@ -20,7 +20,7 @@
   "alt_app_store": "Download Apunta Gastos on the App Store",
   "alt_qr_app_store": "QR code to download Apunta Gastos on the App Store",
   "qr_pie_iphone": "Scan to download on iPhone",
-  "hero_precio": "Free · Optional Premium",
+  "hero_precio": "Free · Premium: {m} a month or {a} a year",
   "alt_hero": "Apunta Gastos Home screen: what you have left this month, what you have spent and where it goes",
   "que_hace_titulo": "What it does",
   "que_hace_intro": "Everything you need to keep your household accounts, without the hassle.",
@@ -79,8 +79,8 @@
     "Shared expenses.",
     "Password-protected backup."
   ],
-  "premium_precio": "Monthly subscription",
-  "premium_nota": "or yearly, at your store’s price",
+  "premium_precio": "{m} a month",
+  "premium_nota": "or {a} a year",
   "premium_lista": [
     "Everything in Basic.",
     "No ads.",

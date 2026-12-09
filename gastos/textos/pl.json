@@ -20,7 +20,7 @@
   "alt_app_store": "Pobierz Apunta Gastos z App Store",
   "alt_qr_app_store": "Kod QR do pobrania Apunta Gastos z App Store",
   "qr_pie_iphone": "Zeskanuj i pobierz na iPhone’a",
-  "hero_precio": "Za darmo · Premium opcjonalnie",
+  "hero_precio": "Za darmo · Premium: {m} miesięcznie lub {a} rocznie",
   "alt_hero": "Ekran Start w Apunta Gastos: ile zostało ci w tym miesiącu, ile wydano i na co idą pieniądze",
   "que_hace_titulo": "Co potrafi",
   "que_hace_intro": "Wszystko, czego potrzebujesz, by prowadzić domowe wydatki, bez komplikacji.",
@@ -79,8 +79,8 @@
     "Wspólne wydatki.",
     "Kopia zapasowa z hasłem."
   ],
-  "premium_precio": "Subskrypcja miesięczna",
-  "premium_nota": "lub roczna, w cenie z twojego sklepu z aplikacjami",
+  "premium_precio": "{m} miesięcznie",
+  "premium_nota": "lub {a} rocznie",
   "premium_lista": [
     "Wszystko z wersji podstawowej.",
     "Bez reklam.",

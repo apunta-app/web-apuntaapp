@@ -20,7 +20,7 @@
   "alt_app_store": "Apunta Gastos’u App Store’dan indir",
   "alt_qr_app_store": "Apunta Gastos’u App Store’dan indirmek için QR kod",
   "qr_pie_iphone": "iPhone’a indirmek için tara",
-  "hero_precio": "Ücretsiz · İsteğe bağlı Premium",
+  "hero_precio": "Ücretsiz · Premium: aylık {m} veya yıllık {a}",
   "alt_hero": "Apunta Gastos ana sayfası: bu ay ne kadar kaldığı, ne kadar harcandığı ve paranın nereye gittiği",
   "que_hace_titulo": "Neler yapar",
   "que_hace_intro": "Ev hesaplarını tutmak için ihtiyacın olan her şey, hiç uğraşmadan.",
@@ -79,8 +79,8 @@
     "Ortak harcamalar.",
     "Şifreli yedek."
   ],
-  "premium_precio": "Aylık abonelik",
-  "premium_nota": "ya da yıllık, mağazandaki fiyatla",
+  "premium_precio": "aylık {m}",
+  "premium_nota": "veya yıllık {a}",
   "premium_lista": [
     "Temel sürümdeki her şey.",
     "Reklam yok.",
