@@ -18,13 +18,14 @@
     <title>Apunta Gastos — Los gastos de casa con una foto</title>
     <link rel="alternate" hreflang="es" href="https://apuntaapp.com/gastos/">
     <link rel="alternate" hreflang="sk" href="https://apuntaapp.com/gastos/sk/">
+    <link rel="alternate" hreflang="sv" href="https://apuntaapp.com/gastos/sv/">
     <link rel="alternate" hreflang="x-default" href="https://apuntaapp.com/gastos/">
 
     <!-- Lleva a la página del idioma del navegador, si está hecha; si no, se
          queda en español. Si la persona eligió un idioma en el pie, manda ese. -->
     <script>
         (function () {
-            var hechas = {"sk": "sk/"};
+            var hechas = {"sk": "sk/", "sv": "sv/"};
             var elegido = null;
             try { elegido = localStorage.getItem('idiomaGastos'); } catch (e) {}
             if (elegido) {
@@ -307,6 +308,7 @@
                 <ul>
                     <li><strong lang="es">Español</strong></li>
                     <li><a href="sk/" data-idioma="sk" lang="sk" hreflang="sk">Slovenčina</a></li>
+                    <li><a href="sv/" data-idioma="sv" lang="sv" hreflang="sv">Svenska</a></li>
                 </ul>
             </div>
             <div class="pie-copyright">
