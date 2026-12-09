@@ -16,6 +16,38 @@
     <meta property="og:locale" content="es_ES">
 
     <title>Apunta Gastos — Los gastos de casa con una foto</title>
+    <link rel="alternate" hreflang="es" href="https://apuntaapp.com/gastos/">
+    <link rel="alternate" hreflang="sk" href="https://apuntaapp.com/gastos/sk/">
+    <link rel="alternate" hreflang="x-default" href="https://apuntaapp.com/gastos/">
+
+    <!-- Lleva a la página del idioma del navegador, si está hecha; si no, se
+         queda en español. Si la persona eligió un idioma en el pie, manda ese. -->
+    <script>
+        (function () {
+            var hechas = {"sk": "sk/"};
+            var elegido = null;
+            try { elegido = localStorage.getItem('idiomaGastos'); } catch (e) {}
+            if (elegido) {
+                if (elegido !== 'es' && hechas[elegido]) location.replace(hechas[elegido] + location.hash);
+                return;
+            }
+            var app = ["ca", "cs", "da", "de", "en", "es", "et", "eu", "fi", "fr", "hr", "hu", "is", "it", "lt", "lv", "nl", "no", "pl", "pt", "pt_BR", "ro", "sk", "sl", "sq", "sv", "tr"];
+            var lista = navigator.languages || [navigator.language || ''];
+            for (var i = 0; i < lista.length; i++) {
+                var l = (lista[i] || '').toLowerCase().replace('_', '-');
+                var b = l.split('-')[0];
+                var c = l.indexOf('pt-br') === 0 ? 'pt_BR'
+                    : (b === 'nb' || b === 'nn') ? 'no'
+                    : (b === 'bs' || b === 'cnr' || l === 'sr-me' || l === 'sr-ba') ? 'hr'
+                    : b;
+                if (c === 'es') return;
+                if (app.indexOf(c) >= 0) {
+                    if (hechas[c]) location.replace(hechas[c] + location.hash);
+                    return;
+                }
+            }
+        })();
+    </script>
 
     <!-- styles.css es la hoja de toda la web; gastos.css, la de Apunta Gastos
          (el azul de la app). Solo la cargan las páginas de /gastos/. -->
@@ -270,6 +302,13 @@
                     <p><a href="../index.html">Apunta App</a></p>
                 </div>
             </div>
+            <div class="pie-idiomas">
+                <p class="pie-titulo">Idioma</p>
+                <ul>
+                    <li><strong lang="es">Español</strong></li>
+                    <li><a href="sk/" data-idioma="sk" lang="sk" hreflang="sk">Slovenčina</a></li>
+                </ul>
+            </div>
             <div class="pie-copyright">
                 <p>© 2026 Evolution Studios S.L. · Todos los derechos reservados.</p>
             </div>
@@ -278,6 +317,14 @@
 
     <!-- Ampliar una captura al pulsarla: el mismo visor del resto de la web. -->
     <script src="../visor.js" defer></script>
+    <!-- El idioma que se elige en el pie se recuerda para la próxima vez. -->
+    <script>
+        document.querySelectorAll('[data-idioma]').forEach(function (a) {
+            a.addEventListener('click', function () {
+                try { localStorage.setItem('idiomaGastos', a.getAttribute('data-idioma')); } catch (e) {}
+            });
+        });
+    </script>
 
 </body>
 </html>

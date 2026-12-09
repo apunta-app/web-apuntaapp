@@ -351,3 +351,42 @@
         padding: 8px 8px;
     }
 }
+
+/* PIE: los idiomas de la web (9/12/2026). Uno detrás de otro; el de la
+   página, en negrita y sin enlace. */
+.gastos .pie-idiomas {
+    margin-bottom: 32px;
+}
+
+.gastos .pie-idiomas ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.gastos .pie-idiomas a {
+    color: #E7F1FB;
+    font-size: 0.95rem;
+}
+
+.gastos .pie-idiomas a:hover {
+    color: #ffffff;
+}
+
+.gastos .pie-idiomas strong {
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+
+/* Textos legales traducidos: aviso de que son un borrador y de que vale la
+   versión en español (9/12/2026). */
+.gastos .nota-borrador {
+    background-color: #FBF1DC;
+    border-left: 4px solid #D4A72C;
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+}
