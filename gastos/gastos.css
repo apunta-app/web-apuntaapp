@@ -42,6 +42,16 @@
     width: 220px;
 }
 
+/* El logo de cada idioma («Apunta Výdavky»…; Javier, 10/12/2026): «Apunta»
+   del mismo tamaño que en el logo de siempre (el de siempre mide 220 de
+   ancho y «Apunta», 30,3 de alto); la palabra, lo que mida. «--alto»: el
+   alto de la imagen entre el de «Apunta». */
+.gastos .logo-imagen.logo-idioma {
+    width: auto;
+    height: calc(30.3px * var(--alto, 1));
+    max-width: 100%;
+}
+
 .gastos .navegacion a {
     color: #ffffff;
     opacity: 0.92;
@@ -256,6 +266,12 @@
     width: 200px;
 }
 
+.gastos .pie-logo-imagen.logo-idioma {
+    width: auto;
+    height: calc(27.5px * var(--alto, 1));
+    max-width: 100%;
+}
+
 .gastos .pie-empresa,
 .gastos .pie-copyright {
     color: #d3e2f5;
@@ -325,6 +341,11 @@
 @media (max-width: 640px) {
     .gastos .logo-imagen {
         width: 180px;
+    }
+
+    .gastos .logo-imagen.logo-idioma {
+        width: auto;
+        height: calc(24.8px * var(--alto, 1));
     }
 
     .funciones,
