@@ -13,7 +13,7 @@
 // da Cloudflare (Web Analytics → Add a site → apuntaapp.com → el valor de
 // "token" del fragmento que enseña) y publicar.
 (function () {
-    var TOKEN = '';
+    var TOKEN = '63485003d4e44c23850ecd0badf45aeb';
     if (!TOKEN) return;
     var s = document.createElement('script');
     s.defer = true;
