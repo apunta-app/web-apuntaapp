@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Aftur í Apunta Gastos</a>
 
             <h1>Persónuverndarstefna Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Síðast uppfært: 1. desember 2026</p>
+            <p class="fecha-actualizacion">Síðast uppfært: 14. desember 2026</p>
             <p class="nota-borrador">Óopinber þýðing (drög). Ef vafi leikur á gildir spænska útgáfan. <a href="../../privacidad/">Spænska útgáfan</a></p>
 
             <p>Evolution Studios S.L. (hér eftir „Evolution Studios“, „við“) leggur áherslu á að vernda friðhelgi notenda farsímaforritsins Apunta Gastos (hér eftir „appið“ eða „Apunta Gastos“). Þessi persónuverndarstefna útskýrir hvaða upplýsingar við vinnum með, í hvaða tilgangi og hvaða réttindi þú hefur sem notandi.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Grundvallarregla: útgjöldin þín fara EKKI úr símanum þínum</h2>
-            <p>Apunta Gastos hefur hvorki netþjóna né notendaaðganga. Það þýðir að:</p>
+            <p>Apunta Gastos er app með staðbundinni geymslu: það hefur hvorki netþjóna né notendaaðganga. Það þýðir að:</p>
             <ul>
                 <li><strong>Allar upplýsingar sem þú slærð inn í Apunta Gastos (útgjöld, myndir af kvittunum, laun, tekjur, hámörk, sparibaukar, föst útgjöld, áskriftir og ábyrgðir) eru eingöngu vistaðar í farsíma notandans, í dulkóðuðum gagnagrunni.</strong></li>
                 <li>Evolution Studios hefur EKKI aðgang að þessum gögnum. Við höfum EKKI netþjóna þar sem útgjöld þín, myndir eða persónuupplýsingar eru geymdar.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Hvar þau eru vistuð.</strong> Myndir af kvittunum eru vistaðar á einkageymslusvæði appsins, sem kerfi tækisins verndar. Á sama svæði eru gögn um útgjöld þín vistuð í dulkóðuðum gagnagrunni.</p>
             <p><strong>Lestur kvittana.</strong> Þegar þú tekur mynd er textinn lesinn í símanum sjálfum, án þess að myndin sé send á netið. Úr þeim lestri eru aðeins notuð upphæðin, dagsetningin, verslunin og skattnúmer hennar (hið síðastnefnda til að muna nafn verslunarinnar næst).</p>
             <p><strong>Enginn aðgangur og engin nýskráning.</strong> Við biðjum ekki um netfang, símanúmer eða lykilorð.</p>
             <p><strong>Að eyða gögnunum þínum.</strong> Þú getur eytt hverju útgjaldi í appinu. Ef þú fjarlægir Apunta Gastos eyðist allt sem það geymdi í símanum, nema þau öryggisafrit sem þú hefur sjálf(ur) vistað annars staðar.</p>
@@ -91,10 +93,11 @@
             <p>Til að birta auglýsingar getur Google unnið með gögn úr tækinu þínu, svo sem auglýsingaauðkenni, IP-tölu, gerð símans og gögn um notkun auglýsingarinnar. Google vinnur með þessi gögn samkvæmt eigin stefnu: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>. Google fær hvorki útgjöld þín, myndir né neitt af því sem þú skráir.</p>
             <p><strong>Samþykki þitt.</strong> Ef þú ert á Evrópska efnahagssvæðinu, í Bretlandi eða Sviss spyrjum við þig, þegar þú opnar appið í fyrsta skipti og eftir að þú hefur valið land og tungumál, hvort þú samþykkir að auglýsingar séu sérsniðnar.</p>
             <ul>
-                <li>Hverju sem þú svarar virkar appið eins og er áfram ókeypis. Ef þú samþykkir ekki eru auglýsingarnar ekki sérsniðnar.</li>
+                <li>Hverju sem þú svarar virkar appið eins og áður og er áfram ókeypis. Ef þú samþykkir ekki eru auglýsingarnar ekki sérsniðnar.</li>
                 <li>Þú getur breytt vali þínu hvenær sem er í Stillingum → „Persónuvernd í auglýsingum“.</li>
                 <li>Á iPhone spyr Apple þig auk þess hvort þú leyfir rakningu milli forrita. Þú getur neitað án nokkurra afleiðinga.</li>
             </ul>
+            <p><strong>Engar eigin vafrakökur eða rakningartól.</strong> Appið notar hvorki eigin vafrakökur (cookies) né rakningartól. Eini íhlutur þriðja aðila er Google AdMob-hugbúnaðarpakkinn (SDK) í ókeypis útgáfunni, sem lýst er í þessum lið og getur notað auglýsingaauðkenni tækisins; hann fylgir ekki Premium.</p>
 
             <h3>3.3. Premium (áskrift)</h3>
             <p>Google Play eða App Store innheimtir greiðslu fyrir Premium með aðganginum þínum í versluninni og um hana gilda þeirra eigin skilmálar. Evolution Studios fær hvorki kortið þitt né greiðsluupplýsingar.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Þessi gögn eru eingöngu notuð til að svara fyrirspurn þinni og bæta virkni Apunta Gastos. Þau eru geymd á tölvupóstþjóni okkar sem Zoho Mail rekur (og um hann gilda hans eigin persónuverndarstefnur) og eru varðveitt eins lengi og þarf til að leysa úr fyrirspurn þinni og svara mögulegum tengdum fyrirspurnum.</p>
 
+            <h3>3.9. Gjaldmiðlaumreikningur (exchange-api)</h3>
+            <p>Þegar þú skráir kvittun í öðrum gjaldmiðli en þínum eigin sækir appið gengi dagsins frá exchange-api, opnu hugbúnaðarverkefni sem birtir gengi gjaldmiðla og er utanaðkomandi veitandi þessara gagna. Gengið er sótt um dreifikerfið jsDelivr og, ef það bregst, um Cloudflare Pages, þjónustu Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Gögn.</strong> Beiðnin inniheldur aðeins gjaldmiðilinn og dagsetninguna, ekkert um útgjöld þín. Einu persónuupplýsingarnar sem þessir netþjónar fá eru IP-tala tækisins þíns, sem er nauðsynleg fyrir hvers kyns nettengingu.</li>
+                <li><strong>Tilgangur.</strong> Eingöngu að sækja uppfært gengi gjaldmiðla.</li>
+                <li><strong>Lagagrundvöllur.</strong> Veiting þeirrar þjónustu sem þú biður um þegar þú skráir kvittunina (b-liður 1. mgr. 6. gr. GDPR) eða, eftir atvikum, lögmætir hagsmunir af því að appið virki rétt (f-liður 1. mgr. 6. gr. GDPR).</li>
+                <li><strong>Miðlun til þriðju landa.</strong> Þessir netþjónar kunna að vera utan Evrópska efnahagssvæðisins og tengingin getur því falið í sér miðlun IP-tölu þinnar til þriðja lands.</li>
+            </ul>
+            <p>Án nettengingar notar appið síðustu gengistöfluna sem það sótti og er vistuð í símanum þínum.</p>
+
+            <h3>3.10. Vefsvæðið apuntaapp.com</h3>
+            <p>Vefsvæði Apunta Gastos telur heimsóknir nafnlaust með Cloudflare Web Analytics frá Cloudflare, Inc.: án vafrakakna, án þess að vista IP-töluna og án þess að bera kennsl á nokkurn.</p>
+
             <h2>4. Tilgangur og lagagrundvöllur vinnslunnar</h2>
+            <p>Gögnin sem við vinnum með þegar þú hefur samband við okkur eru unnin í eftirfarandi tilgangi:</p>
             <ul>
                 <li><strong>Að svara fyrirspurn þinni eða tilkynningu</strong> (lagagrundvöllur: efndir samningssambands eða ráðstafanir fyrir samningsgerð, og lögmætir hagsmunir af því að bæta vöruna).</li>
                 <li><strong>Að greina tæknilegar villur í appinu og bæta það</strong> (lagagrundvöllur: lögmætir hagsmunir).</li>
+            </ul>
+            <p>Þau verða ekki notuð til að senda markaðsefni nema þú hafir veitt ótvírætt samþykki þitt fyrir því.</p>
+            <p>Auk þess vinnum við með gögn í eftirfarandi tilgangi, sem tengist Premium, auglýsingum í ókeypis útgáfunni og gjaldmiðlaumreikningi:</p>
+            <ul>
                 <li><strong>Að athuga hvort Premium-áskriftin þín sé virk</strong> (lagagrundvöllur: efndir samnings).</li>
                 <li><strong>Að birta auglýsingar í ókeypis útgáfunni:</strong> sérsniðnar auglýsingar aðeins með samþykki þínu, sem þú getur dregið til baka hvenær sem er í Stillingum → „Persónuvernd í auglýsingum“; ósérsniðnar auglýsingar á grundvelli lögmætra hagsmuna af því að fjármagna ókeypis útgáfuna.</li>
+                <li><strong>Að sækja gengi gjaldmiðla</strong> þegar þú skráir kvittun í öðrum gjaldmiðli (lagagrundvöllur: veiting þeirrar þjónustu sem þú biður um eða lögmætir hagsmunir af því að appið virki rétt; sjá lið 3.9).</li>
             </ul>
             <p>Evolution Studios vinnur EKKI með gögnin sem eru vistuð í tækinu þínu, þar sem við höfum ekki aðgang að þeim.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Nauðsynlegum þjónustuveitendum:</strong> Zoho Mail (tölvupóstþjónn), sem er vinnsluaðili og hefur eigin persónuverndarstefnur og öryggisráðstafanir í samræmi við GDPR.</li>
                 <li><strong>Auglýsingum í ókeypis útgáfunni:</strong> Google Ireland Limited (Google AdMob), með þeim gögnum tækisins sem lýst er í lið 3.2 og samkvæmt eigin persónuverndarstefnu.</li>
+                <li><strong>Gjaldmiðlaumreikningi:</strong> netþjónum exchange-api (jsDelivr og Cloudflare), sem fá aðeins IP-tölu tækisins, eins og útskýrt er í lið 3.9.</li>
                 <li><strong>Forritaverslunum:</strong> Google Play og App Store vinna með gögn um kaup og greiðslu á Premium samkvæmt eigin stefnum.</li>
                 <li><strong>Lögbærum yfirvöldum:</strong> ef lagaskylda krefst þess má afhenda dóms-, lögreglu- eða stjórnvöldum upplýsingar.</li>
             </ul>
-            <p>Við flytjum EKKI gögn út fyrir Evrópska efnahagssvæðið, nema þann flutning sem fylgir tæknilegri þjónustu Zoho Mail og Google, sem hafa þær tryggingar sem GDPR krefst.</p>
+            <p>Við miðlum EKKI gögnum út fyrir Evrópska efnahagssvæðið, nema þeirri miðlun sem fylgir tæknilegri þjónustu Zoho Mail og Google, sem veita þær verndarráðstafanir sem GDPR krefst, og tengingunni við netþjóna gjaldmiðlaumreiknings sem lýst er í lið 3.9, sem getur falið í sér miðlun IP-tölunnar út fyrir Evrópska efnahagssvæðið.</p>
 
             <h2>7. Réttindi þín</h2>
             <p>Sem notandi hefur þú eftirfarandi réttindi varðandi persónuupplýsingar þínar:</p>
@@ -181,7 +204,7 @@
                 <li><strong>Réttur til takmörkunar á vinnslu:</strong> að óska eftir að við takmörkum notkun gagna þinna.</li>
                 <li><strong>Réttur til að flytja eigin gögn:</strong> að fá gögnin þín á skipulegu sniði.</li>
                 <li><strong>Andmælaréttur:</strong> að andmæla vinnslu gagna þinna af ástæðum sem tengjast þínum sérstöku aðstæðum.</li>
-                <li><strong>Réttur til að sæta ekki sjálfvirkum ákvörðunum:</strong> á ekki við hér, þar sem við tökum engar sjálfvirkar ákvarðanir um notendur.</li>
+                <li><strong>Réttur til að sæta ekki ákvörðunum sem byggjast eingöngu á sjálfvirkri vinnslu:</strong> á ekki við hér, þar sem við tökum engar sjálfvirkar ákvarðanir um notendur.</li>
             </ul>
             <p>Til að nýta þessi réttindi skaltu senda okkur tölvupóst á <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a>, segja hver þú ert og hvaða rétt þú vilt nýta. Þar sem útgjöld þín eru aðeins í símanum þínum getur þú sjálf(ur) skoðað þau, leiðrétt eða eytt þeim í appinu. Varðandi auglýsingagögn getur þú breytt vali þínu í Stillingum eða snúið þér til Google.</p>
             <p>Ef þú telur að vinnsla gagna þinna sé ekki í samræmi við gildandi lög getur þú lagt fram kvörtun hjá spænsku persónuverndarstofnuninni (Agencia Española de Protección de Datos, AEPD): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
@@ -196,12 +219,15 @@
             <p>Engin öryggisráðstöfun er þó óbrigðul. Notandinn ber ábyrgð á að verja farsímann sinn með lykilorði, fingrafari eða annarri aðferð, og á að gæta lykilorðs öryggisafrita sinna.</p>
 
             <h2>9. Ólögráða einstaklingar</h2>
-            <p>Apunta Gastos er ekki ætlað einstaklingum yngri en 16 ára.</p>
+            <p>Apunta Gastos er persónulegt verkfæri sem hvorki er beint að né ætlað ólögráða einstaklingum.</p>
 
             <h2>10. Breytingar á þessari stefnu</h2>
             <p>Evolution Studios getur uppfært þessa persónuverndarstefnu til að endurspegla breytingar á appinu, gildandi lögum eða starfsháttum okkar. Ef við breytum henni látum við vita af því í appinu sjálfu og á þessari síðu. Dagsetning síðustu uppfærslu kemur fram efst í þessu skjali.</p>
 
-            <h2>11. Hafðu samband</h2>
+            <h2>11. Tungumál</h2>
+            <p>Þessi persónuverndarstefna var upphaflega samin á spænsku og er þýdd á önnur tungumál eingöngu til hægðarauka fyrir notandann. Komi upp misræmi, tvíræðni eða ágreiningur um túlkun milli spænsku útgáfunnar og einhverrar þýðingar hennar gildir spænska útgáfan ávallt.</p>
+
+            <h2>12. Hafðu samband</h2>
             <p>Ef þú hefur einhverjar spurningar um þessa persónuverndarstefnu eða vinnslu gagna þinna getur þú skrifað okkur:</p>
             <p><strong>Netfang:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Póstfang:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madríd (Spáni).</p>

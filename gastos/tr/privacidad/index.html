@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Apunta Gastos’a dön</a>
 
             <h1>Apunta Gastos Gizlilik Politikası</h1>
-            <p class="fecha-actualizacion">Son güncelleme: 1 Aralık 2026</p>
+            <p class="fecha-actualizacion">Son güncelleme: 14 Aralık 2026</p>
             <p class="nota-borrador">Bilgilendirme amaçlı çeviri (taslak). Şüphe durumunda İspanyolca sürüm geçerlidir. <a href="../../privacidad/">İspanyolca sürüm</a></p>
 
             <p>Evolution Studios S.L. (bundan sonra “Evolution Studios”, “biz”) olarak Apunta Gastos mobil uygulamasının (bundan sonra “Uygulama” veya “Apunta Gastos”) kullanıcılarının gizliliğini korumayı taahhüt ediyoruz. Bu Gizlilik Politikası, hangi bilgileri, hangi amaçla işlediğimizi ve kullanıcı olarak hangi haklara sahip olduğunuzu açıklar.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Temel ilke: harcamalarınız telefonunuzdan DIŞARI ÇIKMAZ</h2>
-            <p>Apunta Gastos’un sunucuları ve kullanıcı hesapları yoktur. Bu şu anlama gelir:</p>
+            <p>Apunta Gastos yerel depolamalı bir uygulamadır: sunucuları ve kullanıcı hesapları yoktur. Bu şu anlama gelir:</p>
             <ul>
                 <li><strong>Apunta Gastos’a girdiğiniz tüm bilgiler (harcamalar, fiş fotoğrafları, maaş, gelirler, limitler, kumbaralar, sabit giderler, abonelikler ve garantiler) yalnızca kullanıcının mobil cihazında, şifreli bir veritabanında saklanır.</strong></li>
                 <li>Evolution Studios’un bu verilere erişimi YOKTUR. Harcamalarınızın, fotoğraflarınızın veya kişisel bilgilerinizin saklandığı sunucularımız YOKTUR.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Nerede saklanırlar.</strong> Fiş fotoğrafları, Uygulamanın cihaz sistemi tarafından korunan özel alanında saklanır. Aynı alan içinde harcamalarınıza ait veriler şifreli bir veritabanında saklanır.</p>
             <p><strong>Fişlerin okunması.</strong> Bir fotoğraf çektiğinizde metin, görüntü internete gönderilmeden telefonun kendisinde okunur. Bu okumadan yalnızca tutar, tarih, mağaza ve mağazanın vergi numarası kullanılır (sonuncusu, mağazanın adını bir dahaki sefere hatırlamak için).</p>
             <p><strong>Hesap ve kayıt yok.</strong> Sizden e-posta, telefon numarası veya şifre istemeyiz.</p>
             <p><strong>Verilerinizi silmek.</strong> Her harcamayı uygulamadan silebilirsiniz. Apunta Gastos’u kaldırırsanız, başka bir yere kaydettiğiniz yedekler hariç, telefonda sakladığı her şey silinir.</p>
@@ -95,6 +97,7 @@
                 <li>Seçiminizi istediğiniz zaman Ayarlar → “Reklam gizliliği” bölümünden değiştirebilirsiniz.</li>
                 <li>iPhone’da Apple ayrıca uygulamalar arası izlemeye izin verip vermediğinizi sorar. Hiçbir sonucu olmadan reddedebilirsiniz.</li>
             </ul>
+            <p><strong>Kendi çerezimiz veya izleyicimiz yok.</strong> Uygulama kendine ait çerez veya izleyici kullanmaz. Tek üçüncü taraf bileşeni, bu maddede açıklanan ve cihazın reklam kimliğini kullanabilen, ücretsiz sürümdeki Google AdMob SDK’sıdır; Premium bu bileşeni içermez.</p>
 
             <h3>3.3. Premium (abonelik)</h3>
             <p>Premium ödemesini, mağaza hesabınız üzerinden Google Play veya App Store tahsil eder ve bu ödeme onların kendi koşullarına tabidir. Evolution Studios kartınızı veya ödeme bilgilerinizi almaz.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Bu veriler yalnızca sorunuzu yanıtlamak ve Apunta Gastos’un işleyişini iyileştirmek için kullanılır. Zoho Mail tarafından yönetilen e-posta sunucumuzda (onun kendi gizlilik politikalarına tabi olarak) saklanır ve sorunuzu ve olası ilgili soruları çözmek için gereken süre boyunca tutulur.</p>
 
-            <h2>4. İşlemenin amacı ve hukuki dayanağı</h2>
+            <h3>3.9. Döviz çevirisi (exchange-api)</h3>
+            <p>Kendi para biriminizden farklı bir para biriminde fiş kaydettiğinizde Uygulama, günün döviz kurlarını, döviz kurlarını yayımlayan ve bu verilerin harici sağlayıcısı olarak hareket eden açık kaynaklı bir proje olan exchange-api’den indirir. Döviz kurları jsDelivr içerik dağıtım ağından, bu başarısız olursa Cloudflare, Inc.’e ait Cloudflare Pages’ten indirilir.</p>
+            <ul>
+                <li><strong>Veriler.</strong> İstek yalnızca para birimini ve tarihi içerir; harcamalarınızdan hiçbir şey içermez. Bu sunucuların aldığı tek kişisel veri, her internet bağlantısı için gerekli olan cihazınızın IP adresidir.</li>
+                <li><strong>Amaç.</strong> Yalnızca güncel döviz kurlarını elde etmek.</li>
+                <li><strong>Hukuki dayanak.</strong> Fişi kaydederken talep ettiğiniz hizmetin ifası (GDPR madde 6/1-b) veya, duruma göre, Uygulamanın düzgün işlemesine yönelik meşru menfaat (GDPR madde 6/1-f).</li>
+                <li><strong>Yurt dışına aktarım.</strong> Bu sunucular Avrupa Ekonomik Alanı dışında bulunabilir; bu nedenle bağlantı, IP adresinizin uluslararası aktarımı anlamına gelebilir.</li>
+            </ul>
+            <p>İnternet yokken Uygulama, telefonunuzda kayıtlı olan en son indirilmiş kur tablosunu kullanır.</p>
+
+            <h3>3.10. apuntaapp.com web sitesi</h3>
+            <p>Apunta Gastos web sitesi, ziyaretleri Cloudflare, Inc.’e ait Cloudflare Web Analytics ile anonim olarak sayar: çerez kullanmadan, IP adresini saklamadan ve hiç kimseyi tanımlamadan.</p>
+
+            <h2>4. İşlemenin amaçları ve hukuki dayanağı</h2>
+            <p>Bizimle iletişime geçtiğinizde işlediğimiz veriler aşağıdaki amaçlarla işlenir:</p>
             <ul>
                 <li><strong>Sorunuzu veya bildiriminizi yanıtlamak</strong> (hukuki dayanak: sözleşme öncesi veya sözleşmeye dayalı ilişkinin ifası ve ürünü geliştirmedeki meşru menfaat).</li>
                 <li><strong>Uygulamanın teknik hatalarını teşhis etmek ve uygulamayı geliştirmek</strong> (hukuki dayanak: meşru menfaat).</li>
+            </ul>
+            <p>Bu veriler, bu konuda açık rıza vermediğiniz sürece ticari iletişim gönderimi için kullanılmaz.</p>
+            <p>Ayrıca verileri Premium, ücretsiz sürümdeki reklamlar ve döviz çevirisiyle ilgili aşağıdaki amaçlarla işleriz:</p>
+            <ul>
                 <li><strong>Premium aboneliğinizin etkin olup olmadığını kontrol etmek</strong> (hukuki dayanak: sözleşmenin ifası).</li>
                 <li><strong>Ücretsiz sürümde reklam göstermek:</strong> kişiselleştirilmiş reklamlar yalnızca, istediğiniz zaman Ayarlar → “Reklam gizliliği” bölümünden geri alabileceğiniz rızanızla; kişiselleştirilmemiş reklamlar ise ücretsiz sürümü finanse etmedeki meşru menfaate dayanarak.</li>
+                <li><strong>Döviz kurlarını elde etmek:</strong> başka bir para biriminde fiş kaydettiğinizde (hukuki dayanak: talep ettiğiniz hizmetin ifası veya Uygulamanın düzgün işlemesine yönelik meşru menfaat; bkz. madde 3.9).</li>
             </ul>
             <p>Cihazınızda yerel olarak saklanan veriler, erişimimiz olmadığı için Evolution Studios tarafından İŞLENMEZ.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Gerekli hizmet sağlayıcılar:</strong> Veri işleyen olarak hareket eden ve GDPR’a uygun kendi gizlilik politikalarına ve güvenlik önlemlerine sahip Zoho Mail (e-posta sunucusu).</li>
                 <li><strong>Ücretsiz sürümdeki reklamlar:</strong> 3.2. maddede açıklanan cihaz verileriyle ve kendi gizlilik politikasına göre Google Ireland Limited (Google AdMob).</li>
+                <li><strong>Döviz çevirisi:</strong> 3.9. maddede açıklandığı üzere yalnızca cihazın IP adresini alan exchange-api sunucuları (jsDelivr ve Cloudflare).</li>
                 <li><strong>Uygulama mağazaları:</strong> Google Play ve App Store, Premium satın alma ve ödeme verilerini kendi politikalarına göre işler.</li>
                 <li><strong>Yetkili makamlar:</strong> yasal bir yükümlülük olması hâlinde bilgiler adli, kolluk veya idari makamlara iletilebilir.</li>
             </ul>
-            <p>Zoho Mail ve Google’ın teknik hizmetlerinin doğasında bulunan ve GDPR’ın gerektirdiği güvencelere sahip aktarımlar dışında, Avrupa Ekonomik Alanı dışına uluslararası veri aktarımı YAPMAYIZ.</p>
+            <p>Zoho Mail ve Google’ın teknik hizmetlerinin doğasında bulunan ve GDPR’ın gerektirdiği güvencelere sahip aktarımlar ile 3.9. maddede açıklanan ve IP adresinin Avrupa Ekonomik Alanı dışına aktarılması anlamına gelebilecek döviz çevirisi sunucularıyla bağlantı dışında, Avrupa Ekonomik Alanı dışına uluslararası veri aktarımı YAPMAYIZ.</p>
 
             <h2>7. Haklarınız</h2>
             <p>Kullanıcı olarak kişisel verilerinizle ilgili şu haklara sahipsiniz:</p>
@@ -196,12 +219,15 @@
             <p>Bununla birlikte hiçbir güvenlik önlemi kusursuz değildir. Kullanıcı, mobil cihazını şifre, parmak izi veya başka bir yöntemle korumaktan ve yedeklerinin şifresini saklamaktan sorumludur.</p>
 
             <h2>9. Reşit olmayanlar</h2>
-            <p>Apunta Gastos 16 yaşından küçükler için tasarlanmamıştır.</p>
+            <p>Apunta Gastos, reşit olmayanlara yönelik olmayan ve onlar için tasarlanmamış kişisel bir araçtır.</p>
 
             <h2>10. Bu politikadaki değişiklikler</h2>
             <p>Evolution Studios, bu Gizlilik Politikasını uygulamadaki, yürürlükteki mevzuattaki veya uygulamalarımızdaki değişiklikleri yansıtmak için güncelleyebilir. Değiştirirsek, bunu uygulamanın kendisinde ve bu sayfada duyururuz. Son güncelleme tarihi bu belgenin başında yer alır.</p>
 
-            <h2>11. İletişim</h2>
+            <h2>11. Dil</h2>
+            <p>Bu Gizlilik Politikası aslen İspanyolca olarak hazırlanmış olup diğer dillere yalnızca kullanıcının kolaylığı için çevrilmiştir. İspanyolca sürüm ile çevirilerinden herhangi biri arasında farklılık, belirsizlik veya yorum uyuşmazlığı olması hâlinde her durumda İspanyolca sürüm esas alınır.</p>
+
+            <h2>12. İletişim</h2>
             <p>Bu Gizlilik Politikası veya verilerinizin işlenmesiyle ilgili her türlü soru için bize şu adresten yazabilirsiniz:</p>
             <p><strong>E-posta:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Posta adresi:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (İspanya).</p>

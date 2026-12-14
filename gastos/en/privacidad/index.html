@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Back to Apunta Gastos</a>
 
             <h1>Apunta Gastos Privacy Policy</h1>
-            <p class="fecha-actualizacion">Last updated: 1 December 2026</p>
+            <p class="fecha-actualizacion">Last updated: 14 December 2026</p>
             <p class="nota-borrador">Courtesy translation (draft). In case of doubt, the Spanish version prevails. <a href="../../privacidad/">Spanish version</a></p>
 
             <p>At Evolution Studios S.L. (hereinafter, "Evolution Studios", "we") we are committed to protecting the privacy of the users of the Apunta Gastos mobile application (hereinafter, "the App" or "Apunta Gastos"). This Privacy Policy explains what information we process, for what purpose and what rights you have as a user.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Core principle: your expenses do NOT leave your phone</h2>
-            <p>Apunta Gastos has no servers and no user accounts. This means that:</p>
+            <p>Apunta Gastos is a local storage application: it has no servers and no user accounts. This means that:</p>
             <ul>
                 <li><strong>All the information you enter in Apunta Gastos (expenses, receipt photos, salary, income, limits, savings pots, fixed expenses, subscriptions and warranties) is stored exclusively on the user's mobile device, in an encrypted database.</strong></li>
                 <li>Evolution Studios does NOT have access to this data. We do NOT have servers where your expenses, your photos or your personal information are stored.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Where they are stored.</strong> Receipt photos are stored in the App's private storage area, protected by the device's operating system. Within that same area, your expense data is stored in an encrypted database.</p>
             <p><strong>Reading receipts.</strong> When you take a photo, the text is read on the phone itself, without sending the image over the internet. From that reading, only the amount, the date, the shop and its tax ID (NIF) are used (the latter, to remember the shop's name next time).</p>
             <p><strong>No account or sign-up.</strong> We do not ask for your email, phone number or password.</p>
             <p><strong>Deleting your data.</strong> You can delete each expense from the app. If you uninstall Apunta Gastos, everything it stored on the phone is deleted, except for any backups you have saved elsewhere.</p>
@@ -95,6 +97,7 @@
                 <li>You can change your choice at any time in Settings → “Ad privacy”.</li>
                 <li>On iPhone, Apple also asks whether you allow tracking across apps. You can say no without any consequence.</li>
             </ul>
+            <p><strong>No cookies or trackers of our own.</strong> The App does not use any cookies or trackers of its own. The only third-party component is the Google AdMob SDK in the free version, described in this section, which may use the device's advertising identifier; Premium does not include it.</p>
 
             <h3>3.3. Premium (subscription)</h3>
             <p>Payment for Premium is collected by Google Play or the App Store through your store account, and is governed by their own terms. Evolution Studios does not receive your card or your payment details.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>This data is used exclusively to deal with your enquiry and to improve how Apunta Gastos works. It is stored on our email server managed by Zoho Mail (subject to its own privacy policies), and kept for as long as necessary to resolve your enquiry and deal with any related enquiries.</p>
 
-            <h2>4. Purpose and legal basis of the processing</h2>
+            <h3>3.9. Currency conversion (exchange-api)</h3>
+            <p>When you add a receipt in a currency other than your own, the App downloads the day's exchange rates from exchange-api, an open-source project that publishes currency exchange rates and acts as an external provider of that data. The exchange rates are downloaded from the jsDelivr content delivery network and, if that fails, from Cloudflare Pages, operated by Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Data.</strong> The request only contains the currency and the date, nothing about your expenses. The only personal data those servers receive is your device's IP address, which is necessary for any internet connection.</li>
+                <li><strong>Purpose.</strong> Solely to obtain up-to-date currency exchange rates.</li>
+                <li><strong>Legal basis.</strong> Performance of the service you request when adding the receipt (Art. 6(1)(b) GDPR) or, where applicable, our legitimate interest in the proper functioning of the App (Art. 6(1)(f) GDPR).</li>
+                <li><strong>International transfer.</strong> Those servers may be located outside the European Economic Area, so the connection may involve an international transfer of your IP address.</li>
+            </ul>
+            <p>Without an internet connection, the App uses the last exchange rate table it downloaded, stored on your phone.</p>
+
+            <h3>3.10. The apuntaapp.com website</h3>
+            <p>The Apunta Gastos website counts visits anonymously using Cloudflare Web Analytics, provided by Cloudflare, Inc.: without cookies, without storing the IP address and without identifying anyone.</p>
+
+            <h2>4. Purposes and legal basis of the processing</h2>
+            <p>The data we process when you contact us is used for the following purposes:</p>
             <ul>
                 <li><strong>Replying to your enquiry or report</strong> (legal basis: performance of a pre-contractual or contractual relationship, and legitimate interest in improving the product).</li>
                 <li><strong>Diagnosing technical faults in the application and improving it</strong> (legal basis: legitimate interest).</li>
+            </ul>
+            <p>It will not be used to send commercial communications unless you have given your express consent to this.</p>
+            <p>In addition, we process data for the following purposes, relating to Premium, advertising in the free version and currency conversion:</p>
+            <ul>
                 <li><strong>Checking whether your Premium subscription is active</strong> (legal basis: performance of the contract).</li>
-                <li><strong>Showing advertising in the free version:</strong> personalised ads, only with your consent, which you can withdraw at any time in Settings → “Ad privacy”; non-personalised ads, on the basis of the legitimate interest in funding the free version.</li>
+                <li><strong>Showing advertising in the free version:</strong> personalised ads, only with your consent, which you can withdraw at any time in Settings → “Ad privacy”; non-personalised ads, on the basis of our legitimate interest in funding the free version.</li>
+                <li><strong>Obtaining currency exchange rates</strong> when you add a receipt in another currency (legal basis: performance of the service you request or legitimate interest in the proper functioning of the App; see section 3.9).</li>
             </ul>
             <p>The data stored locally on your device is NOT processed by Evolution Studios, as we have no access to it.</p>
 
@@ -165,12 +187,13 @@
             <h2>6. Recipients of the data</h2>
             <p>We do NOT share your personal data with third parties, except:</p>
             <ul>
-                <li><strong>Necessary service providers:</strong> Zoho Mail (email server), which acts as data processor and has its own privacy policies and security measures in line with the GDPR.</li>
+                <li><strong>Necessary service providers:</strong> Zoho Mail (email server), which acts as a data processor and has its own privacy policies and security measures in line with the GDPR.</li>
                 <li><strong>Advertising in the free version:</strong> Google Ireland Limited (Google AdMob), with the device data described in section 3.2 and under its own privacy policy.</li>
+                <li><strong>Currency conversion:</strong> the exchange-api servers (jsDelivr and Cloudflare), which only receive the device's IP address, as explained in section 3.9.</li>
                 <li><strong>App stores:</strong> Google Play and the App Store process the purchase and payment data for Premium under their own policies.</li>
                 <li><strong>Competent authorities:</strong> where there is a legal obligation, information may be disclosed to judicial, police or administrative authorities.</li>
             </ul>
-            <p>We do NOT carry out international transfers of data outside the European Economic Area, except those inherent to the technical services of Zoho Mail and Google, which provide the safeguards required by the GDPR.</p>
+            <p>We do NOT carry out international transfers of data outside the European Economic Area, except those inherent to the technical services of Zoho Mail and Google, which provide the safeguards required by the GDPR, and the connection to the currency conversion servers described in section 3.9, which may involve the transfer of the IP address outside the European Economic Area.</p>
 
             <h2>7. Your rights</h2>
             <p>As a user, you have the following rights in relation to your personal data:</p>
@@ -181,7 +204,7 @@
                 <li><strong>Right to restriction of processing:</strong> to request that we limit the use of your data.</li>
                 <li><strong>Right to data portability:</strong> to receive your data in a structured format.</li>
                 <li><strong>Right to object:</strong> to object to the processing of your data on grounds relating to your particular situation.</li>
-                <li><strong>Right not to be subject to automated decisions:</strong> not applicable in this case, as we do not take automated decisions about users.</li>
+                <li><strong>Right not to be subject to automated individual decision-making:</strong> not applicable in this case, as we do not make automated decisions about users.</li>
             </ul>
             <p>To exercise these rights, send us an email at <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a> identifying yourself and stating which right you wish to exercise. As your expenses are only on your phone, you can view, correct or delete them yourself from the app. For advertising data, you can change your choice in Settings or contact Google.</p>
             <p>If you consider that the processing of your data does not comply with the regulations in force, you can lodge a complaint with the Spanish Data Protection Agency, Agencia Española de Protección de Datos (AEPD): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
@@ -196,12 +219,15 @@
             <p>However, no security measure is infallible. The user is responsible for protecting their mobile device with a password, fingerprint or any other method, and for keeping the password of their backups safe.</p>
 
             <h2>9. Minors</h2>
-            <p>Apunta Gastos is not intended for children under 16.</p>
+            <p>Apunta Gastos is a personal tool that is neither directed at nor intended for minors.</p>
 
             <h2>10. Changes to this policy</h2>
             <p>Evolution Studios may update this Privacy Policy to reflect changes in the application, in the applicable legislation or in our practices. If we change it, we will let you know in the application itself and on this page. The date of the last update appears at the beginning of this document.</p>
 
-            <h2>11. Contact</h2>
+            <h2>11. Language</h2>
+            <p>This Privacy Policy was originally drafted in Spanish and has been translated into other languages solely for the user's convenience. In the event of any discrepancy, ambiguity or conflict of interpretation between the Spanish version and any of its translations, the Spanish version shall prevail at all times.</p>
+
+            <h2>12. Contact</h2>
             <p>For any question about this Privacy Policy or the processing of your data, you can write to us at:</p>
             <p><strong>Email:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postal address:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spain).</p>

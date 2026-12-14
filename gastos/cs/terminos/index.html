@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Zpět na Apunta Gastos</a>
 
             <h1>Podmínky používání aplikace Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Poslední aktualizace: 1. prosince 2026</p>
+            <p class="fecha-actualizacion">Poslední aktualizace: 14. prosince 2026</p>
             <p class="nota-borrador">Informativní překlad (koncept). V případě pochybností platí španělská verze. <a href="../../terminos/">Španělská verze</a></p>
 
             <p>Tyto Podmínky používání (dále jen „Podmínky“) upravují používání mobilní aplikace Apunta Gastos (dále jen „Aplikace“ nebo „Apunta Gastos“), jejímž vlastníkem je Evolution Studios S.L. (dále jen „Evolution Studios“), DIČ (NIF) B67791475, se sídlem Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Španělsko).</p>
@@ -50,6 +51,8 @@
             <p>Apunta Gastos poskytuje nástroje pro osobní organizaci, ale <strong>NENÍ bankovní ani finanční službou ani službou poradenství</strong>. Apunta Gastos se NEPŘIPOJUJE k bankám, NEPŘEVÁDÍ peníze, NEPROVÁDÍ platby a NERADÍ v oblasti investic, spoření ani daní.</p>
 
             <h2>2. Bezplatná základní verze a předplatné Premium</h2>
+
+            <p>Stažení Aplikace a platba za Premium se navíc řídí podmínkami používání obchodu, ze kterého je Aplikace stažena (Google Play nebo App Store).</p>
 
             <h3>2.1. Základní verze</h3>
             <p>Stažení a používání základní verze Apunta Gastos jsou zdarma, bez časového omezení. Základní verze zobrazuje reklamní banner Google AdMob, jak je vysvětleno v <a href="../privacidad/">Zásadách ochrany osobních údajů</a>.</p>
@@ -83,8 +86,11 @@
             <p>Jakmile předplatné přestane být aktivní, Aplikace se vrátí k základní verzi s reklamou a funkce Premium se uzavřou. <strong>Žádné údaje se nesmažou:</strong> zapsané předplatné a záruky zůstanou viditelné, ale neupozorňují a nelze přidávat nové. Pokud se Uživatel znovu předplatí, vše bude tak, jak to zanechal. Pomocí „Obnovit nákupy“ Aplikace obnoví platné předplatné v jiném mobilu se stejným účtem v obchodě.</p>
 
             <h3>2.6. Vrácení peněz</h3>
-            <p>Platby se zpracovávají prostřednictvím příslušné platformy (Google Play, App Store), která vystupuje jako zprostředkovatel a uplatňuje své vlastní podmínky plateb, fakturace, DPH a vracení peněz. Žádosti o vrácení peněz je třeba směřovat na příslušnou platformu v souladu s jejími zásadami.</p>
-            <p>Práva spotřebitele vyplývající ze španělských a evropských předpisů zůstávají zachována.</p>
+            <p>Platby zpracovává příslušný obchod (Google Play, App Store), který vystupuje jako zprostředkovatel a uplatňuje své vlastní podmínky plateb, fakturace, DPH a vracení peněz. Žádosti o vrácení peněz je třeba podávat u příslušného obchodu v souladu s jeho pravidly.</p>
+            <p>Tím nejsou dotčena práva spotřebitele vyplývající ze španělských a evropských právních předpisů.</p>
+
+            <h3>2.7. Změny funkcí Premium</h3>
+            <p>Evolution Studios si vyhrazuje právo přidávat, měnit nebo odebírat funkce verze Premium za účelem zlepšení služby, pokud tím podstatně nesníží hodnotu verze, kterou již Uživatel zaplatil.</p>
 
             <h2>3. Povaha nástroje a odpovědnost Uživatele</h2>
 
@@ -98,6 +104,8 @@
                 <li><strong>Automatické čtení účtenek může obsahovat chyby.</strong> Automatické rozpoznávání textu z fotografií není neomylné. Výsledek může ovlivnit kvalita fotky, osvětlení, stav účtenky a další faktory. Uživatel musí přečtenou částku a datum vždy zkontrolovat a v případě potřeby opravit.</li>
 
                 <li><strong>Čísla v Aplikaci jsou orientační.</strong> To, co zbývá z měsíce, denní výdaje, procenta limitů, odhadované datum u pokladniček a srovnání mezi měsíci se vypočítávají z údajů, které Uživatel zapsal.</li>
+
+                <li><strong>Informace v Aplikaci mají pouze informativní povahu.</strong> Informace, metriky, upozornění, simulace a odhady úspor, které Aplikace vytváří, mají výhradně informativní a orientační povahu. V žádném případě nepředstavují finanční, daňové ani účetní poradenství ani investiční doporučení.</li>
             </ul>
 
             <h2>4. Omezení odpovědnosti</h2>
@@ -123,18 +131,33 @@
 
             <h2>6. Společné výdaje</h2>
 
-            <p>Uživatel rozhoduje, s kým svou Aplikaci propojí a které výdaje sdílí, a odpovídá za to, že sdílí jen informace, které má právo sdílet. Změny a smazání společného výdaje se při synchronizaci přenesou do druhého mobilu; pokud oba změní stejný výdaj, platí poslední změna. Evolution Studios do této výměny nezasahuje; probíhá přímo mezi oběma mobily nebo prostřednictvím souboru, který Uživatel odešle.</p>
+            <h3>6.1. Jak to funguje</h3>
+            <p>Aplikace dává Uživatelům k dispozici funkce, které umožňují sdílet informace, dokumenty a fotografie účtenek nebo faktur s jinými Uživateli podle jejich volby. Sdílejí se pouze výdaje, které Uživatel označí jako „Domácnost“, pouze s osobou, se kterou se propojí pomocí QR kódu, a pouze tehdy, když se tak Uživatel rozhodne: klepnutím na „Synchronizovat“, přímo z jednoho zařízení do druhého prostřednictvím stejné wifi sítě, nebo odesláním šifrovaného souboru, který Aplikace vytvoří, zvoleným způsobem (například přes WhatsApp). Změny a smazání společného výdaje se při synchronizaci přenesou do druhého zařízení; pokud oba změní stejný výdaj, platí poslední změna.</p>
+            <p>Aplikace je pouze technickým nástrojem pro správu a sdílení výdajů. Evolution Studios nedohlíží na osobní vztahy mezi Uživateli téže domácnosti, neověřuje je ani je nekontroluje.</p>
+
+            <h3>6.2. Odpovědnost sdílejícího Uživatele</h3>
+            <p>Uživatel bere na vědomí a souhlasí s tím, že rozhodnutí sdílet informace činí na svou výhradní odpovědnost. Kdo sdílí účtenky nebo faktury, prohlašuje, že je k tomu oprávněn, a nese riziko zpřístupnění osobních nebo finančních údajů, které mohou obsahovat, jako jsou adresy, poslední číslice platebních karet nebo spotřební návyky.</p>
+            <p><strong>Uživatel je výslovně upozorňován, že jakmile informace opustí jeho zařízení, zůstává uložena v zařízení druhého Uživatele a přestává být pod jeho kontrolou: nemůže ji získat zpět a Evolution Studios nemůže zaručit její výmaz.</strong> I když Uživatel společný výdaj smaže a toto smazání se při synchronizaci přenese do druhého zařízení, příjemce si jej mohl uchovat jiným způsobem (například v přijatém souboru nebo na snímku obrazovky) a to, co již obdržel, zůstává v jeho zařízení i po ukončení sdílení.</p>
+
+            <h3>6.3. Vyloučení odpovědnosti</h3>
+            <p>Evolution Studios sdílené informace neukládá ani nepřijímá; ty se přenášejí přímo mezi zařízeními Uživatelů nebo prostřednictvím souboru, který si sami odešlou. Evolution Studios proto nekontroluje ani nezaručuje, jak příjemci s přijatými údaji naloží. Evolution Studios tedy nenese žádnou odpovědnost za jakékoli zpřístupnění, pozměnění, zneužití nebo protiprávní užití informací sdílených jiným Uživatelem prostřednictvím Aplikace, jehož se Uživatel dopustí, včetně jejich stažení, pořízení snímku obrazovky nebo neoprávněného šíření.</p>
+
+            <h3>6.4. Mlčenlivost mezi Uživateli</h3>
+            <p>Uživatelé se zavazují respektovat soukromí ostatních Uživatelů a nepoužívat sdílené údaje k jiným účelům než ke sledování výdajů domácnosti.</p>
+
+            <h3>6.5. Odškodnění</h3>
+            <p>V rozsahu, v jakém to připouštějí předpisy na ochranu spotřebitele, se Uživatel, který údaj sdílí, zavazuje odškodnit Evolution Studios a zprostit ji odpovědnosti vůči jakýmkoli nárokům, škodám nebo sankcím vyplývajícím ze zneužití tohoto údaje jinými Uživateli.</p>
 
             <h2>7. Duševní a průmyslové vlastnictví</h2>
 
             <p>Apunta Gastos, její zdrojový kód, design, značka, logo, texty, obrázky, snímky obrazovky, dokumentace a jakýkoli další související obsah jsou vlastnictvím společnosti Evolution Studios S.L. a jsou chráněny španělskými a mezinárodními předpisy o duševním a průmyslovém vlastnictví.</p>
 
-            <p>Stažením Aplikace získává Uživatel osobní, nevýhradní, nepřevoditelnou a omezenou licenci k používání Aplikace ve svých zařízeních, výhradně k zamýšleným účelům. Je výslovně zakázáno:</p>
+            <p>Stažením Aplikace získává Uživatel osobní, nevýhradní, nepřevoditelnou a omezenou licenci k užívání Aplikace ve svých zařízeních, výhradně k účelům, k nimž je určena. Je výslovně zakázáno:</p>
 
             <ul>
                 <li>Rozmnožovat, šířit, upravovat, dekompilovat, zpětně analyzovat Aplikaci nebo z ní vytvářet odvozená díla.</li>
                 <li>Poskytovat podlicence, prodávat, pronajímat, půjčovat nebo převádět Aplikaci třetím stranám.</li>
-                <li>Odstraňovat nebo měnit upozornění na autorská práva, ochranné známky nebo jakékoli identifikační prvky.</li>
+                <li>Odstraňovat nebo měnit označení autorských práv, ochranných známek nebo jakékoli jiné identifikační prvky.</li>
                 <li>Používat Aplikaci nebo její prvky v konkurenčních aplikacích nebo podobných službách.</li>
             </ul>
 
@@ -160,19 +183,19 @@
 
             <p>Tyto Podmínky zůstávají v platnosti po celou dobu, kdy Uživatel Aplikaci používá. Evolution Studios může pozastavit nebo ukončit přístup k Aplikaci, pokud Uživatel tyto Podmínky závažně poruší, zejména v případě podvodného používání, porušení duševního vlastnictví nebo pokusu o poškození systému.</p>
 
-            <h2>12. Podmínky obchodů</h2>
-
-            <p>Stažení Aplikace a platba za Premium navíc podléhají podmínkám používání obchodu, ze kterého se Aplikace stahuje (Google Play nebo App Store).</p>
-
-            <h2>13. Oddělitelnost ustanovení</h2>
+            <h2>12. Oddělitelnost ustanovení</h2>
 
             <p>Pokud by některé ustanovení těchto Podmínek bylo příslušným orgánem prohlášeno za neplatné nebo nevymahatelné, ostatní ustanovení zůstávají plně platná a účinná.</p>
 
-            <h2>14. Rozhodné právo a příslušnost soudů</h2>
+            <h2>13. Rozhodné právo a příslušnost soudů</h2>
 
             <p>Tyto Podmínky se řídí španělským právem.</p>
 
-            <p>K řešení jakéhokoli sporu jsou příslušné soudy podle bydliště Uživatele, pokud jedná jako spotřebitel, v souladu s předpisy na ochranu spotřebitelů a uživatelů.</p>
+            <p>K řešení jakéhokoli sporu jsou příslušné soudy podle bydliště Uživatele, pokud jedná jako spotřebitel, v souladu s předpisy na ochranu spotřebitele.</p>
+
+            <h2>14. Jazyk</h2>
+
+            <p>Tyto Podmínky byly původně vyhotoveny ve španělštině a do jiných jazyků byly přeloženy výhradně pro pohodlí Uživatele. V případě jakéhokoli rozporu, nejednoznačnosti nebo sporu o výklad mezi španělským zněním a kterýmkoli z jeho překladů má vždy přednost španělské znění.</p>
 
             <h2>15. Kontakt</h2>
 

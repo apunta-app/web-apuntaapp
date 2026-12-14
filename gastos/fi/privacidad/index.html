@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Takaisin Apunta Gastosiin</a>
 
             <h1>Apunta Gastosin tietosuojakäytäntö</h1>
-            <p class="fecha-actualizacion">Päivitetty viimeksi 1.12.2026</p>
+            <p class="fecha-actualizacion">Päivitetty viimeksi 14.12.2026</p>
             <p class="nota-borrador">Epävirallinen käännös (luonnos). Epäselvissä tapauksissa espanjankielinen versio on ratkaiseva. <a href="../../privacidad/">Espanjankielinen versio</a></p>
 
             <p>Evolution Studios S.L. (jäljempänä ”Evolution Studios”, ”me”) on sitoutunut suojaamaan Apunta Gastos -mobiilisovelluksen (jäljempänä ”Sovellus” tai ”Apunta Gastos”) käyttäjien yksityisyyttä. Tässä tietosuojakäytännössä kerrotaan, mitä tietoja käsittelemme, mihin tarkoitukseen ja mitä oikeuksia sinulla on käyttäjänä.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Perusperiaate: menosi EIVÄT lähde puhelimestasi</h2>
-            <p>Apunta Gastosilla ei ole palvelimia eikä käyttäjätilejä. Tämä tarkoittaa, että:</p>
+            <p>Apunta Gastos on paikallisesti tietoja tallentava sovellus: sillä ei ole palvelimia eikä käyttäjätilejä. Tämä tarkoittaa, että:</p>
             <ul>
                 <li><strong>Kaikki Apunta Gastosiin syöttämäsi tiedot (menot, kuittien kuvat, palkka, tulot, rajat, säästöpossut, kiinteät menot, tilaukset ja takuut) tallennetaan ainoastaan käyttäjän mobiililaitteeseen salattuun tietokantaan.</strong></li>
                 <li>Evolution Studiosilla EI ole pääsyä näihin tietoihin. Meillä EI ole palvelimia, joille menosi, kuvasi tai henkilötietosi tallennettaisiin.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Mihin ne tallennetaan.</strong> Kuittien kuvat tallennetaan Sovelluksen yksityiseen tallennustilaan, jota laitteen järjestelmä suojaa. Samassa tilassa menojesi tiedot tallennetaan salattuun tietokantaan.</p>
             <p><strong>Kuittien lukeminen.</strong> Kun otat kuvan, teksti luetaan itse puhelimessa, eikä kuvaa lähetetä internetiin. Luetusta tekstistä käytetään vain summaa, päivämäärää, kauppaa ja sen verotunnistetta (NIF) (viimeksi mainittua kaupan nimen muistamiseen seuraavalla kerralla).</p>
             <p><strong>Ei tiliä eikä rekisteröitymistä.</strong> Emme kysy sähköpostiosoitettasi, puhelinnumeroasi emmekä salasanaa.</p>
             <p><strong>Tietojesi poistaminen.</strong> Voit poistaa jokaisen menon sovelluksessa. Jos poistat Apunta Gastosin, kaikki sen puhelimeen tallentamat tiedot poistetaan, paitsi varmuuskopiot, jotka olet itse tallentanut muualle.</p>
@@ -95,6 +97,7 @@
                 <li>Voit muuttaa valintaasi milloin tahansa kohdassa Asetukset → ”Mainosten tietosuoja”.</li>
                 <li>iPhonessa Apple kysyy lisäksi, sallitko seurannan sovellusten välillä. Voit kieltäytyä ilman mitään seurauksia.</li>
             </ul>
+            <p><strong>Ei omia evästeitä eikä seurantatekniikoita.</strong> Sovellus ei käytä omia evästeitä eikä seurantatekniikoita. Ainoa kolmannen osapuolen komponentti on ilmaisversion Google AdMob -ohjelmistokehitysrajapinta (SDK), joka on kuvattu tässä kohdassa ja joka voi käyttää laitteen mainostunnistetta; Premium-versiossa sitä ei ole.</p>
 
             <h3>3.3. Premium (tilaus)</h3>
             <p>Premiumin maksun veloittaa Google Play tai App Store kauppatilisi kautta, ja siihen sovelletaan niiden omia ehtoja. Evolution Studios ei saa korttiasi eikä maksutietojasi.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Näitä tietoja käytetään ainoastaan kysymykseesi vastaamiseen ja Apunta Gastosin toiminnan parantamiseen. Ne tallennetaan Zoho Mailin hallinnoimalle sähköpostipalvelimellemme (johon sovelletaan Zohon omia tietosuojakäytäntöjä), ja niitä säilytetään niin kauan kuin on tarpeen kysymyksesi ratkaisemiseksi ja siihen liittyviin kysymyksiin vastaamiseksi.</p>
 
-            <h2>4. Käsittelyn tarkoitus ja oikeusperuste</h2>
+            <h3>3.9. Valuuttamuunnos (exchange-api)</h3>
+            <p>Kun kirjaat kuitin muussa kuin omassa valuutassasi, Sovellus lataa päivän valuuttakurssit exchange-api-palvelusta. Se on avoimen lähdekoodin projekti, joka julkaisee valuuttakursseja ja toimii näiden tietojen ulkoisena toimittajana. Valuuttakurssit ladataan jsDelivr-jakeluverkosta ja, jos se ei toimi, Cloudflare, Inc:n Cloudflare Pages -palvelusta.</p>
             <ul>
-                <li><strong>Kysymykseesi tai ilmoitukseesi vastaaminen</strong> (oikeusperuste: sopimusta edeltävä tai sopimussuhde sekä oikeutettu etu tuotteen parantamiseen).</li>
+                <li><strong>Tiedot.</strong> Pyyntö sisältää vain valuutan ja päivämäärän, ei mitään menoistasi. Ainoa henkilötieto, jonka nämä palvelimet saavat, on laitteesi IP-osoite, joka on välttämätön kaikissa internetyhteyksissä.</li>
+                <li><strong>Tarkoitus.</strong> Ainoastaan ajantasaisten valuuttakurssien hakeminen.</li>
+                <li><strong>Oikeusperuste.</strong> Pyytämäsi palvelun toteuttaminen kuittia kirjattaessa (GDPR:n 6 artiklan 1 kohdan b alakohta) tai tapauksen mukaan oikeutettu etu Sovelluksen asianmukaiseen toimintaan (GDPR:n 6 artiklan 1 kohdan f alakohta).</li>
+                <li><strong>Siirto kolmansiin maihin.</strong> Nämä palvelimet voivat sijaita Euroopan talousalueen ulkopuolella, joten yhteys voi merkitä IP-osoitteesi siirtoa kolmanteen maahan.</li>
+            </ul>
+            <p>Ilman internetyhteyttä Sovellus käyttää viimeksi lataamaansa valuuttakurssitaulukkoa, joka on tallennettu puhelimeesi.</p>
+
+            <h3>3.10. Verkkosivusto apuntaapp.com</h3>
+            <p>Apunta Gastosin verkkosivusto laskee käynnit anonyymisti Cloudflare, Inc:n Cloudflare Web Analytics -palvelulla: ilman evästeitä, tallentamatta IP-osoitetta ja ketään tunnistamatta.</p>
+
+            <h2>4. Käsittelyn tarkoitus ja oikeusperuste</h2>
+            <p>Tietoja, joita käsittelemme, kun otat meihin yhteyttä, käsitellään seuraaviin tarkoituksiin:</p>
+            <ul>
+                <li><strong>Kysymykseesi tai ilmoitukseesi vastaaminen</strong> (oikeusperuste: sopimusta edeltävien toimenpiteiden toteuttaminen tai sopimuksen täytäntöönpano sekä oikeutettu etu tuotteen parantamiseen).</li>
                 <li><strong>Sovelluksen teknisten vikojen selvittäminen ja sovelluksen parantaminen</strong> (oikeusperuste: oikeutettu etu).</li>
+            </ul>
+            <p>Tietoja ei käytetä suoramarkkinointiviestien lähettämiseen, ellet ole antanut siihen nimenomaista suostumustasi.</p>
+            <p>Lisäksi käsittelemme tietoja seuraaviin tarkoituksiin, jotka liittyvät Premiumiin, ilmaisversion mainontaan ja valuuttamuunnokseen:</p>
+            <ul>
                 <li><strong>Sen tarkistaminen, onko Premium-tilauksesi voimassa</strong> (oikeusperuste: sopimuksen täytäntöönpano).</li>
                 <li><strong>Mainosten näyttäminen ilmaisversiossa:</strong> kohdennetut mainokset vain suostumuksellasi, jonka voit perua milloin tahansa kohdassa Asetukset → ”Mainosten tietosuoja”; kohdentamattomat mainokset oikeutetun edun perusteella, joka liittyy ilmaisversion rahoittamiseen.</li>
+                <li><strong>Valuuttakurssien hakeminen</strong>, kun kirjaat kuitin muussa valuutassa (oikeusperuste: pyytämäsi palvelun toteuttaminen tai oikeutettu etu Sovelluksen asianmukaiseen toimintaan; ks. kohta 3.9).</li>
             </ul>
             <p>Evolution Studios EI käsittele laitteeseesi paikallisesti tallennettuja tietoja, koska meillä ei ole niihin pääsyä.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Välttämättömät palveluntarjoajat:</strong> Zoho Mail (sähköpostipalvelin), joka toimii henkilötietojen käsittelijänä ja jolla on omat tietosuojakäytäntönsä ja GDPR:n mukaiset turvatoimet.</li>
                 <li><strong>Ilmaisversion mainonta:</strong> Google Ireland Limited (Google AdMob) kohdassa 3.2 kuvattujen laitetietojen osalta ja omien tietosuojakäytäntöjensä mukaisesti.</li>
+                <li><strong>Valuuttamuunnos:</strong> exchange-api-palvelun palvelimet (jsDelivr ja Cloudflare), jotka saavat ainoastaan laitteen IP-osoitteen, kuten kohdassa 3.9 kerrotaan.</li>
                 <li><strong>Sovelluskaupat:</strong> Google Play ja App Store käsittelevät Premiumin oston ja maksun tiedot omien käytäntöjensä mukaisesti.</li>
                 <li><strong>Toimivaltaiset viranomaiset:</strong> lakisääteisen velvoitteen perusteella tietoja voidaan luovuttaa oikeus-, poliisi- tai hallintoviranomaisille.</li>
             </ul>
-            <p>EMME siirrä tietoja Euroopan talousalueen ulkopuolelle, lukuun ottamatta siirtoja, jotka liittyvät Zoho Mailin ja Googlen teknisiin palveluihin ja joissa on GDPR:n edellyttämät suojatoimet.</p>
+            <p>EMME siirrä tietoja Euroopan talousalueen ulkopuolelle, lukuun ottamatta siirtoja, jotka liittyvät Zoho Mailin ja Googlen teknisiin palveluihin ja joissa on GDPR:n edellyttämät suojatoimet, sekä kohdassa 3.9 kuvattua yhteyttä valuuttamuunnoksen palvelimiin, joka voi merkitä IP-osoitteen siirtoa Euroopan talousalueen ulkopuolelle.</p>
 
             <h2>7. Oikeutesi</h2>
             <p>Käyttäjänä sinulla on henkilötietojesi osalta seuraavat oikeudet:</p>
@@ -181,7 +204,7 @@
                 <li><strong>Oikeus käsittelyn rajoittamiseen:</strong> pyytää, että rajoitamme tietojesi käyttöä.</li>
                 <li><strong>Oikeus siirtää tiedot järjestelmästä toiseen:</strong> saada tietosi jäsennellyssä muodossa.</li>
                 <li><strong>Vastustamisoikeus:</strong> vastustaa tietojesi käsittelyä erityiseen tilanteeseesi liittyvällä perusteella.</li>
-                <li><strong>Oikeus olla joutumatta automaattisten päätösten kohteeksi:</strong> ei sovellu tässä tapauksessa, koska emme tee käyttäjistä automaattisia päätöksiä.</li>
+                <li><strong>Oikeus olla joutumatta automaattisen yksittäispäätöksen kohteeksi:</strong> ei sovellu tässä tapauksessa, koska emme tee käyttäjistä automaattisia päätöksiä.</li>
             </ul>
             <p>Voit käyttää näitä oikeuksia lähettämällä sähköpostia osoitteeseen <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a>; kerro, kuka olet ja mitä oikeutta haluat käyttää. Koska menosi ovat vain puhelimessasi, voit itse nähdä, korjata tai poistaa ne sovelluksessa. Mainostietojen osalta voit muuttaa valintaasi Asetuksissa tai kääntyä Googlen puoleen.</p>
             <p>Jos katsot, että tietojesi käsittely ei ole voimassa olevien säännösten mukaista, voit tehdä valituksen Espanjan tietosuojavirastolle, Agencia Española de Protección de Datos (AEPD): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
@@ -196,12 +219,15 @@
             <p>Mikään turvatoimi ei kuitenkaan ole pettämätön. Käyttäjä on vastuussa mobiililaitteensa suojaamisesta salasanalla, sormenjäljellä tai muulla tavalla sekä varmuuskopioidensa salasanan turvallisesta säilyttämisestä.</p>
 
             <h2>9. Alaikäiset</h2>
-            <p>Apunta Gastos ei ole tarkoitettu alle 16-vuotiaille.</p>
+            <p>Apunta Gastos on henkilökohtainen työkalu, jota ei ole suunnattu eikä tarkoitettu alaikäisille.</p>
 
             <h2>10. Tämän käytännön muutokset</h2>
             <p>Evolution Studios voi päivittää tätä tietosuojakäytäntöä sovelluksen, sovellettavan lainsäädännön tai käytäntöjemme muutosten vuoksi. Jos muutamme sitä, ilmoitamme siitä itse sovelluksessa ja tällä sivulla. Viimeisimmän päivityksen päivämäärä on tämän asiakirjan alussa.</p>
 
-            <h2>11. Yhteystiedot</h2>
+            <h2>11. Kieli</h2>
+            <p>Tämä tietosuojakäytäntö on alun perin laadittu espanjaksi, ja se on käännetty muille kielille ainoastaan käyttäjän helpottamiseksi. Jos espanjankielisen version ja jonkin käännöksen välillä on ristiriitaa, epäselvyyttä tai tulkintaeroja, espanjankielinen versio on aina ratkaiseva.</p>
+
+            <h2>12. Yhteystiedot</h2>
             <p>Jos sinulla on kysyttävää tästä tietosuojakäytännöstä tai tietojesi käsittelystä, voit kirjoittaa meille:</p>
             <p><strong>Sähköposti:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postiosoite:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Espanja).</p>

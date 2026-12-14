@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,12 +37,12 @@
             <a href="../" class="volver-inicio">Zurück zu Apunta Gastos</a>
 
             <h1>Datenschutzerklärung von Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Zuletzt aktualisiert: 1. Dezember 2026</p>
+            <p class="fecha-actualizacion">Zuletzt aktualisiert: 14. Dezember 2026</p>
             <p class="nota-borrador">Unverbindliche Übersetzung (Entwurf). Im Zweifel gilt die spanische Fassung. <a href="../../privacidad/">Spanische Fassung</a></p>
 
             <p>Wir, die Evolution Studios S.L. (im Folgenden „Evolution Studios“, „wir“), verpflichten uns, die Privatsphäre der Nutzer der mobilen Anwendung Apunta Gastos (im Folgenden „die App“ oder „Apunta Gastos“) zu schützen. Diese Datenschutzerklärung erklärt, welche Informationen wir verarbeiten, zu welchem Zweck und welche Rechte du als Nutzer hast.</p>
 
-            <p>Diese Erklärung richtet sich nach der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 (Datenschutz-Grundverordnung, DSGVO) und nach dem spanischen Organgesetz 3/2018 vom 5. Dezember über den Schutz personenbezogener Daten und die Gewährleistung digitaler Rechte (Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
+            <p>Diese Datenschutzerklärung beruht auf der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 (Datenschutz-Grundverordnung, DSGVO) und auf dem spanischen Organgesetz 3/2018 vom 5. Dezember über den Schutz personenbezogener Daten und die Gewährleistung digitaler Rechte (Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
 
             <h2>1. Verantwortlicher</h2>
             <p>Verantwortlich für die Verarbeitung deiner Daten ist:</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Grundprinzip: Deine Ausgaben verlassen dein Handy NICHT</h2>
-            <p>Apunta Gastos hat weder Server noch Benutzerkonten. Das bedeutet:</p>
+            <p>Apunta Gastos ist eine Anwendung mit lokaler Speicherung: Sie hat weder Server noch Benutzerkonten. Das bedeutet:</p>
             <ul>
                 <li><strong>Alle Informationen, die du in Apunta Gastos eingibst (Ausgaben, Fotos der Belege, Gehalt, Einnahmen, Limits, Spartöpfe, feste Ausgaben, Abos und Garantien), werden ausschließlich auf dem Mobilgerät des Nutzers in einer verschlüsselten Datenbank gespeichert.</strong></li>
                 <li>Evolution Studios hat KEINEN Zugriff auf diese Daten. Wir haben KEINE Server, auf denen deine Ausgaben, deine Fotos oder deine persönlichen Informationen gespeichert werden.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Wo sie gespeichert werden.</strong> Die Fotos der Belege werden im privaten Speicherbereich der App gespeichert, der durch das System des Geräts geschützt ist. Innerhalb dieses Bereichs werden die Daten deiner Ausgaben in einer verschlüsselten Datenbank gespeichert.</p>
             <p><strong>Lesen der Belege.</strong> Wenn du ein Foto machst, wird der Text direkt auf dem Handy gelesen, ohne das Bild ins Internet zu schicken. Von diesem Lesevorgang werden nur der Betrag, das Datum, das Geschäft und dessen Steuernummer verwendet (Letztere, um sich den Namen des Geschäfts für das nächste Mal zu merken).</p>
             <p><strong>Ohne Konto und ohne Anmeldung.</strong> Wir fragen nicht nach deiner E-Mail-Adresse, Telefonnummer oder einem Passwort.</p>
             <p><strong>Deine Daten löschen.</strong> Du kannst jede Ausgabe in der App löschen. Wenn du Apunta Gastos deinstallierst, wird alles gelöscht, was die App auf dem Handy gespeichert hatte, außer den Sicherungen, die du selbst an einem anderen Ort gespeichert hast.</p>
@@ -95,6 +97,7 @@
                 <li>Du kannst deine Auswahl jederzeit unter Einstellungen → „Datenschutz bei Werbung“ ändern.</li>
                 <li>Auf dem iPhone fragt dich Apple außerdem, ob du das Tracking über Apps hinweg erlaubst. Du kannst es ohne jede Folge ablehnen.</li>
             </ul>
+            <p><strong>Keine eigenen Cookies oder Tracker.</strong> Die App verwendet keine eigenen Cookies oder Tracker. Die einzige Drittkomponente ist das in diesem Abschnitt beschriebene Google-AdMob-SDK der kostenlosen Version, das die Werbe-ID des Geräts verwenden kann; Premium enthält es nicht.</p>
 
             <h3>3.3. Premium (Abo)</h3>
             <p>Die Zahlung für Premium wird von Google Play oder dem App Store über dein Store-Konto eingezogen und unterliegt deren eigenen Bedingungen. Evolution Studios erhält weder deine Karte noch deine Zahlungsdaten.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Diese Daten werden ausschließlich verwendet, um deine Anfrage zu bearbeiten und die Funktion von Apunta Gastos zu verbessern. Sie werden auf unserem von Zoho Mail betriebenen E-Mail-Server gespeichert (der eigenen Datenschutzrichtlinien unterliegt) und so lange aufbewahrt, wie es nötig ist, um deine Anfrage zu klären und damit zusammenhängende Anfragen zu beantworten.</p>
 
-            <h2>4. Zweck und Rechtsgrundlage der Verarbeitung</h2>
+            <h3>3.9. Währungsumrechnung (exchange-api)</h3>
+            <p>Wenn du einen Beleg in einer anderen Währung als deiner eigenen einträgst, lädt die App die Tageswechselkurse von exchange-api herunter, einem Open-Source-Projekt, das Devisenwechselkurse veröffentlicht und als externer Anbieter dieser Daten fungiert. Die Wechselkurse werden über das Content-Delivery-Netzwerk jsDelivr und, falls dies fehlschlägt, über Cloudflare Pages der Cloudflare, Inc. heruntergeladen.</p>
             <ul>
-                <li><strong>Deine Anfrage oder Meldung beantworten</strong> (Rechtsgrundlage: Durchführung eines vorvertraglichen oder vertraglichen Verhältnisses und berechtigtes Interesse an der Verbesserung des Produkts).</li>
+                <li><strong>Daten.</strong> Die Anfrage enthält nur die Währung und das Datum, nichts von deinen Ausgaben. Das einzige personenbezogene Datum, das diese Server erhalten, ist die IP-Adresse deines Geräts, die für jede Internetverbindung erforderlich ist.</li>
+                <li><strong>Zweck.</strong> Ausschließlich der Abruf aktueller Devisenwechselkurse.</li>
+                <li><strong>Rechtsgrundlage.</strong> Die Erbringung des Dienstes, den du beim Eintragen des Belegs anforderst (Art. 6 Abs. 1 lit. b DSGVO), oder gegebenenfalls das berechtigte Interesse am ordnungsgemäßen Funktionieren der App (Art. 6 Abs. 1 lit. f DSGVO).</li>
+                <li><strong>Übermittlung in Drittländer.</strong> Diese Server können sich außerhalb des Europäischen Wirtschaftsraums befinden, sodass die Verbindung eine Übermittlung deiner IP-Adresse in ein Drittland mit sich bringen kann.</li>
+            </ul>
+            <p>Ohne Internetverbindung verwendet die App die zuletzt heruntergeladene Wechselkurstabelle, die auf deinem Handy gespeichert ist.</p>
+
+            <h3>3.10. Die Website apuntaapp.com</h3>
+            <p>Die Website von Apunta Gastos zählt die Besuche anonym mit Cloudflare Web Analytics der Cloudflare, Inc.: ohne Cookies, ohne Speicherung der IP-Adresse und ohne jemanden zu identifizieren.</p>
+
+            <h2>4. Zwecke und Rechtsgrundlagen der Verarbeitung</h2>
+            <p>Die Daten, die wir verarbeiten, wenn du uns kontaktierst, dienen folgenden Zwecken:</p>
+            <ul>
+                <li><strong>Deine Anfrage oder Meldung beantworten</strong> (Rechtsgrundlage: Durchführung vorvertraglicher Maßnahmen oder Erfüllung eines Vertrags sowie berechtigtes Interesse an der Verbesserung des Produkts).</li>
                 <li><strong>Technische Fehler der App erkennen und sie verbessern</strong> (Rechtsgrundlage: berechtigtes Interesse).</li>
+            </ul>
+            <p>Sie werden nicht für die Zusendung kommerzieller Mitteilungen verwendet, es sei denn, du hast hierzu ausdrücklich eingewilligt.</p>
+            <p>Darüber hinaus verarbeiten wir Daten zu folgenden Zwecken im Zusammenhang mit Premium, der Werbung in der kostenlosen Version und der Währungsumrechnung:</p>
+            <ul>
                 <li><strong>Prüfen, ob dein Premium-Abo aktiv ist</strong> (Rechtsgrundlage: Erfüllung des Vertrags).</li>
                 <li><strong>Werbung in der kostenlosen Version anzeigen:</strong> personalisierte Anzeigen nur mit deiner Einwilligung, die du jederzeit unter Einstellungen → „Datenschutz bei Werbung“ widerrufen kannst; nicht personalisierte Anzeigen aufgrund des berechtigten Interesses, die kostenlose Version zu finanzieren.</li>
+                <li><strong>Abruf der Devisenwechselkurse</strong>, wenn du einen Beleg in einer anderen Währung einträgst (Rechtsgrundlage: Erbringung des von dir angeforderten Dienstes oder berechtigtes Interesse am ordnungsgemäßen Funktionieren der App; siehe Abschnitt 3.9).</li>
             </ul>
             <p>Die lokal auf deinem Gerät gespeicherten Daten werden von Evolution Studios NICHT verarbeitet, da wir keinen Zugriff darauf haben.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Notwendige Dienstleister:</strong> Zoho Mail (E-Mail-Server), der als Auftragsverarbeiter handelt und eigene Datenschutzrichtlinien und Sicherheitsmaßnahmen im Einklang mit der DSGVO hat.</li>
                 <li><strong>Werbung in der kostenlosen Version:</strong> Google Ireland Limited (Google AdMob), mit den in Abschnitt 3.2 beschriebenen Gerätedaten und nach seiner eigenen Datenschutzrichtlinie.</li>
+                <li><strong>Währungsumrechnung:</strong> die Server von exchange-api (jsDelivr und Cloudflare), die nur die IP-Adresse des Geräts erhalten, wie in Abschnitt 3.9 erläutert.</li>
                 <li><strong>App-Stores:</strong> Google Play und der App Store verarbeiten die Daten des Kaufs und der Zahlung für Premium nach ihren eigenen Richtlinien.</li>
                 <li><strong>Zuständige Behörden:</strong> Bei einer gesetzlichen Verpflichtung können Informationen an Justiz-, Polizei- oder Verwaltungsbehörden übermittelt werden.</li>
             </ul>
-            <p>Wir übermitteln KEINE Daten international außerhalb des Europäischen Wirtschaftsraums, mit Ausnahme der Übermittlungen, die mit den technischen Diensten von Zoho Mail und Google verbunden sind und die von der DSGVO geforderten Garantien bieten.</p>
+            <p>Wir übermitteln KEINE Daten in Drittländer außerhalb des Europäischen Wirtschaftsraums, mit Ausnahme der Übermittlungen, die mit den technischen Diensten von Zoho Mail und Google verbunden sind und die nach der DSGVO erforderlichen Garantien bieten, sowie der in Abschnitt 3.9 beschriebenen Verbindung mit den Servern der Währungsumrechnung, die eine Übermittlung der IP-Adresse außerhalb des Europäischen Wirtschaftsraums mit sich bringen kann.</p>
 
             <h2>7. Deine Rechte</h2>
             <p>Als Nutzer hast du in Bezug auf deine personenbezogenen Daten folgende Rechte:</p>
@@ -181,7 +204,7 @@
                 <li><strong>Recht auf Einschränkung der Verarbeitung:</strong> verlangen, dass wir die Nutzung deiner Daten einschränken.</li>
                 <li><strong>Recht auf Datenübertragbarkeit:</strong> deine Daten in einem strukturierten Format erhalten.</li>
                 <li><strong>Widerspruchsrecht:</strong> der Verarbeitung deiner Daten aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben.</li>
-                <li><strong>Recht, keiner automatisierten Entscheidung unterworfen zu werden:</strong> hier nicht anwendbar, da wir keine automatisierten Entscheidungen über die Nutzer treffen.</li>
+                <li><strong>Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung beruhenden Entscheidung unterworfen zu werden:</strong> hier nicht anwendbar, da wir keine automatisierten Entscheidungen über die Nutzer treffen.</li>
             </ul>
             <p>Um diese Rechte auszuüben, schick uns eine E-Mail an <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a>, in der du dich zu erkennen gibst und angibst, welches Recht du ausüben möchtest. Da deine Ausgaben nur auf deinem Handy sind, kannst du sie selbst in der App ansehen, korrigieren oder löschen. Für die Werbedaten kannst du deine Auswahl in den Einstellungen ändern oder dich an Google wenden.</p>
             <p>Wenn du der Meinung bist, dass die Verarbeitung deiner Daten nicht den geltenden Vorschriften entspricht, kannst du eine Beschwerde bei der spanischen Datenschutzbehörde (Agencia Española de Protección de Datos, AEPD) einreichen: <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
@@ -196,12 +219,15 @@
             <p>Keine Sicherheitsmaßnahme ist jedoch unfehlbar. Der Nutzer ist dafür verantwortlich, sein Mobilgerät mit Passwort, Fingerabdruck oder einer anderen Methode zu schützen und das Passwort seiner Sicherungen sicher aufzubewahren.</p>
 
             <h2>9. Minderjährige</h2>
-            <p>Apunta Gastos ist nicht für Personen unter 16 Jahren gedacht.</p>
+            <p>Apunta Gastos ist ein persönliches Werkzeug, das sich weder an Minderjährige richtet noch für sie bestimmt ist.</p>
 
             <h2>10. Änderungen dieser Erklärung</h2>
             <p>Evolution Studios kann diese Datenschutzerklärung aktualisieren, um Änderungen der App, der geltenden Gesetze oder unserer Vorgehensweise widerzuspiegeln. Wenn wir sie ändern, weisen wir in der App selbst und auf dieser Seite darauf hin. Das Datum der letzten Aktualisierung steht am Anfang dieses Dokuments.</p>
 
-            <h2>11. Kontakt</h2>
+            <h2>11. Sprache</h2>
+            <p>Diese Datenschutzerklärung wurde ursprünglich in spanischer Sprache verfasst und lediglich zur Erleichterung für den Nutzer in andere Sprachen übersetzt. Bei Abweichungen, Unklarheiten oder Auslegungsstreitigkeiten zwischen der spanischen Fassung und einer ihrer Übersetzungen ist stets die spanische Fassung maßgeblich.</p>
+
+            <h2>12. Kontakt</h2>
             <p>Bei Fragen zu dieser Datenschutzerklärung oder zur Verarbeitung deiner Daten kannst du uns schreiben an:</p>
             <p><strong>E-Mail:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postanschrift:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spanien).</p>

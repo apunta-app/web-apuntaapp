@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,12 +37,12 @@
             <a href="../" class="volver-inicio">Nazaj na Apunta Gastos</a>
 
             <h1>Pravilnik o zasebnosti aplikacije Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Zadnja posodobitev: 1. decembra 2026</p>
+            <p class="fecha-actualizacion">Zadnja posodobitev: 14. decembra 2026</p>
             <p class="nota-borrador">Neuradni prevod (osnutek). V primeru dvoma velja različica v španščini. <a href="../../privacidad/">Različica v španščini</a></p>
 
             <p>Družba Evolution Studios S.L. (v nadaljevanju: »Evolution Studios«, »mi«) se zavezuje, da bo varovala zasebnost uporabnikov mobilne aplikacije Apunta Gastos (v nadaljevanju: »Aplikacija« ali »Apunta Gastos«). Ta pravilnik o zasebnosti pojasnjuje, katere informacije obdelujemo, za kakšen namen in katere pravice imate kot uporabnik.</p>
 
-            <p>Ta pravilnik ureja Uredba (EU) 2016/679 Evropskega parlamenta in Sveta z dne 27. aprila 2016 (Splošna uredba o varstvu podatkov, GDPR) in španski Organski zakon 3/2018 z dne 5. decembra o varstvu osebnih podatkov in zagotavljanju digitalnih pravic (Ley Orgánica 3/2018, de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
+            <p>Ta pravilnik temelji na Uredbi (EU) 2016/679 Evropskega parlamenta in Sveta z dne 27. aprila 2016 (Splošna uredba o varstvu podatkov, GDPR) in na španskem Organskem zakonu 3/2018 z dne 5. decembra o varstvu osebnih podatkov in zagotavljanju digitalnih pravic (Ley Orgánica 3/2018, de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
 
             <h2>1. Upravljavec</h2>
             <p>Upravljavec vaših podatkov je:</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Temeljno načelo: vaši stroški NE zapustijo vašega telefona</h2>
-            <p>Apunta Gastos nima strežnikov ne uporabniških računov. To pomeni:</p>
+            <p>Apunta Gastos je aplikacija z lokalno hrambo podatkov: nima strežnikov ne uporabniških računov. To pomeni:</p>
             <ul>
                 <li><strong>Vse informacije, ki jih vnesete v Apunta Gastos (stroški, fotografije računov, plača, prihodki, omejitve, hranilniki, stalni stroški, naročnine in garancije), so shranjene izključno v mobilni napravi uporabnika, v šifrirani zbirki podatkov.</strong></li>
                 <li>Evolution Studios do teh podatkov NIMA dostopa. NIMAMO strežnikov, na katerih bi se shranjevali vaši stroški, vaše fotografije ali vaše osebne informacije.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Kje so shranjeni.</strong> Fotografije računov so shranjene v zasebnem prostoru Aplikacije, ki ga varuje sistem naprave. V istem prostoru so podatki o vaših stroških shranjeni v šifrirani zbirki podatkov.</p>
             <p><strong>Branje računov.</strong> Ko fotografirate račun, se besedilo prebere kar v telefonu, brez pošiljanja slike na internet. Iz tega branja se uporabijo samo znesek, datum, trgovina in njena davčna številka (slednja zato, da si aplikacija naslednjič zapomni ime trgovine).</p>
             <p><strong>Brez računa in registracije.</strong> Ne zahtevamo vašega e-naslova, telefonske številke ali gesla.</p>
             <p><strong>Brisanje vaših podatkov.</strong> Vsak strošek lahko izbrišete v aplikaciji. Če Apunta Gastos odstranite, se izbriše vse, kar je bilo shranjeno v telefonu, razen varnostnih kopij, ki ste jih shranili drugam.</p>
@@ -95,6 +97,7 @@
                 <li>Svojo izbiro lahko kadar koli spremenite v Nastavitvah → »Zasebnost oglasov«.</li>
                 <li>Na iPhonu vas Apple dodatno vpraša, ali dovolite sledenje med aplikacijami. Lahko zavrnete brez kakršnih koli posledic.</li>
             </ul>
+            <p><strong>Brez lastnih piškotkov in sledilnikov.</strong> Aplikacija ne uporablja lastnih piškotkov ali sledilnikov. Edina komponenta tretjih oseb je SDK Google AdMob v brezplačni različici, opisan v tej točki, ki lahko uporablja oglaševalski identifikator naprave; Premium ga ne vsebuje.</p>
 
             <h3>3.3. Premium (naročnina)</h3>
             <p>Plačilo Premiuma zaračuna Google Play ali App Store prek vašega računa v trgovini, zanj pa veljajo njuni lastni pogoji. Evolution Studios ne prejme vaše kartice ali vaših plačilnih podatkov.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Ti podatki se uporabljajo izključno za odgovor na vaše vprašanje in za izboljšanje delovanja aplikacije Apunta Gastos. Shranjeni so na našem e-poštnem strežniku, ki ga upravlja Zoho Mail (v skladu z njegovimi pravilniki o zasebnosti), in se hranijo toliko časa, kolikor je potrebno za rešitev vašega vprašanja in morebitnih povezanih vprašanj.</p>
 
-            <h2>4. Namen in pravna podlaga obdelave</h2>
+            <h3>3.9. Preračun valut (exchange-api)</h3>
+            <p>Ko vpišete račun v valuti, ki ni vaša, Aplikacija prenese dnevne menjalne tečaje iz exchange-api, odprtokodnega projekta, ki objavlja menjalne tečaje valut in deluje kot zunanji ponudnik teh podatkov. Menjalni tečaji se prenesejo iz omrežja za dostavo vsebin jsDelivr, če to ne uspe, pa iz Cloudflare Pages družbe Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Podatki.</strong> Zahteva vsebuje samo valuto in datum, nič o vaših stroških. Edini osebni podatek, ki ga prejmejo ti strežniki, je naslov IP vaše naprave, ki je potreben za vsako internetno povezavo.</li>
+                <li><strong>Namen.</strong> Izključno pridobitev posodobljenih menjalnih tečajev valut.</li>
+                <li><strong>Pravna podlaga.</strong> Izvajanje storitve, ki jo zahtevate, ko vpišete račun (točka (b) prvega odstavka 6. člena GDPR), oziroma zakoniti interes za pravilno delovanje Aplikacije (točka (f) prvega odstavka 6. člena GDPR).</li>
+                <li><strong>Prenos v tretje države.</strong> Ti strežniki so lahko zunaj Evropskega gospodarskega prostora, zato lahko povezava pomeni prenos vašega naslova IP v tretjo državo.</li>
+            </ul>
+            <p>Brez interneta Aplikacija uporabi zadnjo preneseno tabelo tečajev, shranjeno v vašem telefonu.</p>
+
+            <h3>3.10. Spletno mesto apuntaapp.com</h3>
+            <p>Spletno mesto Apunta Gastos šteje obiske anonimno s storitvijo Cloudflare Web Analytics družbe Cloudflare, Inc.: brez piškotkov, brez shranjevanja naslova IP in brez identifikacije kogar koli.</p>
+
+            <h2>4. Nameni in pravna podlaga obdelave</h2>
+            <p>Podatke, ki jih obdelujemo, ko nas kontaktirate, obdelujemo za naslednje namene:</p>
             <ul>
                 <li><strong>Odgovor na vaše vprašanje ali prijavo</strong> (pravna podlaga: izvajanje predpogodbenega ali pogodbenega razmerja ter zakoniti interes za izboljšanje izdelka).</li>
                 <li><strong>Diagnosticiranje tehničnih napak aplikacije in njeno izboljševanje</strong> (pravna podlaga: zakoniti interes).</li>
+            </ul>
+            <p>Za pošiljanje komercialnih sporočil se ne bodo uporabljali, razen če ste za to dali izrecno privolitev.</p>
+            <p>Poleg tega podatke obdelujemo za naslednje namene, povezane s Premiumom, oglaševanjem v brezplačni različici in preračunom valut:</p>
+            <ul>
                 <li><strong>Preverjanje, ali je vaša naročnina Premium aktivna</strong> (pravna podlaga: izvajanje pogodbe).</li>
                 <li><strong>Prikazovanje oglasov v brezplačni različici:</strong> prilagojeni oglasi samo z vašo privolitvijo, ki jo lahko kadar koli prekličete v Nastavitvah → »Zasebnost oglasov«; neprilagojeni na podlagi zakonitega interesa za financiranje brezplačne različice.</li>
+                <li><strong>Pridobivanje menjalnih tečajev valut</strong>, ko vpišete račun v drugi valuti (pravna podlaga: izvajanje storitve, ki jo zahtevate, ali zakoniti interes za pravilno delovanje Aplikacije; glej točko 3.9).</li>
             </ul>
             <p>Podatkov, ki so shranjeni lokalno v vaši napravi, Evolution Studios NE obdeluje, saj do njih nimamo dostopa.</p>
 
@@ -163,14 +185,15 @@
             <p>Podatki, shranjeni lokalno v vašem telefonu, so pod vašim nadzorom. Kadar koli jih lahko izbrišete kar v aplikaciji, izbrišejo pa se tudi, ko jo odstranite.</p>
 
             <h2>6. Uporabniki podatkov</h2>
-            <p>Vaših osebnih podatkov NE delimo s tretjimi osebami, razen z:</p>
+            <p>Vaših osebnih podatkov NE posredujemo tretjim osebam, razen v naslednjih primerih:</p>
             <ul>
-                <li><strong>Nujnimi ponudniki storitev:</strong> Zoho Mail (e-poštni strežnik), ki deluje kot obdelovalec in ima lastne pravilnike o zasebnosti ter varnostne ukrepe v skladu z GDPR.</li>
-                <li><strong>Oglaševanjem v brezplačni različici:</strong> Google Ireland Limited (Google AdMob), s podatki o napravi, opisanimi v točki 3.2, in v skladu z njegovim pravilnikom o zasebnosti.</li>
-                <li><strong>Trgovinami z aplikacijami:</strong> Google Play in App Store obdelujeta podatke o nakupu in plačilu Premiuma v skladu s svojimi pravilniki.</li>
-                <li><strong>Pristojnimi organi:</strong> v primeru zakonske obveznosti se lahko informacije posredujejo sodnim, policijskim ali upravnim organom.</li>
+                <li><strong>Nujni ponudniki storitev:</strong> Zoho Mail (e-poštni strežnik), ki deluje kot obdelovalec in ima lastne pravilnike o zasebnosti ter varnostne ukrepe v skladu z GDPR.</li>
+                <li><strong>Oglaševanje v brezplačni različici:</strong> Google Ireland Limited (Google AdMob), s podatki o napravi, opisanimi v točki 3.2, in v skladu z njegovim pravilnikom o zasebnosti.</li>
+                <li><strong>Preračun valut:</strong> strežniki exchange-api (jsDelivr in Cloudflare), ki prejmejo samo naslov IP naprave, kot je pojasnjeno v točki 3.9.</li>
+                <li><strong>Trgovine z aplikacijami:</strong> Google Play in App Store obdelujeta podatke o nakupu in plačilu Premiuma v skladu s svojimi pravilniki.</li>
+                <li><strong>Pristojni organi:</strong> če to zahteva zakon, se lahko informacije posredujejo sodnim, policijskim ali upravnim organom.</li>
             </ul>
-            <p>Podatkov NE prenašamo zunaj Evropskega gospodarskega prostora, razen prenosov, ki so neločljivo povezani s tehničnimi storitvami Zoho Mail in Google ter imajo jamstva, ki jih zahteva GDPR.</p>
+            <p>Podatkov NE prenašamo zunaj Evropskega gospodarskega prostora, razen prenosov, ki so neločljivo povezani s tehničnimi storitvami Zoho Mail in Google ter imajo jamstva, ki jih zahteva GDPR, in povezave s strežniki za preračun valut, opisane v točki 3.9, ki lahko pomeni prenos naslova IP zunaj Evropskega gospodarskega prostora.</p>
 
             <h2>7. Vaše pravice</h2>
             <p>Kot uporabnik imate v zvezi s svojimi osebnimi podatki naslednje pravice:</p>
@@ -196,12 +219,15 @@
             <p>Vendar noben varnostni ukrep ni nezmotljiv. Uporabnik je odgovoren za zaščito svoje mobilne naprave z geslom, prstnim odtisom ali katerim koli drugim načinom ter za hrambo gesla svojih varnostnih kopij.</p>
 
             <h2>9. Mladoletne osebe</h2>
-            <p>Apunta Gastos ni namenjena osebam, mlajšim od 16 let.</p>
+            <p>Apunta Gastos je osebno orodje, ki ni namenjeno niti zasnovano za mladoletne osebe.</p>
 
             <h2>10. Spremembe tega pravilnika</h2>
             <p>Evolution Studios lahko ta pravilnik o zasebnosti posodobi, da bi odražal spremembe v aplikaciji, v veljavni zakonodaji ali v naši praksi. Če ga spremenimo, bomo to sporočili v sami aplikaciji in na tej strani. Datum zadnje posodobitve je naveden na začetku tega dokumenta.</p>
 
-            <h2>11. Kontakt</h2>
+            <h2>11. Jezik</h2>
+            <p>Ta pravilnik o zasebnosti je bil izvirno sestavljen v španskem jeziku in v druge jezike preveden zgolj za lažje razumevanje uporabnika. V primeru razhajanj, dvoumnosti ali različne razlage med špansko različico in katerim koli prevodom vedno prevlada različica v španskem jeziku.</p>
+
+            <h2>12. Kontakt</h2>
             <p>Za vsa vprašanja v zvezi s tem pravilnikom o zasebnosti ali obdelavo vaših podatkov nam lahko pišete na:</p>
             <p><strong>E-pošta:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Poštni naslov:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Španija).</p>

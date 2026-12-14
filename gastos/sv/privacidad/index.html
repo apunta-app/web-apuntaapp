@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Tillbaka till Apunta Gastos</a>
 
             <h1>Integritetspolicy för Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Senast uppdaterad: 1 december 2026</p>
+            <p class="fecha-actualizacion">Senast uppdaterad: 14 december 2026</p>
             <p class="nota-borrador">Översättning i informationssyfte (utkast). Vid tveksamhet gäller den spanska versionen. <a href="../../privacidad/">Spansk version</a></p>
 
             <p>Evolution Studios S.L. (nedan ”Evolution Studios”, ”vi”) åtar sig att skydda integriteten för användarna av mobilappen Apunta Gastos (nedan ”Appen” eller ”Apunta Gastos”). Denna integritetspolicy förklarar vilken information vi behandlar, för vilket ändamål och vilka rättigheter du har som användare.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Grundprincip: dina utgifter lämnar INTE din mobil</h2>
-            <p>Apunta Gastos har inga servrar och inga användarkonton. Det betyder att:</p>
+            <p>Apunta Gastos är en app med lokal lagring: den har inga servrar och inga användarkonton. Det betyder att:</p>
             <ul>
                 <li><strong>All information du lägger in i Apunta Gastos (utgifter, bilder på kvitton, lön, inkomster, gränser, spargrisar, fasta utgifter, prenumerationer och garantier) sparas uteslutande på användarens mobila enhet, i en krypterad databas.</strong></li>
                 <li>Evolution Studios har INTE tillgång till dessa uppgifter. Vi har INGA servrar där dina utgifter, dina bilder eller dina personuppgifter lagras.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Var de sparas.</strong> Bilderna på kvittona sparas i Appens privata lagringsutrymme, som skyddas av enhetens system. I samma utrymme sparas uppgifterna om dina utgifter i en krypterad databas.</p>
             <p><strong>Läsning av kvitton.</strong> När du tar en bild läses texten i själva mobilen, utan att bilden skickas till internet. Av det som läses används bara beloppet, datumet, butiken och dess organisationsnummer (det sistnämnda för att komma ihåg butikens namn nästa gång).</p>
             <p><strong>Inget konto, ingen registrering.</strong> Vi ber inte om e-post, telefonnummer eller lösenord.</p>
             <p><strong>Radera dina uppgifter.</strong> Du kan radera varje utgift i appen. Om du avinstallerar Apunta Gastos raderas allt som den sparade i mobilen, utom de säkerhetskopior som du själv har sparat någon annanstans.</p>
@@ -95,6 +97,7 @@
                 <li>Du kan ändra ditt val när du vill under Inställningar → ”Annonsintegritet”.</li>
                 <li>På iPhone frågar Apple dessutom om du tillåter spårning mellan appar. Du kan säga nej utan några följder.</li>
             </ul>
+            <p><strong>Inga egna kakor eller spårningsverktyg.</strong> Appen använder inga egna kakor (cookies) eller spårningsverktyg. Den enda komponenten från tredje part är Google AdMob-SDK:n i gratisversionen, som beskrivs i detta avsnitt och som kan använda enhetens reklamidentifierare; Premium innehåller den inte.</p>
 
             <h3>3.3. Premium (prenumeration)</h3>
             <p>Betalningen för Premium tas ut av Google Play eller App Store via ditt butikskonto och styrs av deras egna villkor. Evolution Studios får inte ditt kort eller dina betalningsuppgifter.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Dessa uppgifter används uteslutande för att besvara din fråga och förbättra hur Apunta Gastos fungerar. De lagras på vår e-postserver som drivs av Zoho Mail (som omfattas av sina egna integritetspolicyer), och sparas så länge som behövs för att lösa ditt ärende och besvara eventuella relaterade frågor.</p>
 
+            <h3>3.9. Valutaomräkning (exchange-api)</h3>
+            <p>När du lägger in ett kvitto i en annan valuta än din egen hämtar Appen dagens växelkurser från exchange-api, ett projekt med öppen källkod som publicerar växelkurser och som fungerar som extern leverantör av dessa uppgifter. Växelkurserna hämtas från distributionsnätverket jsDelivr och, om det inte fungerar, från Cloudflare Pages, som tillhandahålls av Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Uppgifter.</strong> Förfrågan innehåller bara valutan och datumet, inget om dina utgifter. Den enda personuppgift som dessa servrar tar emot är din enhets IP-adress, som krävs för all uppkoppling mot internet.</li>
+                <li><strong>Ändamål.</strong> Uteslutande att hämta aktuella växelkurser.</li>
+                <li><strong>Rättslig grund.</strong> Utförandet av den tjänst du begär när du lägger in kvittot (artikel 6.1 b i GDPR) eller, i förekommande fall, det berättigade intresset av att Appen fungerar korrekt (artikel 6.1 f i GDPR).</li>
+                <li><strong>Överföring till tredjeland.</strong> Dessa servrar kan finnas utanför Europeiska ekonomiska samarbetsområdet, och uppkopplingen kan därför innebära att din IP-adress överförs till tredjeland.</li>
+            </ul>
+            <p>Utan internet använder Appen den senaste växelkurstabell som den hämtade, som är sparad i din mobil.</p>
+
+            <h3>3.10. Webbplatsen apuntaapp.com</h3>
+            <p>Webbplatsen för Apunta Gastos räknar besök anonymt med Cloudflare Web Analytics från Cloudflare, Inc.: utan kakor, utan att spara IP-adressen och utan att identifiera någon.</p>
+
             <h2>4. Ändamål och rättslig grund för behandlingen</h2>
+            <p>De uppgifter som vi behandlar när du kontaktar oss behandlas för följande ändamål:</p>
             <ul>
                 <li><strong>Besvara din fråga eller rapport</strong> (rättslig grund: åtgärder före ingående av avtal eller fullgörande av avtal, samt berättigat intresse av att förbättra produkten).</li>
                 <li><strong>Diagnostisera tekniska fel i appen och förbättra den</strong> (rättslig grund: berättigat intresse).</li>
+            </ul>
+            <p>Uppgifterna används inte för att skicka marknadsföring, om du inte uttryckligen har samtyckt till det.</p>
+            <p>Dessutom behandlar vi uppgifter för följande ändamål, som har samband med Premium, reklamen i gratisversionen och valutaomräkningen:</p>
+            <ul>
                 <li><strong>Kontrollera om din Premium-prenumeration är aktiv</strong> (rättslig grund: fullgörande av avtal).</li>
-                <li><strong>Visa reklam i gratisversionen:</strong> anpassade annonser bara med ditt samtycke, som du när som helst kan återkalla under Inställningar → ”Annonsintegritet”; icke anpassade annonser på grund av det berättigade intresset av att finansiera gratisversionen.</li>
+                <li><strong>Visa reklam i gratisversionen:</strong> anpassade annonser bara med ditt samtycke, som du när som helst kan återkalla under Inställningar → ”Annonsintegritet”; icke anpassade annonser med stöd av det berättigade intresset av att finansiera gratisversionen.</li>
+                <li><strong>Hämta växelkurser</strong> när du lägger in ett kvitto i en annan valuta (rättslig grund: utförandet av den tjänst du begär eller berättigat intresse av att Appen fungerar korrekt; se avsnitt 3.9).</li>
             </ul>
             <p>De uppgifter som lagras lokalt på din enhet behandlas INTE av Evolution Studios, eftersom vi inte har tillgång till dem.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Nödvändiga tjänsteleverantörer:</strong> Zoho Mail (e-postserver), som agerar personuppgiftsbiträde och har egna integritetspolicyer och säkerhetsåtgärder i enlighet med GDPR.</li>
                 <li><strong>Reklam i gratisversionen:</strong> Google Ireland Limited (Google AdMob), med de enhetsuppgifter som beskrivs i avsnitt 3.2 och enligt dess egen integritetspolicy.</li>
+                <li><strong>Valutaomräkning:</strong> servrarna för exchange-api (jsDelivr och Cloudflare), som bara tar emot enhetens IP-adress, enligt vad som förklaras i avsnitt 3.9.</li>
                 <li><strong>Appbutiker:</strong> Google Play och App Store behandlar uppgifterna om köpet och betalningen av Premium enligt sina egna policyer.</li>
                 <li><strong>Behöriga myndigheter:</strong> om det finns en rättslig skyldighet kan information lämnas till rättsliga, polisiära eller administrativa myndigheter.</li>
             </ul>
-            <p>Vi gör INGA internationella överföringar av uppgifter utanför Europeiska ekonomiska samarbetsområdet, utom de som är en del av de tekniska tjänsterna från Zoho Mail och Google, som har de garantier som GDPR kräver.</p>
+            <p>Vi gör INGA överföringar av uppgifter till länder utanför Europeiska ekonomiska samarbetsområdet, utom de som följer av de tekniska tjänsterna från Zoho Mail och Google, som har de skyddsåtgärder som GDPR kräver, och uppkopplingen mot servrarna för valutaomräkning som beskrivs i avsnitt 3.9, som kan innebära att IP-adressen överförs till ett land utanför Europeiska ekonomiska samarbetsområdet.</p>
 
             <h2>7. Dina rättigheter</h2>
             <p>Som användare har du följande rättigheter när det gäller dina personuppgifter:</p>
@@ -181,7 +204,7 @@
                 <li><strong>Rätt till begränsning av behandling:</strong> begära att vi begränsar användningen av dina uppgifter.</li>
                 <li><strong>Rätt till dataportabilitet:</strong> få dina uppgifter i ett strukturerat format.</li>
                 <li><strong>Rätt att invända:</strong> invända mot behandlingen av dina uppgifter av skäl som har att göra med din särskilda situation.</li>
-                <li><strong>Rätt att inte bli föremål för automatiserade beslut:</strong> gäller inte i detta fall, eftersom vi inte fattar några automatiserade beslut om användarna.</li>
+                <li><strong>Rätt att inte bli föremål för automatiserat individuellt beslutsfattande:</strong> gäller inte i detta fall, eftersom vi inte fattar några automatiserade beslut om användarna.</li>
             </ul>
             <p>För att utöva dessa rättigheter, skicka ett e-postmeddelande till <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a> där du identifierar dig och anger vilken rättighet du vill utöva. Eftersom dina utgifter bara finns i din mobil kan du själv se, rätta eller radera dem i appen. När det gäller reklamuppgifterna kan du ändra ditt val under Inställningar eller vända dig till Google.</p>
             <p>Om du anser att behandlingen av dina uppgifter inte följer gällande regler kan du lämna in ett klagomål till den spanska tillsynsmyndigheten Agencia Española de Protección de Datos (AEPD, Spaniens dataskyddsmyndighet): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
@@ -193,15 +216,18 @@
                 <li>De delade utgifterna överförs krypterade med nyckeln i den QR-kod som de två mobilerna kopplas ihop med.</li>
                 <li>Kommunikationen med vår e-posttjänst sker via säkra protokoll (TLS).</li>
             </ul>
-            <p>Ingen säkerhetsåtgärd är dock ofelbar. Användaren ansvarar för att skydda sin mobila enhet med lösenord, fingeravtryck eller någon annan metod, och för att förvara lösenordet till sina säkerhetskopior.</p>
+            <p>Ingen säkerhetsåtgärd är dock ofelbar. Användaren ansvarar för att skydda sin mobila enhet med lösenord, fingeravtryck eller någon annan metod, och för att förvara lösenordet till sina säkerhetskopior på ett säkert sätt.</p>
 
             <h2>9. Minderåriga</h2>
-            <p>Apunta Gastos är inte avsedd för personer under 16 år.</p>
+            <p>Apunta Gastos är ett personligt verktyg som varken riktar sig till eller är avsett för minderåriga.</p>
 
             <h2>10. Ändringar av denna policy</h2>
             <p>Evolution Studios kan uppdatera denna integritetspolicy för att återspegla ändringar i appen, i tillämplig lagstiftning eller i vår praxis. Om vi ändrar den meddelar vi det i själva appen och på denna sida. Datumet för den senaste uppdateringen står i början av detta dokument.</p>
 
-            <h2>11. Kontakt</h2>
+            <h2>11. Språk</h2>
+            <p>Denna integritetspolicy har ursprungligen upprättats på spanska och har översatts till andra språk enbart för användarens bekvämlighet. Vid avvikelser, oklarheter eller tolkningskonflikter mellan den spanska versionen och någon av översättningarna har den spanska versionen alltid företräde.</p>
+
+            <h2>12. Kontakt</h2>
             <p>Har du frågor om denna integritetspolicy eller om behandlingen av dina uppgifter kan du skriva till oss på:</p>
             <p><strong>E-post:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postadress:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spanien).</p>

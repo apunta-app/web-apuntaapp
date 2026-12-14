@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Tilbake til Apunta Gastos</a>
 
             <h1>Personvernerklæring for Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Sist oppdatert: 1. desember 2026</p>
+            <p class="fecha-actualizacion">Sist oppdatert: 14. desember 2026</p>
             <p class="nota-borrador">Uoffisiell oversettelse (utkast). Ved tvil gjelder den spanske versjonen. <a href="../../privacidad/">Spansk versjon</a></p>
 
             <p>Vi i Evolution Studios S.L. (heretter «Evolution Studios», «vi») forplikter oss til å beskytte personvernet til brukerne av mobilappen Apunta Gastos (heretter «Appen» eller «Apunta Gastos»). Denne personvernerklæringen forklarer hvilke opplysninger vi behandler, til hvilket formål og hvilke rettigheter du har som bruker.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Grunnprinsipp: utgiftene dine forlater IKKE telefonen</h2>
-            <p>Apunta Gastos har ingen servere og ingen brukerkontoer. Det betyr at:</p>
+            <p>Apunta Gastos er en app med lokal lagring: den har ingen servere og ingen brukerkontoer. Det betyr at:</p>
             <ul>
                 <li><strong>All informasjon du legger inn i Apunta Gastos (utgifter, bilder av kvitteringer, lønn, inntekter, grenser, sparegriser, faste utgifter, abonnementer og garantier), lagres utelukkende på brukerens mobilenhet, i en kryptert database.</strong></li>
                 <li>Evolution Studios har IKKE tilgang til disse dataene. Vi har IKKE servere der utgiftene dine, bildene dine eller personopplysningene dine lagres.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Hvor de lagres.</strong> Bildene av kvitteringene lagres i Appens private lagringsområde, som er beskyttet av enhetens system. I det samme området lagres opplysningene om utgiftene dine i en kryptert database.</p>
             <p><strong>Lesing av kvitteringer.</strong> Når du tar et bilde, leses teksten på selve telefonen, uten at bildet sendes over internett. Av det som leses, brukes bare beløpet, datoen, butikken og butikkens organisasjonsnummer (NIF) (det siste for å huske navnet på butikken neste gang).</p>
             <p><strong>Ingen konto eller registrering.</strong> Vi ber ikke om e-postadresse, telefonnummer eller passord.</p>
             <p><strong>Slette dataene dine.</strong> Du kan slette hver utgift i appen. Hvis du avinstallerer Apunta Gastos, slettes alt den har lagret på telefonen, unntatt sikkerhetskopier du selv har lagret et annet sted.</p>
@@ -95,9 +97,10 @@
                 <li>Du kan endre valget ditt når du vil under Innstillinger → «Personvern for annonser».</li>
                 <li>På iPhone spør Apple deg i tillegg om du tillater sporing på tvers av apper. Du kan si nei uten noen konsekvenser.</li>
             </ul>
+            <p><strong>Ingen egne informasjonskapsler eller sporingsverktøy.</strong> Appen bruker ikke egne informasjonskapsler (cookies) eller sporingsverktøy. Den eneste tredjepartskomponenten er Google AdMob-SDK-en i gratisversjonen, som er beskrevet i dette punktet, og som kan bruke enhetens reklame-ID; Premium inneholder den ikke.</p>
 
             <h3>3.3. Premium (abonnement)</h3>
-            <p>Betalingen for Premium krever Google Play eller App Store inn via kontoen din i butikken, og den er underlagt deres egne vilkår. Evolution Studios mottar ikke kortet ditt eller betalingsopplysningene dine.</p>
+            <p>Betalingen for Premium kreves inn av Google Play eller App Store via kontoen din i butikken og er underlagt deres egne vilkår. Evolution Studios mottar ikke kortet ditt eller betalingsopplysningene dine.</p>
             <ul>
                 <li><strong>Formål.</strong> Appen spør bare butikken om abonnementet ditt er aktivt, for å åpne eller stenge Premium-funksjonene og gjøre «Gjenopprett kjøp» mulig.</li>
                 <li><strong>Ingen kundenummer.</strong> Apunta Gastos beregner eller lagrer ikke noe brukeridentifikasjonsnummer: det butikken svarer, blir på telefonen din.</li>
@@ -149,12 +152,31 @@
             </ul>
             <p>Disse opplysningene brukes utelukkende til å besvare henvendelsen din og forbedre hvordan Apunta Gastos fungerer. De lagres på e-postserveren vår, som driftes av Zoho Mail (underlagt Zohos egne personvernerklæringer), og oppbevares så lenge det er nødvendig for å løse henvendelsen din og besvare eventuelle relaterte henvendelser.</p>
 
+            <h3>3.9. Valutaomregning (exchange-api)</h3>
+            <p>Når du legger inn en kvittering i en annen valuta enn din egen, laster Appen ned dagens valutakurser fra exchange-api, et åpen kildekode-prosjekt som publiserer valutakurser, og som opptrer som ekstern leverandør av disse dataene. Valutakursene lastes ned fra distribusjonsnettverket jsDelivr og, hvis det feiler, fra Cloudflare Pages, som drives av Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Opplysninger.</strong> Forespørselen inneholder bare valutaen og datoen, ingenting om utgiftene dine. Den eneste personopplysningen disse serverne mottar, er IP-adressen til enheten din, som er nødvendig for enhver tilkobling til internett.</li>
+                <li><strong>Formål.</strong> Utelukkende å hente oppdaterte valutakurser.</li>
+                <li><strong>Behandlingsgrunnlag.</strong> Levering av tjenesten du ber om når du legger inn kvitteringen (GDPR art. 6 nr. 1 bokstav b), eller eventuelt den berettigede interessen i at Appen fungerer som den skal (GDPR art. 6 nr. 1 bokstav f).</li>
+                <li><strong>Overføring til tredjeland.</strong> Disse serverne kan befinne seg utenfor Det europeiske økonomiske samarbeidsområdet, og tilkoblingen kan derfor innebære en overføring av IP-adressen din til et tredjeland.</li>
+            </ul>
+            <p>Uten internett bruker Appen den siste valutakurstabellen den lastet ned, som er lagret på telefonen din.</p>
+
+            <h3>3.10. Nettstedet apuntaapp.com</h3>
+            <p>Nettstedet til Apunta Gastos teller besøk anonymt med Cloudflare Web Analytics fra Cloudflare, Inc.: uten informasjonskapsler, uten å lagre IP-adressen og uten å identifisere noen.</p>
+
             <h2>4. Formål med og grunnlag for behandlingen</h2>
+            <p>Opplysningene vi behandler når du kontakter oss, behandles for følgende formål:</p>
             <ul>
                 <li><strong>Svare på henvendelsen eller feilrapporten din</strong> (behandlingsgrunnlag: oppfyllelse av et førkontraktsmessig eller kontraktsmessig forhold, og berettiget interesse i å forbedre produktet).</li>
                 <li><strong>Finne tekniske feil i appen og forbedre den</strong> (behandlingsgrunnlag: berettiget interesse).</li>
+            </ul>
+            <p>Opplysningene brukes ikke til å sende markedsføringshenvendelser, med mindre du uttrykkelig har samtykket til det.</p>
+            <p>I tillegg behandler vi opplysninger for følgende formål knyttet til Premium, reklamen i gratisversjonen og valutaomregningen:</p>
+            <ul>
                 <li><strong>Sjekke om Premium-abonnementet ditt er aktivt</strong> (behandlingsgrunnlag: oppfyllelse av avtalen).</li>
                 <li><strong>Vise reklame i gratisversjonen:</strong> tilpassede annonser bare med ditt samtykke, som du når som helst kan trekke tilbake under Innstillinger → «Personvern for annonser»; ikke-tilpassede annonser på grunnlag av den berettigede interessen i å finansiere gratisversjonen.</li>
+                <li><strong>Hente valutakurser</strong> når du legger inn en kvittering i en annen valuta (behandlingsgrunnlag: levering av tjenesten du ber om, eller berettiget interesse i at Appen fungerer som den skal; se punkt 3.9).</li>
             </ul>
             <p>Dataene som lagres lokalt på enheten din, blir IKKE behandlet av Evolution Studios, siden vi ikke har tilgang til dem.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Nødvendige tjenesteleverandører:</strong> Zoho Mail (e-postserver), som opptrer som databehandler og har egne personvernerklæringer og sikkerhetstiltak i samsvar med GDPR.</li>
                 <li><strong>Reklame i gratisversjonen:</strong> Google Ireland Limited (Google AdMob), med enhetsdataene som er beskrevet i punkt 3.2, og etter Googles egen personvernerklæring.</li>
+                <li><strong>Valutaomregning:</strong> serverne til exchange-api (jsDelivr og Cloudflare), som bare mottar enhetens IP-adresse, som forklart i punkt 3.9.</li>
                 <li><strong>Appbutikker:</strong> Google Play og App Store behandler opplysningene om kjøpet og betalingen for Premium etter sine egne retningslinjer.</li>
                 <li><strong>Kompetente myndigheter:</strong> ved lovpålagt plikt kan informasjon utleveres til domstoler, politi eller forvaltningsmyndigheter.</li>
             </ul>
-            <p>Vi overfører IKKE opplysninger til land utenfor Det europeiske økonomiske samarbeidsområdet, unntatt overføringer som følger av de tekniske tjenestene til Zoho Mail og Google, som har de garantiene GDPR krever.</p>
+            <p>Vi overfører IKKE opplysninger til land utenfor Det europeiske økonomiske samarbeidsområdet, unntatt overføringer som følger av de tekniske tjenestene til Zoho Mail og Google, som har de garantiene GDPR krever, og tilkoblingen til serverne for valutaomregning som er beskrevet i punkt 3.9, som kan innebære overføring av IP-adressen til et land utenfor Det europeiske økonomiske samarbeidsområdet.</p>
 
             <h2>7. Dine rettigheter</h2>
             <p>Som bruker har du følgende rettigheter knyttet til personopplysningene dine:</p>
@@ -181,10 +204,10 @@
                 <li><strong>Rett til begrensning av behandlingen:</strong> å be om at vi begrenser bruken av opplysningene dine.</li>
                 <li><strong>Rett til dataportabilitet:</strong> å motta opplysningene dine i et strukturert format.</li>
                 <li><strong>Rett til å protestere:</strong> å protestere mot behandlingen av opplysningene dine av grunner knyttet til din særlige situasjon.</li>
-                <li><strong>Rett til ikke å være gjenstand for automatiserte avgjørelser:</strong> gjelder ikke i dette tilfellet, siden vi ikke tar automatiserte avgjørelser om brukerne.</li>
+                <li><strong>Rett til ikke å være gjenstand for automatiserte individuelle avgjørelser:</strong> gjelder ikke i dette tilfellet, siden vi ikke tar automatiserte avgjørelser om brukerne.</li>
             </ul>
             <p>For å utøve disse rettighetene, send oss en e-post til <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a> der du identifiserer deg og oppgir hvilken rettighet du vil utøve. Siden utgiftene dine bare finnes på telefonen din, kan du selv se, rette eller slette dem i appen. For reklamedata kan du endre valget ditt under Innstillinger eller henvende deg til Google.</p>
-            <p>Hvis du mener at behandlingen av opplysningene dine ikke er i samsvar med gjeldende regelverk, kan du klage til det spanske datatilsynet, Agencia Española de Protección de Datos (AEPD): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
+            <p>Hvis du mener at behandlingen av opplysningene dine ikke er i samsvar med gjeldende regelverk, kan du sende en klage til det spanske datatilsynet, Agencia Española de Protección de Datos (AEPD): <a href="https://www.aepd.es" target="_blank" rel="noopener">www.aepd.es</a>.</p>
 
             <h2>8. Sikkerhet</h2>
             <p>Evolution Studios har rimelige tekniske og organisatoriske tiltak for å beskytte opplysningene vi behandler. Særlig:</p>
@@ -196,12 +219,15 @@
             <p>Ingen sikkerhetstiltak er likevel ufeilbarlige. Brukeren er ansvarlig for å beskytte mobilenheten sin med passord, fingeravtrykk eller en annen metode, og for å oppbevare passordet til sikkerhetskopiene sine trygt.</p>
 
             <h2>9. Mindreårige</h2>
-            <p>Apunta Gastos er ikke ment for barn under 16 år.</p>
+            <p>Apunta Gastos er et personlig verktøy som verken er rettet mot eller ment for mindreårige.</p>
 
             <h2>10. Endringer i denne erklæringen</h2>
             <p>Evolution Studios kan oppdatere denne personvernerklæringen for å gjenspeile endringer i appen, i gjeldende lovgivning eller i vår praksis. Hvis vi endrer den, gir vi beskjed i selve appen og på denne siden. Datoen for siste oppdatering står øverst i dette dokumentet.</p>
 
-            <h2>11. Kontakt</h2>
+            <h2>11. Språk</h2>
+            <p>Denne personvernerklæringen er opprinnelig utarbeidet på spansk og er oversatt til andre språk utelukkende av hensyn til brukeren. Ved avvik, tvetydighet eller tolkningstvil mellom den spanske versjonen og en oversettelse har den spanske versjonen alltid forrang.</p>
+
+            <h2>12. Kontakt</h2>
             <p>Har du spørsmål om denne personvernerklæringen eller behandlingen av opplysningene dine, kan du skrive til oss på:</p>
             <p><strong>E-post:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postadresse:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spania).</p>

@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,12 +37,12 @@
             <a href="../" class="volver-inicio">Înapoi la Apunta Gastos</a>
 
             <h1>Politica de confidențialitate a Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Ultima actualizare: 1 decembrie 2026</p>
+            <p class="fecha-actualizacion">Ultima actualizare: 14 decembrie 2026</p>
             <p class="nota-borrador">Traducere informativă (ciornă). În caz de îndoială, este valabilă versiunea în spaniolă. <a href="../../privacidad/">Versiunea în spaniolă</a></p>
 
             <p>Evolution Studios S.L. (denumită în continuare „Evolution Studios”, „noi”) se angajează să protejeze confidențialitatea utilizatorilor aplicației mobile Apunta Gastos (denumită în continuare „Aplicația” sau „Apunta Gastos”). Această Politică de confidențialitate explică ce informații prelucrăm, în ce scop și ce drepturi aveți în calitate de utilizator.</p>
 
-            <p>Această politică este guvernată de Regulamentul (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 (Regulamentul general privind protecția datelor, RGPD) și de Legea organică spaniolă 3/2018 din 5 decembrie privind protecția datelor cu caracter personal și garantarea drepturilor digitale (Ley Orgánica 3/2018, de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
+            <p>Această politică are la bază Regulamentul (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 (Regulamentul general privind protecția datelor, RGPD) și Legea organică spaniolă 3/2018 din 5 decembrie privind protecția datelor cu caracter personal și garantarea drepturilor digitale (Ley Orgánica 3/2018, de Protección de Datos Personales y Garantía de los Derechos Digitales, LOPDGDD).</p>
 
             <h2>1. Operatorul de date</h2>
             <p>Operatorul datelor dumneavoastră este:</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Principiul fundamental: cheltuielile dumneavoastră NU ies din telefon</h2>
-            <p>Apunta Gastos nu are servere și nici conturi de utilizator. Aceasta înseamnă că:</p>
+            <p>Apunta Gastos este o aplicație cu stocare locală: nu are servere și nici conturi de utilizator. Aceasta înseamnă că:</p>
             <ul>
                 <li><strong>Toate informațiile pe care le introduceți în Apunta Gastos (cheltuieli, pozele bonurilor, salariu, venituri, limite, pușculițe, cheltuieli fixe, abonamente și garanții) se salvează exclusiv pe dispozitivul mobil al utilizatorului, într-o bază de date criptată.</strong></li>
                 <li>Evolution Studios NU are acces la aceste date. NU avem servere pe care să se stocheze cheltuielile, pozele sau informațiile dumneavoastră personale.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Unde se salvează.</strong> Pozele bonurilor se salvează în spațiul privat al Aplicației, protejat de sistemul dispozitivului. În același spațiu, datele cheltuielilor dumneavoastră se salvează într-o bază de date criptată.</p>
             <p><strong>Citirea bonurilor.</strong> Când faceți o poză, textul este citit chiar în telefon, fără ca imaginea să fie trimisă pe internet. Din această citire se folosesc doar suma, data, magazinul și codul său de identificare fiscală (acesta din urmă, pentru a reține numele magazinului data viitoare).</p>
             <p><strong>Fără cont și fără înregistrare.</strong> Nu vă cerem adresa de e-mail, numărul de telefon sau o parolă.</p>
             <p><strong>Ștergerea datelor.</strong> Puteți șterge fiecare cheltuială din aplicație. Dacă dezinstalați Apunta Gastos, se șterge tot ce salva aceasta pe telefon, cu excepția copiilor de rezervă pe care le-ați salvat în altă parte.</p>
@@ -95,6 +97,7 @@
                 <li>Puteți schimba alegerea oricând în Setări → „Confidențialitatea reclamelor”.</li>
                 <li>Pe iPhone, Apple vă întreabă în plus dacă permiteți urmărirea între aplicații. Puteți refuza fără nicio consecință.</li>
             </ul>
+            <p><strong>Fără cookie-uri sau instrumente de urmărire proprii.</strong> Aplicația nu folosește cookie-uri sau instrumente de urmărire proprii. Singura componentă a unor terți este SDK-ul Google AdMob din versiunea gratuită, descris la acest punct, care poate folosi identificatorul de publicitate al dispozitivului; Premium nu îl include.</p>
 
             <h3>3.3. Premium (abonament)</h3>
             <p>Plata pentru Premium este încasată de Google Play sau de App Store prin contul dumneavoastră din magazin și este guvernată de condițiile proprii ale acestora. Evolution Studios nu primește cardul sau datele dumneavoastră de plată.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Aceste date sunt folosite exclusiv pentru a vă răspunde la solicitare și pentru a îmbunătăți funcționarea Apunta Gastos. Sunt stocate pe serverul nostru de e-mail administrat de Zoho Mail (supus propriilor politici de confidențialitate) și se păstrează pe durata necesară pentru a vă rezolva solicitarea și pentru a răspunde eventualelor solicitări legate de aceasta.</p>
 
-            <h2>4. Scopul și temeiul juridic al prelucrării</h2>
+            <h3>3.9. Conversia valutară (exchange-api)</h3>
+            <p>Când notați un bon într-o altă monedă decât a dumneavoastră, Aplicația descarcă cursurile de schimb ale zilei de la exchange-api, un proiect open source care publică cursuri de schimb valutar și care acționează ca furnizor extern al acestor date. Cursurile de schimb se descarcă din rețeaua de distribuție jsDelivr și, dacă aceasta nu funcționează, din Cloudflare Pages, al Cloudflare, Inc.</p>
+            <ul>
+                <li><strong>Date.</strong> Cererea conține doar moneda și data, nimic din cheltuielile dumneavoastră. Singura dată cu caracter personal pe care o primesc aceste servere este adresa IP a dispozitivului dumneavoastră, necesară pentru orice conexiune la internet.</li>
+                <li><strong>Scop.</strong> Exclusiv obținerea cursurilor de schimb valutar actualizate.</li>
+                <li><strong>Temei juridic.</strong> Executarea serviciului pe care îl solicitați atunci când notați bonul (art. 6 alin. (1) lit. (b) din RGPD) sau, după caz, interesul legitim privind buna funcționare a Aplicației (art. 6 alin. (1) lit. (f) din RGPD).</li>
+                <li><strong>Transfer internațional.</strong> Aceste servere se pot afla în afara Spațiului Economic European, astfel încât conexiunea poate presupune un transfer internațional al adresei dumneavoastră IP.</li>
+            </ul>
+            <p>Fără internet, Aplicația folosește ultimul tabel de cursuri descărcat, salvat pe telefonul dumneavoastră.</p>
+
+            <h3>3.10. Site-ul apuntaapp.com</h3>
+            <p>Site-ul Apunta Gastos numără vizitele în mod anonim cu Cloudflare Web Analytics, al Cloudflare, Inc.: fără cookie-uri, fără salvarea adresei IP și fără a identifica pe nimeni.</p>
+
+            <h2>4. Scopurile și temeiul juridic al prelucrării</h2>
+            <p>Datele pe care le prelucrăm atunci când ne contactați au următoarele scopuri:</p>
             <ul>
                 <li><strong>Răspunsul la solicitarea sau raportarea dumneavoastră</strong> (temei juridic: executarea unei relații precontractuale sau contractuale și interesul legitim de a îmbunătăți produsul).</li>
                 <li><strong>Diagnosticarea erorilor tehnice ale aplicației și îmbunătățirea acesteia</strong> (temei juridic: interes legitim).</li>
+            </ul>
+            <p>Acestea nu vor fi folosite pentru transmiterea de comunicări comerciale, cu excepția cazului în care v-ați dat consimțământul expres în acest sens.</p>
+            <p>În plus, prelucrăm date în următoarele scopuri, legate de Premium, de publicitatea din versiunea gratuită și de conversia valutară:</p>
+            <ul>
                 <li><strong>Verificarea dacă abonamentul dumneavoastră Premium este activ</strong> (temei juridic: executarea contractului).</li>
                 <li><strong>Afișarea publicității în versiunea gratuită:</strong> reclamele personalizate, doar cu consimțământul dumneavoastră, pe care îl puteți retrage oricând din Setări → „Confidențialitatea reclamelor”; cele nepersonalizate, în baza interesului legitim de a finanța versiunea gratuită.</li>
+                <li><strong>Obținerea cursurilor de schimb valutar</strong> atunci când notați un bon în altă monedă (temei juridic: executarea serviciului pe care îl solicitați sau interesul legitim privind buna funcționare a Aplicației; a se vedea punctul 3.9).</li>
             </ul>
             <p>Datele stocate local pe dispozitivul dumneavoastră NU fac obiectul prelucrării de către Evolution Studios, întrucât nu avem acces la ele.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Furnizorilor de servicii necesari:</strong> Zoho Mail (server de e-mail), care acționează ca persoană împuternicită de operator și are propriile politici de confidențialitate și măsuri de securitate conforme cu RGPD.</li>
                 <li><strong>Publicității din versiunea gratuită:</strong> Google Ireland Limited (Google AdMob), cu datele dispozitivului descrise la punctul 3.2 și conform propriei politici de confidențialitate.</li>
+                <li><strong>Conversiei valutare:</strong> serverele exchange-api (jsDelivr și Cloudflare), care primesc doar adresa IP a dispozitivului, așa cum se explică la punctul 3.9.</li>
                 <li><strong>Magazinelor de aplicații:</strong> Google Play și App Store prelucrează datele privind achiziția și plata pentru Premium conform propriilor politici.</li>
                 <li><strong>Autorităților competente:</strong> în cazul unei obligații legale, informațiile pot fi comunicate autorităților judiciare, polițienești sau administrative.</li>
             </ul>
-            <p>NU efectuăm transferuri internaționale de date în afara Spațiului Economic European, cu excepția celor inerente serviciilor tehnice Zoho Mail și Google, care oferă garanțiile cerute de RGPD.</p>
+            <p>NU efectuăm transferuri internaționale de date în afara Spațiului Economic European, cu excepția celor inerente serviciilor tehnice Zoho Mail și Google, care oferă garanțiile cerute de RGPD, și a conexiunii cu serverele de conversie valutară descrise la punctul 3.9, care poate presupune transferul adresei IP în afara Spațiului Economic European.</p>
 
             <h2>7. Drepturile dumneavoastră</h2>
             <p>În calitate de utilizator, aveți următoarele drepturi în legătură cu datele dumneavoastră cu caracter personal:</p>
@@ -196,12 +219,15 @@
             <p>Cu toate acestea, nicio măsură de securitate nu este infailibilă. Utilizatorul este responsabil să își protejeze dispozitivul mobil cu parolă, amprentă sau orice altă metodă, precum și să păstreze în siguranță parola copiilor sale de rezervă.</p>
 
             <h2>9. Minori</h2>
-            <p>Apunta Gastos nu este destinată persoanelor sub 16 ani.</p>
+            <p>Apunta Gastos este un instrument personal care nu se adresează minorilor și nu este conceput pentru aceștia.</p>
 
             <h2>10. Modificări ale acestei politici</h2>
             <p>Evolution Studios poate actualiza această Politică de confidențialitate pentru a reflecta modificări ale aplicației, ale legislației aplicabile sau ale practicilor noastre. Dacă o modificăm, vom anunța acest lucru în aplicație și pe această pagină. Data ultimei actualizări figurează la începutul acestui document.</p>
 
-            <h2>11. Contact</h2>
+            <h2>11. Limba</h2>
+            <p>Prezenta Politică de confidențialitate a fost redactată inițial în limba spaniolă și a fost tradusă în alte limbi exclusiv pentru comoditatea utilizatorului. În caz de neconcordanță, ambiguitate sau divergență de interpretare între versiunea în limba spaniolă și oricare dintre traducerile acesteia, va prevala întotdeauna versiunea în limba spaniolă.</p>
+
+            <h2>12. Contact</h2>
             <p>Pentru orice întrebare legată de această Politică de confidențialitate sau de prelucrarea datelor dumneavoastră, ne puteți scrie la:</p>
             <p><strong>E-mail:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Adresă poștală:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spania).</p>

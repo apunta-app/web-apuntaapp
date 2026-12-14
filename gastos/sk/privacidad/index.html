@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Späť na Apunta Gastos</a>
 
             <h1>Zásady ochrany osobných údajov aplikácie Apunta Gastos</h1>
-            <p class="fecha-actualizacion">Posledná aktualizácia: 1. decembra 2026</p>
+            <p class="fecha-actualizacion">Posledná aktualizácia: 14. decembra 2026</p>
             <p class="nota-borrador">Informatívny preklad (koncept). V prípade pochybností platí španielska verzia. <a href="../../privacidad/">Španielska verzia</a></p>
 
             <p>Spoločnosť Evolution Studios S.L. (ďalej len „Evolution Studios“, „my“) sa zaväzuje chrániť súkromie používateľov mobilnej aplikácie Apunta Gastos (ďalej len „Aplikácia“ alebo „Apunta Gastos“). Tieto Zásady ochrany osobných údajov vysvetľujú, aké informácie spracúvame, na aký účel a aké práva máte ako používateľ.</p>
@@ -49,12 +50,12 @@
                 <li><strong>Obchodné meno:</strong> Evolution Studios S.L.</li>
                 <li><strong>DIČ (NIF):</strong> B67791475</li>
                 <li><strong>Sídlo:</strong> Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Španielsko)</li>
-                <li><strong>Zápis v registri:</strong> Obchodný register Madrid (Registro Mercantil de Madrid), zväzok 42913, list 33, vložka M-758599, zápis 2</li>
+                <li><strong>Zápis v registri:</strong> Obchodný register v Madride (Registro Mercantil de Madrid), zväzok 42913, list 33, vložka M-758599, zápis 2</li>
                 <li><strong>Kontaktný e-mail:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></li>
             </ul>
 
             <h2>2. Základný princíp: vaše výdavky NEOPÚŠŤAJÚ váš mobil</h2>
-            <p>Apunta Gastos nemá servery ani používateľské účty. To znamená, že:</p>
+            <p>Apunta Gastos je aplikácia s lokálnym ukladaním údajov: nemá servery ani používateľské účty. To znamená, že:</p>
             <ul>
                 <li><strong>Všetky informácie, ktoré do Apunta Gastos zadáte (výdavky, fotky bločkov, plat, príjmy, limity, pokladničky, pravidelné výdavky, predplatné a záruky), sa ukladajú výlučne v mobilnom zariadení používateľa, v zašifrovanej databáze.</strong></li>
                 <li>Evolution Studios k týmto údajom NEMÁ prístup. NEMÁME servery, na ktorých by sa ukladali vaše výdavky, vaše fotky ani vaše osobné informácie.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Kde sa ukladajú.</strong> Fotky bločkov sa ukladajú v súkromnom priestore Aplikácie, ktorý chráni systém zariadenia. V tom istom priestore sa údaje o vašich výdavkoch ukladajú v zašifrovanej databáze.</p>
             <p><strong>Čítanie bločkov.</strong> Keď odfotíte bloček, text sa prečíta priamo v mobile, bez odoslania obrázka na internet. Z tohto čítania sa používa len suma, dátum, obchod a jeho daňové identifikačné číslo (to posledné na zapamätanie názvu obchodu nabudúce).</p>
             <p><strong>Bez účtu a registrácie.</strong> Nežiadame od vás e-mail, telefón ani heslo.</p>
             <p><strong>Vymazanie vašich údajov.</strong> Každý výdavok môžete vymazať v aplikácii. Ak Apunta Gastos odinštalujete, vymaže sa všetko, čo mala uložené v mobile, okrem záloh, ktoré ste si uložili inde.</p>
@@ -95,6 +97,7 @@
                 <li>Svoju voľbu môžete kedykoľvek zmeniť v Nastaveniach → „Súkromie reklám“.</li>
                 <li>Na iPhone sa vás Apple navyše opýta, či povolíte sledovanie naprieč aplikáciami. Môžete odmietnuť bez akýchkoľvek následkov.</li>
             </ul>
+            <p><strong>Bez vlastných súborov cookie a sledovacích nástrojov.</strong> Aplikácia nepoužíva vlastné súbory cookie ani vlastné sledovacie nástroje. Jediným komponentom tretej strany je SDK Google AdMob v bezplatnej verzii, opísané v tomto bode, ktoré môže používať reklamný identifikátor zariadenia; verzia Premium ho neobsahuje.</p>
 
             <h3>3.3. Premium (predplatné)</h3>
             <p>Platbu za Premium vyberá Google Play alebo App Store prostredníctvom vášho účtu v obchode a riadi sa ich vlastnými podmienkami. Evolution Studios nedostáva vašu kartu ani vaše platobné údaje.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Tieto údaje sa používajú výlučne na vybavenie vašej požiadavky a na zlepšenie fungovania Apunta Gastos. Ukladajú sa na našom e-mailovom serveri, ktorý spravuje Zoho Mail (podľa jeho vlastných zásad ochrany osobných údajov), a uchovávajú sa počas doby potrebnej na vybavenie vašej požiadavky a prípadných súvisiacich otázok.</p>
 
-            <h2>4. Účel a právny základ spracúvania</h2>
+            <h3>3.9. Prepočet mien (exchange-api)</h3>
+            <p>Keď zapíšete bloček v inej mene, než je vaša, Aplikácia stiahne denné výmenné kurzy z exchange-api, projektu s otvoreným zdrojovým kódom, ktorý zverejňuje výmenné kurzy mien a koná ako externý poskytovateľ týchto údajov. Výmenné kurzy sa sťahujú zo siete na doručovanie obsahu jsDelivr, a ak zlyhá, zo služby Cloudflare Pages spoločnosti Cloudflare, Inc.</p>
             <ul>
-                <li><strong>Odpoveď na vašu otázku alebo hlásenie</strong> (právny základ: plnenie predzmluvného alebo zmluvného vzťahu a oprávnený záujem na zlepšovaní produktu).</li>
+                <li><strong>Údaje.</strong> Požiadavka obsahuje len menu a dátum, nič z vašich výdavkov. Jediným osobným údajom, ktorý tieto servery dostanú, je IP adresa vášho zariadenia, potrebná na akékoľvek pripojenie na internet.</li>
+                <li><strong>Účel.</strong> Výlučne získanie aktuálnych výmenných kurzov mien.</li>
+                <li><strong>Právny základ.</strong> Plnenie služby, o ktorú žiadate zapísaním bločku (čl. 6 ods. 1 písm. b) GDPR), prípadne oprávnený záujem na riadnom fungovaní Aplikácie (čl. 6 ods. 1 písm. f) GDPR).</li>
+                <li><strong>Prenos do tretích krajín.</strong> Tieto servery sa môžu nachádzať mimo Európskeho hospodárskeho priestoru, preto pripojenie k nim môže znamenať prenos vašej IP adresy do tretej krajiny.</li>
+            </ul>
+            <p>Bez internetu Aplikácia použije poslednú tabuľku kurzov, ktorú stiahla a ktorá je uložená vo vašom mobile.</p>
+
+            <h3>3.10. Web apuntaapp.com</h3>
+            <p>Web Apunta Gastos počíta návštevy anonymne pomocou služby Cloudflare Web Analytics spoločnosti Cloudflare, Inc.: bez súborov cookie, bez ukladania IP adresy a bez identifikácie kohokoľvek.</p>
+
+            <h2>4. Účel a právny základ spracúvania</h2>
+            <p>Údaje, ktoré spracúvame, keď nás kontaktujete, spracúvame na tieto účely:</p>
+            <ul>
+                <li><strong>Odpoveď na vašu otázku alebo hlásenie</strong> (právny základ: vykonanie opatrení pred uzavretím zmluvy alebo plnenie zmluvy a oprávnený záujem na zlepšovaní produktu).</li>
                 <li><strong>Diagnostika technických chýb aplikácie a jej zlepšovanie</strong> (právny základ: oprávnený záujem).</li>
+            </ul>
+            <p>Nepoužijú sa na zasielanie obchodných oznámení, pokiaľ ste na to neudelili výslovný súhlas.</p>
+            <p>Okrem toho spracúvame údaje na tieto účely súvisiace s Premium, reklamou v bezplatnej verzii a prepočtom mien:</p>
+            <ul>
                 <li><strong>Overenie, či je vaše predplatné Premium aktívne</strong> (právny základ: plnenie zmluvy).</li>
                 <li><strong>Zobrazovanie reklamy v bezplatnej verzii:</strong> personalizované reklamy len s vaším súhlasom, ktorý môžete kedykoľvek odvolať v Nastaveniach → „Súkromie reklám“; nepersonalizované na základe oprávneného záujmu na financovaní bezplatnej verzie.</li>
+                <li><strong>Získanie výmenných kurzov mien</strong>, keď zapíšete bloček v inej mene (právny základ: plnenie služby, o ktorú žiadate, alebo oprávnený záujem na riadnom fungovaní Aplikácie; pozri bod 3.9).</li>
             </ul>
             <p>Údaje uložené lokálne vo vašom zariadení Evolution Studios NESPRACÚVA, keďže k nim nemáme prístup.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Nevyhnutných poskytovateľov služieb:</strong> Zoho Mail (e-mailový server), ktorý koná ako sprostredkovateľ a má vlastné zásady ochrany osobných údajov a bezpečnostné opatrenia v súlade s GDPR.</li>
                 <li><strong>Reklamy v bezplatnej verzii:</strong> Google Ireland Limited (Google AdMob), s údajmi o zariadení opísanými v bode 3.2 a podľa jeho vlastných zásad ochrany osobných údajov.</li>
+                <li><strong>Prepočtu mien:</strong> servery exchange-api (jsDelivr a Cloudflare), ktoré dostávajú len IP adresu zariadenia, ako je vysvetlené v bode 3.9.</li>
                 <li><strong>Obchodov s aplikáciami:</strong> Google Play a App Store spracúvajú údaje o nákupe a platbe za Premium podľa vlastných zásad.</li>
                 <li><strong>Príslušných orgánov:</strong> v prípade zákonnej povinnosti môžu byť informácie poskytnuté súdnym, policajným alebo správnym orgánom.</li>
             </ul>
-            <p>NEPRENÁŠAME údaje mimo Európskeho hospodárskeho priestoru, okrem prenosov, ktoré sú neoddeliteľnou súčasťou technických služieb Zoho Mail a Google a ktoré majú záruky vyžadované GDPR.</p>
+            <p>NEPRENÁŠAME údaje mimo Európskeho hospodárskeho priestoru, okrem prenosov, ktoré sú neoddeliteľnou súčasťou technických služieb Zoho Mail a Google a pre ktoré sú zabezpečené záruky vyžadované GDPR, a pripojenia k serverom na prepočet mien opísaného v bode 3.9, ktoré môže znamenať prenos IP adresy mimo Európskeho hospodárskeho priestoru.</p>
 
             <h2>7. Vaše práva</h2>
             <p>Ako používateľ máte v súvislosti so svojimi osobnými údajmi tieto práva:</p>
@@ -179,7 +202,7 @@
                 <li><strong>Právo na opravu:</strong> opraviť nesprávne údaje.</li>
                 <li><strong>Právo na vymazanie („právo na zabudnutie“):</strong> požiadať o vymazanie vašich údajov.</li>
                 <li><strong>Právo na obmedzenie spracúvania:</strong> požiadať, aby sme obmedzili používanie vašich údajov.</li>
-                <li><strong>Právo na prenosnosť:</strong> dostať svoje údaje v štruktúrovanom formáte.</li>
+                <li><strong>Právo na prenosnosť údajov:</strong> dostať svoje údaje v štruktúrovanom formáte.</li>
                 <li><strong>Právo namietať:</strong> namietať proti spracúvaniu vašich údajov z dôvodov týkajúcich sa vašej konkrétnej situácie.</li>
                 <li><strong>Právo nebyť predmetom automatizovaného rozhodovania:</strong> v tomto prípade sa neuplatňuje, pretože o používateľoch automatizovane nerozhodujeme.</li>
             </ul>
@@ -196,12 +219,15 @@
             <p>Žiadne bezpečnostné opatrenie však nie je neomylné. Používateľ zodpovedá za ochranu svojho mobilného zariadenia heslom, odtlačkom prsta alebo iným spôsobom, ako aj za uchovanie hesla svojich záloh.</p>
 
             <h2>9. Maloleté osoby</h2>
-            <p>Apunta Gastos nie je určená pre osoby mladšie ako 16 rokov.</p>
+            <p>Apunta Gastos je osobný nástroj, ktorý nie je určený ani zamýšľaný pre maloleté osoby.</p>
 
             <h2>10. Zmeny týchto zásad</h2>
             <p>Evolution Studios môže tieto Zásady ochrany osobných údajov aktualizovať, aby zohľadnili zmeny v aplikácii, v platných právnych predpisoch alebo v našich postupoch. Ak ich zmeníme, oznámime to priamo v aplikácii a na tejto stránke. Dátum poslednej aktualizácie je uvedený na začiatku tohto dokumentu.</p>
 
-            <h2>11. Kontakt</h2>
+            <h2>11. Jazyk</h2>
+            <p>Tieto Zásady ochrany osobných údajov boli pôvodne vyhotovené v španielčine a do iných jazykov boli preložené výlučne pre pohodlie používateľa. V prípade akéhokoľvek rozporu, nejednoznačnosti alebo sporu o výklad medzi španielskym znením a ktorýmkoľvek z jeho prekladov má vždy prednosť španielske znenie.</p>
+
+            <h2>12. Kontakt</h2>
             <p>S akoukoľvek otázkou týkajúcou sa týchto Zásad ochrany osobných údajov alebo spracúvania vašich údajov nám môžete napísať na:</p>
             <p><strong>E-mail:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Poštová adresa:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Španielsko).</p>

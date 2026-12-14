@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="../../gastos.css">
     <link rel="icon" type="image/png" href="../../favicon.png">
     <link rel="apple-touch-icon" href="../../icono-apunta-gastos.png">
+    <script src="../../contador.js" defer></script>
 </head>
 <body class="gastos">
 
@@ -36,7 +37,7 @@
             <a href="../" class="volver-inicio">Vissza az Apunta Gastoshoz</a>
 
             <h1>Az Apunta Gastos adatvédelmi irányelvei</h1>
-            <p class="fecha-actualizacion">Utolsó frissítés: 2026. december 1.</p>
+            <p class="fecha-actualizacion">Utolsó frissítés: 2026. december 14.</p>
             <p class="nota-borrador">Tájékoztató fordítás (piszkozat). Kétség esetén a spanyol változat az irányadó. <a href="../../privacidad/">Spanyol változat</a></p>
 
             <p>Az Evolution Studios S.L. (a továbbiakban: „Evolution Studios”, „mi”) elkötelezett az Apunta Gastos mobilalkalmazás (a továbbiakban: „Alkalmazás” vagy „Apunta Gastos”) felhasználói magánszférájának védelme mellett. Ezek az Adatvédelmi irányelvek elmagyarázzák, milyen információkat kezelünk, milyen célból, és milyen jogai vannak Önnek felhasználóként.</p>
@@ -54,7 +55,7 @@
             </ul>
 
             <h2>2. Alapelv: az Ön kiadásai NEM hagyják el a telefonját</h2>
-            <p>Az Apunta Gastosnak nincsenek szerverei és felhasználói fiókjai. Ez azt jelenti, hogy:</p>
+            <p>Az Apunta Gastos helyi tárolású alkalmazás: nincsenek szerverei és felhasználói fiókjai. Ez azt jelenti, hogy:</p>
             <ul>
                 <li><strong>Minden információ, amelyet az Apunta Gastosban megad (kiadások, a blokkok fotói, fizetés, bevételek, keretek, perselyek, állandó kiadások, előfizetések és garanciák), kizárólag a felhasználó mobileszközén, titkosított adatbázisban tárolódik.</strong></li>
                 <li>Az Evolution Studios NEM fér hozzá ezekhez az adatokhoz. NINCSENEK olyan szervereink, amelyeken az Ön kiadásai, fotói vagy személyes adatai tárolódnának.</li>
@@ -81,6 +82,7 @@
                     </tbody>
                 </table>
             </div>
+            <p><strong>Hol tárolódnak.</strong> A blokkok fotói az Alkalmazás privát tárterületén tárolódnak, amelyet az eszköz rendszere véd. Ugyanezen a tárterületen belül az Ön kiadásainak adatai titkosított adatbázisban tárolódnak.</p>
             <p><strong>A blokkok leolvasása.</strong> Amikor fotót készít, a szöveget maga a telefon olvassa le, a kép internetre küldése nélkül. Ebből a leolvasásból csak az összeget, a dátumot, az üzletet és annak adóazonosító számát használjuk (ez utóbbit azért, hogy legközelebb megjegyezzük az üzlet nevét).</p>
             <p><strong>Fiók és regisztráció nélkül.</strong> Nem kérjük az e-mail-címét, telefonszámát vagy jelszavát.</p>
             <p><strong>Adatainak törlése.</strong> Minden kiadást törölhet az alkalmazásban. Ha eltávolítja az Apunta Gastost, minden törlődik, amit a telefonon tárolt, kivéve azokat a biztonsági mentéseket, amelyeket Ön máshol mentett el.</p>
@@ -95,6 +97,7 @@
                 <li>A választását bármikor módosíthatja a Beállítások → „Hirdetések adatvédelme” menüpontban.</li>
                 <li>iPhone-on az Apple ezenfelül megkérdezi, engedélyezi-e az alkalmazások közötti követést. Ezt minden következmény nélkül megtagadhatja.</li>
             </ul>
+            <p><strong>Saját sütik és nyomkövetők nélkül.</strong> Az Alkalmazás nem használ saját sütiket és saját nyomkövetőket. Az egyetlen harmadik féltől származó összetevő az ingyenes verzióban található, ebben a pontban ismertetett Google AdMob SDK, amely használhatja az eszköz hirdetésazonosítóját; a Premium verzió nem tartalmazza.</p>
 
             <h3>3.3. Premium (előfizetés)</h3>
             <p>A Premium díját a Google Play vagy az App Store szedi be az Ön áruházi fiókjával, és arra a saját feltételeik vonatkoznak. Az Evolution Studios nem kapja meg az Ön kártyáját vagy fizetési adatait.</p>
@@ -149,12 +152,31 @@
             </ul>
             <p>Ezeket az adatokat kizárólag az Ön megkeresésének megválaszolására és az Apunta Gastos működésének javítására használjuk. A Zoho Mail által üzemeltetett levelezőszerverünkön tároljuk őket (amelyre a saját adatvédelmi irányelvei vonatkoznak), és addig őrizzük meg őket, ameddig az Ön megkeresésének megoldásához és az esetleges kapcsolódó megkeresések kezeléséhez szükséges.</p>
 
-            <h2>4. Az adatkezelés célja és jogalapja</h2>
+            <h3>3.9. Pénznemátváltás (exchange-api)</h3>
+            <p>Ha a sajátjától eltérő pénznemben rögzít egy blokkot, az Alkalmazás letölti a napi árfolyamokat az exchange-api-tól, egy nyílt forráskódú projekttől, amely devizaárfolyamokat tesz közzé, és ezen adatok külső szolgáltatójaként jár el. Az árfolyamok a jsDelivr tartalomkézbesítő hálózatról, annak meghibásodása esetén pedig a Cloudflare, Inc. Cloudflare Pages szolgáltatásáról töltődnek le.</p>
             <ul>
-                <li><strong>Az Ön megkeresésének vagy bejelentésének megválaszolása</strong> (jogalap: szerződéskötést megelőző vagy szerződéses jogviszony teljesítése, valamint a termék fejlesztéséhez fűződő jogos érdek).</li>
+                <li><strong>Adatok.</strong> A kérés csak a pénznemet és a dátumot tartalmazza, semmit az Ön kiadásaiból. Az egyetlen személyes adat, amelyet ezek a szerverek megkapnak, az Ön eszközének IP-címe, amely bármely internetkapcsolathoz szükséges.</li>
+                <li><strong>Cél.</strong> Kizárólag az aktuális devizaárfolyamok beszerzése.</li>
+                <li><strong>Jogalap.</strong> Az Ön által a blokk rögzítésével kért szolgáltatás teljesítése (GDPR 6. cikk (1) bekezdés b) pont), illetve adott esetben az Alkalmazás megfelelő működéséhez fűződő jogos érdek (GDPR 6. cikk (1) bekezdés f) pont).</li>
+                <li><strong>Harmadik országba történő adattovábbítás.</strong> Ezek a szerverek az Európai Gazdasági Térségen kívül is elhelyezkedhetnek, ezért a kapcsolat az Ön IP-címének harmadik országba történő továbbításával járhat.</li>
+            </ul>
+            <p>Internetkapcsolat nélkül az Alkalmazás a legutóbb letöltött, a telefonján tárolt árfolyamtáblázatot használja.</p>
+
+            <h3>3.10. Az apuntaapp.com webhely</h3>
+            <p>Az Apunta Gastos webhelye a látogatásokat anonim módon számolja a Cloudflare, Inc. Cloudflare Web Analytics szolgáltatásával: sütik nélkül, az IP-cím tárolása nélkül és senki azonosítása nélkül.</p>
+
+            <h2>4. Az adatkezelés célja és jogalapja</h2>
+            <p>Az általunk akkor kezelt adatok, amikor kapcsolatba lép velünk, a következő célokat szolgálják:</p>
+            <ul>
+                <li><strong>Az Ön megkeresésének vagy bejelentésének megválaszolása</strong> (jogalap: a szerződés megkötését megelőzően az Ön kérésére történő lépések megtétele vagy a szerződés teljesítése, valamint a termék fejlesztéséhez fűződő jogos érdek).</li>
                 <li><strong>Az alkalmazás műszaki hibáinak feltárása és az alkalmazás fejlesztése</strong> (jogalap: jogos érdek).</li>
+            </ul>
+            <p>Ezeket az adatokat nem használjuk fel gazdasági reklám (kereskedelmi célú üzenetek) küldésére, kivéve, ha ehhez kifejezett hozzájárulását adta.</p>
+            <p>Ezenfelül a Premiummal, az ingyenes verzió hirdetéseivel és a pénznemátváltással összefüggésben a következő célokból kezelünk adatokat:</p>
+            <ul>
                 <li><strong>Annak ellenőrzése, hogy az Ön Premium előfizetése aktív-e</strong> (jogalap: szerződés teljesítése).</li>
                 <li><strong>Hirdetések megjelenítése az ingyenes verzióban:</strong> a személyre szabott hirdetések csak az Ön hozzájárulásával, amelyet bármikor visszavonhat a Beállítások → „Hirdetések adatvédelme” menüpontban; a nem személyre szabott hirdetések az ingyenes verzió finanszírozásához fűződő jogos érdek alapján.</li>
+                <li><strong>A devizaárfolyamok beszerzése</strong>, amikor más pénznemben rögzít egy blokkot (jogalap: az Ön által kért szolgáltatás teljesítése vagy az Alkalmazás megfelelő működéséhez fűződő jogos érdek; lásd a 3.9. pontot).</li>
             </ul>
             <p>Az Ön eszközén helyben tárolt adatokat az Evolution Studios NEM kezeli, mivel nem fér hozzájuk.</p>
 
@@ -167,10 +189,11 @@
             <ul>
                 <li><strong>Szükséges szolgáltatók:</strong> a Zoho Mail (e-mail-szerver), amely adatfeldolgozóként jár el, és saját adatvédelmi irányelvekkel, valamint a GDPR-nak megfelelő biztonsági intézkedésekkel rendelkezik.</li>
                 <li><strong>Az ingyenes verzió hirdetései:</strong> a Google Ireland Limited (Google AdMob), a 3.2. pontban leírt eszközadatokkal és a saját adatvédelmi irányelvei szerint.</li>
+                <li><strong>Pénznemátváltás:</strong> az exchange-api szerverei (jsDelivr és Cloudflare), amelyek csak az eszköz IP-címét kapják meg, a 3.9. pontban ismertetettek szerint.</li>
                 <li><strong>Alkalmazásáruházak:</strong> a Google Play és az App Store a Premium vásárlására és fizetésére vonatkozó adatokat a saját irányelveik szerint kezeli.</li>
                 <li><strong>Illetékes hatóságok:</strong> jogszabályi kötelezettség esetén információ adható át igazságügyi, rendőrségi vagy közigazgatási hatóságoknak.</li>
             </ul>
-            <p>NEM továbbítunk adatokat az Európai Gazdasági Térségen kívülre, kivéve a Zoho Mail és a Google műszaki szolgáltatásaival járó továbbításokat, amelyek rendelkeznek a GDPR által előírt garanciákkal.</p>
+            <p>NEM továbbítunk adatokat az Európai Gazdasági Térségen kívülre, kivéve a Zoho Mail és a Google műszaki szolgáltatásaival járó továbbításokat, amelyekre a GDPR által előírt garanciák vonatkoznak, valamint a 3.9. pontban ismertetett, a pénznemátváltáshoz használt szerverekkel létesített kapcsolatot, amely az IP-cím Európai Gazdasági Térségen kívülre történő továbbításával járhat.</p>
 
             <h2>7. Az Ön jogai</h2>
             <p>Felhasználóként a személyes adataival kapcsolatban a következő jogok illetik meg:</p>
@@ -196,12 +219,15 @@
             <p>Ugyanakkor egyetlen biztonsági intézkedés sem tévedhetetlen. A felhasználó felel azért, hogy mobileszközét jelszóval, ujjlenyomattal vagy más módszerrel védje, valamint biztonsági mentései jelszavának megőrzéséért.</p>
 
             <h2>9. Kiskorúak</h2>
-            <p>Az Apunta Gastos nem 16 év alattiaknak készült.</p>
+            <p>Az Apunta Gastos személyes használatra szánt eszköz, amely nem kiskorúaknak szól, és nem is kiskorúak számára készült.</p>
 
             <h2>10. Ezen irányelvek módosítása</h2>
             <p>Az Evolution Studios frissítheti ezeket az Adatvédelmi irányelveket, hogy tükrözzék az alkalmazásban, a hatályos jogszabályokban vagy gyakorlatunkban bekövetkezett változásokat. Ha módosítjuk őket, ezt magában az alkalmazásban és ezen az oldalon jelezzük. Az utolsó frissítés dátuma a dokumentum elején található.</p>
 
-            <h2>11. Kapcsolat</h2>
+            <h2>11. Nyelv</h2>
+            <p>Ezeket az Adatvédelmi irányelveket eredetileg spanyol nyelven készítették, és más nyelvekre kizárólag a felhasználó kényelme érdekében fordították le. A spanyol nyelvű változat és bármely fordítása közötti eltérés, kétértelműség vagy értelmezési vita esetén minden esetben a spanyol nyelvű változat az irányadó.</p>
+
+            <h2>12. Kapcsolat</h2>
             <p>Ezekkel az Adatvédelmi irányelvekkel vagy adatai kezelésével kapcsolatos bármilyen kérdésével írhat nekünk:</p>
             <p><strong>E-mail:</strong> <a href="mailto:apunta@apuntaapp.com?subject=Apunta%20Gastos">apunta@apuntaapp.com</a></p>
             <p><strong>Postacím:</strong> Evolution Studios S.L., Calle José Ortega y Gasset 2, 28805 Alcalá de Henares, Madrid (Spanyolország).</p>
