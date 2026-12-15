@@ -109,5 +109,6 @@
   "legal_borrador": "Neslužbeni prijevod (nacrt). U slučaju dvojbe vrijedi verzija na španjolskom.",
   "volver": "Natrag na Apunta Gastos",
   "hl": "hr",
-  "priv_avisos_ofertas": "U besplatnoj verziji pri otvaranju Aplikacije s našeg se mrežnog mjesta (apuntaapp.com) preuzima mala datoteka s važećim obavijestima i ponudama. Aplikacija ne šalje nikakve podatke o korisniku: samo prima datoteku. Kao i kod svake internetske veze, poslužitelj na kojem se datoteka nalazi prima IP adresu uređaja."
+  "priv_avisos_ofertas": "U besplatnoj verziji pri otvaranju Aplikacije s našeg se mrežnog mjesta (apuntaapp.com) preuzima mala datoteka s važećim obavijestima i ponudama. Aplikacija ne šalje nikakve podatke o korisniku: samo prima datoteku. Kao i kod svake internetske veze, poslužitelj na kojem se datoteka nalazi prima IP adresu uređaja.",
+  "priv_fecha": "Posljednje ažuriranje: 15. prosinca 2026."
 }

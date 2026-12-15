@@ -109,5 +109,6 @@
   "legal_borrador": "Epävirallinen käännös (luonnos). Epäselvissä tapauksissa espanjankielinen versio on ratkaiseva.",
   "volver": "Takaisin Apunta Gastosiin",
   "hl": "fi",
-  "priv_avisos_ofertas": "Ilmaisversiossa ladataan Sovellusta avattaessa verkkosivustoltamme (apuntaapp.com) pieni tiedosto, joka sisältää voimassa olevat ilmoitukset ja tarjoukset. Sovellus ei lähetä mitään käyttäjän tietoja: se ainoastaan vastaanottaa tiedoston. Kuten kaikissa internetyhteyksissä, tiedostoa ylläpitävä palvelin saa laitteen IP-osoitteen."
+  "priv_avisos_ofertas": "Ilmaisversiossa ladataan Sovellusta avattaessa verkkosivustoltamme (apuntaapp.com) pieni tiedosto, joka sisältää voimassa olevat ilmoitukset ja tarjoukset. Sovellus ei lähetä mitään käyttäjän tietoja: se ainoastaan vastaanottaa tiedoston. Kuten kaikissa internetyhteyksissä, tiedostoa ylläpitävä palvelin saa laitteen IP-osoitteen.",
+  "priv_fecha": "Päivitetty viimeksi 15.12.2026"
 }

@@ -109,5 +109,6 @@
   "legal_borrador": "Traducció de cortesia (esborrany). En cas de dubte, val la versió en castellà.",
   "volver": "Torna a Apunta Gastos",
   "hl": "ca",
-  "priv_avisos_ofertas": "En la versió gratuïta, en obrir l’App es descarrega del nostre web (apuntaapp.com) un petit fitxer amb els avisos i les ofertes vigents. L’App no envia cap dada de l’usuari: només rep el fitxer. Com en qualsevol connexió a internet, el servidor que l’allotja rep l’adreça IP del dispositiu."
+  "priv_avisos_ofertas": "En la versió gratuïta, en obrir l’App es descarrega del nostre web (apuntaapp.com) un petit fitxer amb els avisos i les ofertes vigents. L’App no envia cap dada de l’usuari: només rep el fitxer. Com en qualsevol connexió a internet, el servidor que l’allotja rep l’adreça IP del dispositiu.",
+  "priv_fecha": "Última actualització: 15 de desembre de 2026"
 }

@@ -109,5 +109,6 @@
   "legal_borrador": "Traduzione di cortesia (bozza). In caso di dubbio, fa fede la versione in spagnolo.",
   "volver": "Torna ad Apunta Gastos",
   "hl": "it",
-  "priv_avisos_ofertas": "Nella versione gratuita, all’apertura dell’App viene scaricato dal nostro sito (apuntaapp.com) un piccolo file con gli avvisi e le offerte in vigore. L’App non invia alcun dato dell’utente: riceve soltanto il file. Come in qualsiasi connessione a internet, il server che lo ospita riceve l’indirizzo IP del dispositivo."
+  "priv_avisos_ofertas": "Nella versione gratuita, all’apertura dell’App viene scaricato dal nostro sito (apuntaapp.com) un piccolo file con gli avvisi e le offerte in vigore. L’App non invia alcun dato dell’utente: riceve soltanto il file. Come in qualsiasi connessione a internet, il server che lo ospita riceve l’indirizzo IP del dispositivo.",
+  "priv_fecha": "Ultimo aggiornamento: 15 dicembre 2026"
 }

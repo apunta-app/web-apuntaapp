@@ -109,5 +109,6 @@
   "legal_borrador": "Përkthim informues (draft). Në rast dyshimi, vlen versioni në spanjisht.",
   "volver": "Kthehu te Apunta Gastos",
   "hl": "sq",
-  "priv_avisos_ofertas": "Në versionin falas, kur hapet Aplikacioni, shkarkohet nga faqja jonë e internetit (apuntaapp.com) një skedar i vogël me njoftimet dhe ofertat në fuqi. Aplikacioni nuk dërgon asnjë të dhënë të përdoruesit: vetëm merr skedarin. Si në çdo lidhje me internetin, serveri që e strehon merr adresën IP të pajisjes."
+  "priv_avisos_ofertas": "Në versionin falas, kur hapet Aplikacioni, shkarkohet nga faqja jonë e internetit (apuntaapp.com) një skedar i vogël me njoftimet dhe ofertat në fuqi. Aplikacioni nuk dërgon asnjë të dhënë të përdoruesit: vetëm merr skedarin. Si në çdo lidhje me internetin, serveri që e strehon merr adresën IP të pajisjes.",
+  "priv_fecha": "Përditësimi i fundit: 15 dhjetor 2026"
 }

@@ -109,5 +109,6 @@
   "legal_borrador": "Bilgilendirme amaçlı çeviri (taslak). Şüphe durumunda İspanyolca sürüm geçerlidir.",
   "volver": "Apunta Gastos’a dön",
   "hl": "tr",
-  "priv_avisos_ofertas": "Ücretsiz sürümde, Uygulama açıldığında web sitemizden (apuntaapp.com) güncel duyuruları ve teklifleri içeren küçük bir dosya indirilir. Uygulama kullanıcıya ait hiçbir veri göndermez: yalnızca dosyayı alır. Her internet bağlantısında olduğu gibi, dosyayı barındıran sunucu cihazın IP adresini alır."
+  "priv_avisos_ofertas": "Ücretsiz sürümde, Uygulama açıldığında web sitemizden (apuntaapp.com) güncel duyuruları ve teklifleri içeren küçük bir dosya indirilir. Uygulama kullanıcıya ait hiçbir veri göndermez: yalnızca dosyayı alır. Her internet bağlantısında olduğu gibi, dosyayı barındıran sunucu cihazın IP adresini alır.",
+  "priv_fecha": "Son güncelleme: 15 Aralık 2026"
 }

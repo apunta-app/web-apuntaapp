@@ -109,5 +109,6 @@
   "legal_borrador": "Traducere informativă (ciornă). În caz de îndoială, este valabilă versiunea în spaniolă.",
   "volver": "Înapoi la Apunta Gastos",
   "hl": "ro",
-  "priv_avisos_ofertas": "În versiunea gratuită, la deschiderea Aplicației se descarcă de pe site-ul nostru (apuntaapp.com) un mic fișier cu anunțurile și ofertele în vigoare. Aplicația nu trimite nicio dată a utilizatorului: doar primește fișierul. Ca la orice conexiune la internet, serverul care îl găzduiește primește adresa IP a dispozitivului."
+  "priv_avisos_ofertas": "În versiunea gratuită, la deschiderea Aplicației se descarcă de pe site-ul nostru (apuntaapp.com) un mic fișier cu anunțurile și ofertele în vigoare. Aplicația nu trimite nicio dată a utilizatorului: doar primește fișierul. Ca la orice conexiune la internet, serverul care îl găzduiește primește adresa IP a dispozitivului.",
+  "priv_fecha": "Ultima actualizare: 15 decembrie 2026"
 }

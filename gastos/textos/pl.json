@@ -109,5 +109,6 @@
   "legal_borrador": "Tłumaczenie informacyjne (wersja robocza). W razie wątpliwości obowiązuje wersja hiszpańska.",
   "volver": "Wróć do Apunta Gastos",
   "hl": "pl",
-  "priv_avisos_ofertas": "W wersji darmowej przy otwieraniu Aplikacji z naszej strony internetowej (apuntaapp.com) pobierany jest niewielki plik z aktualnymi powiadomieniami i ofertami. Aplikacja nie wysyła żadnych danych użytkownika: jedynie odbiera plik. Jak przy każdym połączeniu z internetem, serwer, na którym plik jest przechowywany, otrzymuje adres IP urządzenia."
+  "priv_avisos_ofertas": "W wersji darmowej przy otwieraniu Aplikacji z naszej strony internetowej (apuntaapp.com) pobierany jest niewielki plik z aktualnymi powiadomieniami i ofertami. Aplikacja nie wysyła żadnych danych użytkownika: jedynie odbiera plik. Jak przy każdym połączeniu z internetem, serwer, na którym plik jest przechowywany, otrzymuje adres IP urządzenia.",
+  "priv_fecha": "Ostatnia aktualizacja: 15 grudnia 2026 r."
 }

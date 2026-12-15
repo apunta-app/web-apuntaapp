@@ -109,5 +109,6 @@
   "legal_borrador": "Översättning i informationssyfte (utkast). Vid tveksamhet gäller den spanska versionen.",
   "volver": "Tillbaka till Apunta Gastos",
   "hl": "sv",
-  "priv_avisos_ofertas": "I gratisversionen hämtas en liten fil med aktuella meddelanden och erbjudanden från vår webbplats (apuntaapp.com) när Appen öppnas. Appen skickar inga uppgifter om användaren: den tar bara emot filen. Som vid all uppkoppling mot internet tar servern där filen finns emot enhetens IP-adress."
+  "priv_avisos_ofertas": "I gratisversionen hämtas en liten fil med aktuella meddelanden och erbjudanden från vår webbplats (apuntaapp.com) när Appen öppnas. Appen skickar inga uppgifter om användaren: den tar bara emot filen. Som vid all uppkoppling mot internet tar servern där filen finns emot enhetens IP-adress.",
+  "priv_fecha": "Senast uppdaterad: 15 december 2026"
 }
