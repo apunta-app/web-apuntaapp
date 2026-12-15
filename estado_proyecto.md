@@ -2,9 +2,34 @@
 
 > Repo: `apunta-app/web-apuntaapp` · Rama: `main` · Publicación: GitHub Pages → apuntaapp.com
 
-**Última actualización: 2026-10-06 (cierre del día)**
+**Última actualización: 2026-12-15**
 
 ---
+
+## 2026-12-15 — El contador y los botones marcados, también en Apunta App
+
+> Hecho y probado en local. **SIN PUBLICAR: a la espera del OK de Javier.**
+
+- **Contador de visitas** (Cloudflare Web Analytics, el mismo fichero
+  `gastos/contador.js` y el mismo token que `/gastos/`, sin cookies) en nueve
+  páginas: `index`, `autonomos`, `gestorias` y los seis textos legales (los
+  tres del móvil y los tres del escritorio). No lo llevan los dos manuales ni
+  `hoja-escritorio.html`: no estaban en el encargo.
+- **Botones marcados.** Cada página tiene un solo botón por tienda, arriba:
+  - Google Play: `referrer=utm_source=apuntaapp.com, utm_medium=web,
+    utm_campaign=autonomos-arriba`.
+  - App Store: `ct=autonomos-arriba&mt=8&pt=129071002`.
+  - Microsoft Store: `?cid=gestorias-arriba`. Sale en Partner Center, en el
+    informe de adquisiciones (vistas y conversiones por identificador de
+    campaña); cuenta si la app se adquiere en las 24 horas siguientes al clic.
+- **Los QR no llevan marca**: son imágenes con el enlace de siempre.
+- **`/gastos/` no se ha tocado.** El comentario de `gastos/contador.js` sigue
+  diciendo que las páginas de Apunta App no lo llevan: ya no es cierto.
+- **Los textos legales no se han tocado** (solo la línea del script en su
+  cabecera). **Pendiente:** añadir a las dos políticas de privacidad la línea
+  del contador.
+- Siguen sin commit, como estaban, los cambios de `gestorias.html` y
+  `terminos-condiciones-escritorio.html` que esperan a Javier.
 
 ## 2026-10-06 — El Asistente de Apunta App, arreglado y al día
 
