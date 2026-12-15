@@ -8,26 +8,27 @@
 
 ## 2026-12-15 — El contador y los botones marcados, también en Apunta App
 
-> Hecho y probado en local. **SIN PUBLICAR: a la espera del OK de Javier.**
+> Publicado en apuntaapp.com el 15/12/2026, con el OK de Javier.
 
-- **Contador de visitas** (Cloudflare Web Analytics, el mismo fichero
-  `gastos/contador.js` y el mismo token que `/gastos/`, sin cookies) en nueve
-  páginas: `index`, `autonomos`, `gestorias` y los seis textos legales (los
-  tres del móvil y los tres del escritorio). No lo llevan los dos manuales ni
-  `hoja-escritorio.html`: no estaban en el encargo.
+- **Contador de visitas, SOLO en las páginas del móvil** (decisión de Javier):
+  `index`, `autonomos` y los tres textos legales del móvil. Es Cloudflare Web
+  Analytics, sin cookies, con el mismo fichero `gastos/contador.js` y el mismo
+  token que `/gastos/`. **No lo llevan** `gestorias`, los tres textos legales
+  del escritorio, los manuales ni la hoja de venta.
+- **Privacidad del móvil:** apartado 3.7 nuevo, con la línea del contador (la
+  política solo está en español). La fecha de «Última actualización» no se ha
+  cambiado. **La privacidad del escritorio no se toca.**
 - **Botones marcados.** Cada página tiene un solo botón por tienda, arriba:
   - Google Play: `referrer=utm_source=apuntaapp.com, utm_medium=web,
     utm_campaign=autonomos-arriba`.
   - App Store: `ct=autonomos-arriba&mt=8&pt=129071002`.
-  - Microsoft Store: `?cid=gestorias-arriba`. Sale en Partner Center, en el
-    informe de adquisiciones (vistas y conversiones por identificador de
-    campaña); cuenta si la app se adquiere en las 24 horas siguientes al clic.
+  - Microsoft Store: `?cid=gestorias-arriba` (no es el contador). Sale en
+    Partner Center, en el informe de adquisiciones (vistas y conversiones por
+    identificador de campaña); cuenta si la app se adquiere en las 24 horas
+    siguientes al clic.
 - **Los QR no llevan marca**: son imágenes con el enlace de siempre.
-- **`/gastos/` no se ha tocado.** El comentario de `gastos/contador.js` sigue
-  diciendo que las páginas de Apunta App no lo llevan: ya no es cierto.
-- **Los textos legales no se han tocado** (solo la línea del script en su
-  cabecera). **Pendiente:** añadir a las dos políticas de privacidad la línea
-  del contador.
+- En `gastos/contador.js` solo ha cambiado el comentario: dice qué páginas lo
+  llevan.
 - Siguen sin commit, como estaban, los cambios de `gestorias.html` y
   `terminos-condiciones-escritorio.html` que esperan a Javier.
 
