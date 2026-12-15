@@ -6,6 +6,23 @@
 
 ---
 
+## 2026-12-15 (3) — Apunta Gastos: el nombre en cada idioma, las capturas de la 1.3.0 e «iOS»
+
+> Publicado en apuntaapp.com el 15/12/2026, con el OK de Javier.
+
+- **El nombre de la app, en su idioma en toda la página** («Apunta Expenses»,
+  «Apunta Utgifter»…): título, textos, alt, pestaña y textos legales. Los
+  nombres, los de la app. En español y en portugués de Brasil, «Apunta Gastos».
+  Sin revisar por nativos. El asunto del correo de contacto no cambia.
+  - 🔴 El título grande sale de `nombre_app` de `gastos/textos/<idioma>.json`.
+    Falta cambiarlo en `tool/web/plantilla.html`, en el repo de Apunta Gastos
+    (`<h1>{{nombre_app}}</h1>`): sin eso, `hacer_web.py` lo devuelve al español.
+- **Capturas de la 1.3.0** en los 27 idiomas (8 de 9; el widget no cambia).
+- **«iOS» en vez de «iPhone» al lado de «Android»** (lo vio Lenka): debajo del
+  QR y en los Términos de Apunta Gastos, y en `autonomos.html` (QR y «¿En qué
+  móviles funciona?»). La política de privacidad de Apunta Gastos sigue
+  diciendo «iPhone» donde habla del seguimiento de Apple.
+
 ## 2026-12-15 (2) — Gestorías, los términos del escritorio y «lleva anuncios»
 
 > Publicado en apuntaapp.com el 15/12/2026, con el OK de Javier.
