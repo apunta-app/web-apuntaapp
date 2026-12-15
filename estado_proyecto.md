@@ -6,6 +6,26 @@
 
 ---
 
+## 2026-12-15 (2) — Gestorías, los términos del escritorio y «lleva anuncios»
+
+> Publicado en apuntaapp.com el 15/12/2026, con el OK de Javier.
+
+- **`gestorias.html`, al día con la 1.2.11 del escritorio**: lo preparado el
+  20/10/2026, tal como estaba (ClassicConta 6, Plan General Contable, gestor
+  documental, «Cliente completo», las fichas de la Microsoft Store) y las tres
+  capturas `capturas-escritorio/*-1211.png`.
+- **`terminos-condiciones-escritorio.html`**: la ficha de un cliente también se
+  puede crear comprándola en la Microsoft Store (tres frases, del 20/10/2026).
+  «Última actualización»: 15 de diciembre de 2026.
+  - 🔴 **La web y la app del escritorio tienen ahora textos distintos**: la
+    copia que va dentro de la app dice lo de antes y no se ha tocado (decisión
+    de Javier).
+  - 🔴 **Falta el visto bueno de la abogada** a esas tres frases.
+- **Apunta Gastos**: «La básica lleva anuncios», en vez de «lleva un anuncio
+  pequeño abajo», en los 27 idiomas. Es `versiones_nota` de
+  `gastos/textos/<idioma>.json`; las páginas las hace `hacer_web.py`. Sin
+  revisar por nativos.
+
 ## 2026-12-15 — El contador y los botones marcados, también en Apunta App
 
 > Publicado en apuntaapp.com el 15/12/2026, con el OK de Javier.
@@ -29,8 +49,8 @@
 - **Los QR no llevan marca**: son imágenes con el enlace de siempre.
 - En `gastos/contador.js` solo ha cambiado el comentario: dice qué páginas lo
   llevan.
-- Siguen sin commit, como estaban, los cambios de `gestorias.html` y
-  `terminos-condiciones-escritorio.html` que esperan a Javier.
+- Los cambios de `gestorias.html` y `terminos-condiciones-escritorio.html` que
+  esperaban a Javier se publicaron después, el mismo día: ver «2026-12-15 (2)».
 
 ## 2026-10-06 — El Asistente de Apunta App, arreglado y al día
 
