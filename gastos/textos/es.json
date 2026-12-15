@@ -107,5 +107,6 @@
   "pie_idioma": "Idioma",
   "copyright": "© 2026 Evolution Studios S.L. · Todos los derechos reservados.",
   "legal_borrador": "",
-  "volver": "Volver a Apunta Gastos"
+  "volver": "Volver a Apunta Gastos",
+  "priv_avisos_ofertas": "En la versión gratuita, al abrir la aplicación se descarga de nuestra web (apuntaapp.com) un pequeño fichero con los avisos y ofertas vigentes. La aplicación no envía ningún dato del usuario: solo recibe el fichero. Como en cualquier conexión a internet, el servidor que lo aloja recibe la dirección IP del dispositivo."
 }

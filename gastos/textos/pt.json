@@ -108,5 +108,6 @@
   "copyright": "© 2026 Evolution Studios S.L. · Todos os direitos reservados.",
   "legal_borrador": "Tradução de cortesia (rascunho). Em caso de dúvida, prevalece a versão em espanhol.",
   "volver": "Voltar à Apunta Gastos",
-  "hl": "pt-PT"
+  "hl": "pt-PT",
+  "priv_avisos_ofertas": "Na versão gratuita, ao abrir a App, é descarregado do nosso sítio web (apuntaapp.com) um pequeno ficheiro com os avisos e as ofertas em vigor. A App não envia quaisquer dados do utilizador: apenas recebe o ficheiro. Como em qualquer ligação à internet, o servidor que o aloja recebe o endereço IP do dispositivo."
 }

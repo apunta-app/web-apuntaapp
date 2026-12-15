@@ -108,5 +108,6 @@
   "copyright": "© 2026 Evolution Studios S.L. · Kaikki oikeudet pidätetään.",
   "legal_borrador": "Epävirallinen käännös (luonnos). Epäselvissä tapauksissa espanjankielinen versio on ratkaiseva.",
   "volver": "Takaisin Apunta Gastosiin",
-  "hl": "fi"
+  "hl": "fi",
+  "priv_avisos_ofertas": "Ilmaisversiossa ladataan Sovellusta avattaessa verkkosivustoltamme (apuntaapp.com) pieni tiedosto, joka sisältää voimassa olevat ilmoitukset ja tarjoukset. Sovellus ei lähetä mitään käyttäjän tietoja: se ainoastaan vastaanottaa tiedoston. Kuten kaikissa internetyhteyksissä, tiedostoa ylläpitävä palvelin saa laitteen IP-osoitteen."
 }
