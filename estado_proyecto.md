@@ -2,7 +2,30 @@
 
 > Repo: `apunta-app/web-apuntaapp` · Rama: `main` · Publicación: GitHub Pages → apuntaapp.com
 
-**Última actualización: 2026-12-15**
+**Última actualización: 2026-12-16**
+
+---
+
+## 2026-12-16 — Apunta Gastos: enlace de descarga directa para los anuncios
+
+> Publicado en apuntaapp.com el 16/12/2026, con el OK de Javier.
+
+- **`gastos/descargar/`**: mira el móvil y lo manda a su tienda. Android, Google
+  Play; iPhone y iPad, App Store; ordenador u otro, `/gastos/`. Está hecha a
+  mano: no la hace `hacer_web.py`, que tampoco la toca.
+- **Campaña, en el enlace**: `?c=tiktok` pone `utm_campaign=tiktok` (con
+  `utm_source=apuntaapp.com` y `utm_medium=anuncio`) y `ct=tiktok` (con
+  `pt=129071002`). Sin `c`, «anuncio».
+- **Android**: en el navegador normal, `intent://` con la ficha por https de
+  reserva. Dentro de otra app (TikTok, Facebook…), `intent://` y `market://`
+  desde un marco invisible y, a los 2,2 s si nada la abre, la ficha por https.
+- **Si el salto falla**, quedan los dos botones, con el nombre y las insignias
+  del idioma del móvil. Si cambia un nombre de la app, hay que cambiarlo
+  también en esta página.
+- **Límites, medidos**: en un navegador interno que no deja abrir otras apps, la
+  web de Google Play acaba en error por un salto suyo; con «atrás» se vuelve a
+  los botones. Y Apple, al pasar de la web a la app del App Store, quita `ct` y
+  `pt` de la dirección: no se sabe si cuenta la campaña en ese caso.
 
 ---
 
