@@ -22,6 +22,9 @@
 - **Si el salto falla**, quedan los dos botones, con el nombre y las insignias
   del idioma del móvil. Si cambia un nombre de la app, hay que cambiarlo
   también en esta página.
+- **Puestos por Javier el 16/12/2026**: YouTube (`?c=youtube`) y Facebook
+  (`?c=facebook`). Lo probó en su iPhone: abre bien la App Store. Sin probar en
+  un Android real, dentro de TikTok, YouTube o Facebook.
 - **Límites, medidos**: en un navegador interno que no deja abrir otras apps, la
   web de Google Play acaba en error por un salto suyo; con «atrás» se vuelve a
   los botones. Y Apple, al pasar de la web a la app del App Store, quita `ct` y
