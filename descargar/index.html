@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Apunta App</title>
+
+    <!-- ENLACE DE DESCARGA DIRECTA DE APUNTA APP, PARA LOS ANUNCIOS (Javier,
+         17/12/2026). Es el mismo mecanismo que /gastos/descargar/.
+
+         apuntaapp.com/descargar/?c=youtube
+           Android          -> Google Play
+           iPhone y iPad    -> App Store
+           ordenador u otro -> autonomos.html
+         «c» es el nombre de la campaña; sin «c», «anuncio».
+
+         Las fichas de las tiendas son las de los botones de autonomos.html.
+         El salto va al final de la página: si falla, los botones se ven. -->
+
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+               justify-content: center; gap: 22px; padding: 24px; box-sizing: border-box; text-align: center;
+               font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #fff; color: #2D5A3D; }
+        .logo { width: 220px; height: auto; }
+        .play { width: 220px; height: auto; }
+        .apple { height: 65px; width: auto; }
+        a, img { display: block; }
+    </style>
+</head>
+<body>
+    <img src="../logo-apunta.png" alt="Apunta App" class="logo">
+    <a id="play" href="https://play.google.com/store/apps/details?id=app.apunta.apunta&amp;referrer=utm_source%3Dapuntaapp.com%26utm_medium%3Danuncio%26utm_campaign%3Danuncio"><img class="play" src="../GetItOnGooglePlay_Badge_Web_color_Spanish.png" alt="Descargar Apunta App en Google Play"></a>
+    <a id="apple" href="https://apps.apple.com/es/app/apunta-app/id6788078139?ct=anuncio&amp;mt=8&amp;pt=129071002"><img class="apple" src="../badge-app-store.svg" alt="Descargar Apunta App en el App Store"></a>
+
+    <script>
+        (function () {
+            var c = 'anuncio';
+            try {
+                c = (new URLSearchParams(location.search).get('c') || '')
+                    .replace(/[^A-Za-z0-9._-]/g, '').slice(0, 40) || 'anuncio';
+            } catch (e) {}
+
+            var ref = encodeURIComponent('utm_source=apuntaapp.com&utm_medium=anuncio&utm_campaign=' + c);
+            var ficha = 'details?id=app.apunta.apunta&referrer=' + ref;
+            var play = 'https://play.google.com/store/apps/' + ficha;
+            var apple = 'https://apps.apple.com/es/app/apunta-app/id6788078139?ct=' + c + '&mt=8&pt=129071002';
+            window.TIENDAS = { ficha: ficha, play: play, apple: apple };
+            document.getElementById('play').href = play;
+            document.getElementById('apple').href = apple;
+        })();
+    </script>
+
+    <script>
+        // EL SALTO. El mismo que /gastos/descargar/.
+        (function () {
+            // Quien vuelve con «atrás» se queda con los botones.
+            var n = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+            if (n && n.type === 'back_forward') return;
+
+            var ficha = window.TIENDAS.ficha, play = window.TIENDAS.play, apple = window.TIENDAS.apple;
+            var ua = navigator.userAgent || '';
+            // El iPad se presenta como un Mac; lo delata la pantalla táctil.
+            var ios = /iPhone|iPad|iPod/.test(ua) ||
+                (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+
+            if (/Android/i.test(ua)) {
+                // Dentro de otra app (TikTok, Facebook, Instagram...).
+                var dentro = /; wv\)|FBAN|FBAV|FB_IAB|Instagram|musical_ly|Bytedance|TikTok|trill/i.test(ua);
+                var abrir = 'intent://' + ficha +
+                    '#Intent;scheme=market;package=com.android.vending;action=android.intent.action.VIEW;' +
+                    'category=android.intent.category.BROWSABLE;' +
+                    'S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+                if (!dentro) { location.replace(abrir); return; }
+                var salio = false;
+                document.addEventListener('visibilitychange', function () {
+                    if (document.hidden) salio = true;
+                });
+                window.addEventListener('blur', function () { salio = true; });
+                var pedir = function (url) {
+                    if (salio || document.hidden) return;
+                    var m = document.createElement('iframe');
+                    m.style.display = 'none';
+                    m.src = url;
+                    document.body.appendChild(m);
+                };
+                pedir(abrir);
+                setTimeout(function () { pedir('market://' + ficha); }, 900);
+                setTimeout(function () {
+                    if (!salio && !document.hidden) location.href = play;
+                }, 2200);
+            } else if (ios) {
+                location.replace(apple);
+            } else {
+                location.replace('../autonomos.html');
+            }
+        })();
+    </script>
+
+    <script src="../gastos/contador.js" async></script>
+</body>
+</html>
